@@ -4,6 +4,8 @@
 
 [sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_61wfl"]
 
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_47fo3"]
+
 [sub_resource type="FontVariation" id="FontVariation_68678"]
 base_font = ExtResource("1_61wfl")
 variation_opentype = {
@@ -19,3 +21,4 @@ Button/colors/font_focus_color = Color(0, 0.4392157, 0, 1)
 Button/colors/font_outline_color = Color(0, 1, 0, 1)
 Button/styles/focus = SubResource("StyleBoxEmpty_61wfl")
 Label/colors/font_color = Color(0, 0.4392157, 0, 1)
+PanelContainer/styles/panel = SubResource("StyleBoxEmpty_47fo3")

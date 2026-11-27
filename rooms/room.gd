@@ -7,6 +7,8 @@ var total_plushies: int
 @onready var plushies_left_text := %PlushiesLeft
 @onready var CRT: ColorRect = %CRT
 @export var CRT_effect_distance := 80.0
+@export var ving: Node3D
+@export var player: Node3D
 
 func _ready() -> void:
 	total_plushies = plushies.get_child_count()
@@ -17,6 +19,8 @@ func _ready() -> void:
 func _on_plushie_collected() -> void:
 	plushies_collected += 1
 	plushies_left_text.text = "Plushies Left: " + str(total_plushies - plushies_collected)
+	if ving and player:
+		ving.fury = 1.0 - (float(total_plushies - plushies_collected)/float(total_plushies))
 	if total_plushies == plushies_collected:
 		print(plushies_collected)
 		if next_scene:

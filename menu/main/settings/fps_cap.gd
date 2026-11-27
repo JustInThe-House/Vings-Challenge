@@ -12,4 +12,4 @@ func press_button(_event: InputEvent) -> void:
 	text = "60 FPS Cap: " + ("OFF" if Engine.max_fps == 0 else "ON")
 
 func back_button(_event: InputEvent) -> void:
-	%Back.pressed.emit()
+	$"../../PanelContainerDefault5/Back".pressed.emit()

@@ -12,4 +12,4 @@ func press_button(_event: InputEvent) -> void:
 	text = "Vsync: " + ("ON" if DisplayServer.window_get_vsync_mode() == 1 else "OFF")
 
 func back_button(_event: InputEvent) -> void:
-	%Back.pressed.emit()
+	$"../../PanelContainerDefault5/Back".pressed.emit()

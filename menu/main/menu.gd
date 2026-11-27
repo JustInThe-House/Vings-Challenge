@@ -5,9 +5,6 @@ extends Control
 @onready var animation_player := $AnimationPlayer
 
 func _ready() -> void:
-	# connect signals between menus
-	$"Actions & Info/MainMenu/Extra/Extra".pressed.connect($LevelsMenu._on_extra_pressed)
-	
 	$"Actions & Info/MainMenu/Play/Play".grab_focus.call_deferred()
 	$CreditsMenu.visible = false
 	#$LevelsMenu.visible = false
@@ -16,7 +13,6 @@ func _ready() -> void:
 	if SaveManager.save_data.beat_game == true:
 		$"Actions & Info/WinStar".visible = true
 	else:
-		$"Actions & Info/MainMenu/Extra".visible = false
 		$"Actions & Info/WinStar".visible = false
 	
 	if not SaveManager.save_data.first_time_playing:

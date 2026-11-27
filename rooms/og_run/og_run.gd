@@ -2,7 +2,6 @@ extends Room
 
 func _ready() -> void:
 	super._ready()
-	var jawsh := %Jawsh
 	if SaveManager.save_data.shaders:
 		CRT.material.set("shader_parameter/alpha", 1.0)
 	Game.state = Game.GameState.FROZEN

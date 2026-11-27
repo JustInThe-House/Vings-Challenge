@@ -2,7 +2,7 @@ class_name MainMenuButton extends Button
 # not using the base button's change focus -- if nothing is assigned it still can change focus to something else.
 # i also had to remove all of the ui controls in the input mapping. annoying, but not that big a deal.
 
-## Sends focus to another button. does not require a button; if none is provided, you could use the direction to control something else.
+## Sends focus to another button. not required to be set. could be set to Control, but could be confusing
 @export_group("Send Focus")
 @export var focus_left: MainMenuButton
 @export var focus_right: MainMenuButton

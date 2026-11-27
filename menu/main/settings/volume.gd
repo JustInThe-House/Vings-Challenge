@@ -10,5 +10,5 @@ func _process(delta: float) -> void:
 		text = "Volume: " + str(int(round(Universal.volume_perc * 100))) + "%" 
 
 func back_button(_event: InputEvent) -> void:
-	%Back.pressed.emit()
+	$"../../PanelContainerDefault5/Back".pressed.emit()
 	

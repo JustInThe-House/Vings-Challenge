@@ -1,0 +1,37 @@
+[gd_scene format=3 uid="uid://d6en7rxagvxi"]
+
+[ext_resource type="Texture2D" uid="uid://debqjq3fjf0j6" path="res://tilesets/retro_new.png" id="1_nn2oa"]
+
+[sub_resource type="CompressedTexture2D" id="CompressedTexture2D_k2ffu"]
+load_path = "res://.godot/imported/retro_new.png-e29ac855a9a3d1ced553a17fc6934921.ctex"
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_3mbux"]
+albedo_texture = SubResource("CompressedTexture2D_k2ffu")
+uv1_scale = Vector3(3, 2, 1)
+texture_filter = 2
+
+[sub_resource type="BoxMesh" id="BoxMesh_e6fos"]
+material = SubResource("StandardMaterial3D_3mbux")
+size = Vector3(4, 1, 4)
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_26y1u"]
+albedo_texture = ExtResource("1_nn2oa")
+uv1_scale = Vector3(3, 2, 1)
+texture_filter = 2
+
+[sub_resource type="BoxMesh" id="BoxMesh_aqity"]
+material = SubResource("StandardMaterial3D_26y1u")
+size = Vector3(4, 4, 4)
+
+[node name="RetroMeshLibrary" type="Node3D" unique_id=881683877]
+
+[node name="Tile" type="MeshInstance3D" parent="." unique_id=435701107]
+cast_shadow = 0
+mesh = SubResource("BoxMesh_e6fos")
+metadata/_edit_group_ = true
+
+[node name="Cube" type="MeshInstance3D" parent="." unique_id=876113753]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -4, 1.5, 0)
+cast_shadow = 0
+mesh = SubResource("BoxMesh_aqity")
+metadata/_edit_group_ = true

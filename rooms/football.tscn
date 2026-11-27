@@ -1,0 +1,1475 @@
+[gd_scene format=3 uid="uid://bkthq5lsma7oi"]
+
+[ext_resource type="PackedScene" uid="uid://b4kpknug5n8b5" path="res://rooms/room.tscn" id="1_kvx3a"]
+[ext_resource type="MeshLibrary" uid="uid://ditbxfq4us7ds" path="res://tilesets/retro_mesh_library.tres" id="2_u3eju"]
+[ext_resource type="PackedScene" uid="uid://tpedlxwfyd3t" path="res://jawsh/jawsh.tscn" id="3_1xbp4"]
+[ext_resource type="PackedScene" uid="uid://dxop7c2ewomca" path="res://tilesets/retro_tile.tscn" id="3_x7773"]
+[ext_resource type="PackedScene" uid="uid://u25vubh1fgmg" path="res://ving plush/ving_plush.tscn" id="4_x7773"]
+[ext_resource type="PackedScene" uid="uid://cdtmwdfvfj3cg" path="res://ving/ving.tscn" id="5_5828k"]
+
+[sub_resource type="Environment" id="Environment_aj7dx"]
+background_mode = 1
+background_color = Color(0.4509804, 0.4509804, 0.4509804, 1)
+fog_enabled = true
+fog_mode = 1
+fog_light_color = Color(0, 0, 0, 1)
+fog_light_energy = 0.0
+fog_density = 1.0
+fog_depth_curve = 0.32987857
+fog_depth_begin = 0.0
+fog_depth_end = 80.0
+
+[node name="Room" unique_id=646101215 instance=ExtResource("1_kvx3a")]
+
+[node name="Environment" parent="." index="0" unique_id=1465366472]
+metadata/_edit_group_ = true
+metadata/_edit_lock_ = true
+
+[node name="WorldEnvironment" type="WorldEnvironment" parent="Environment" index="0" unique_id=814396564]
+environment = SubResource("Environment_aj7dx")
+
+[node name="DirectionalLight3D" type="DirectionalLight3D" parent="Environment" index="1" unique_id=1517462290]
+transform = Transform3D(-0.10452834, 0.8946299, -0.43440896, 0, 0.4368018, 0.89955777, 0.9945219, 0.09402928, -0.045658167, 0, 0, 4)
+layers = 4
+shadow_enabled = true
+directional_shadow_max_distance = 1.0
+
+[node name="VingDoll24" parent="Plushies" parent_id_path=PackedInt32Array(645504624) index="0" unique_id=1252065397 instance=ExtResource("4_x7773")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -2, 2, 30)
+
+[node name="VingDoll25" parent="Plushies" parent_id_path=PackedInt32Array(645504624) index="1" unique_id=1595796730 instance=ExtResource("4_x7773")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -10, 2, 30)
+
+[node name="VingDoll28" parent="Plushies" parent_id_path=PackedInt32Array(645504624) index="2" unique_id=27022323 instance=ExtResource("4_x7773")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -14, 2, 30)
+
+[node name="VingDoll29" parent="Plushies" parent_id_path=PackedInt32Array(645504624) index="3" unique_id=1947495095 instance=ExtResource("4_x7773")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -18, 2, 30)
+
+[node name="VingDoll31" parent="Plushies" parent_id_path=PackedInt32Array(645504624) index="4" unique_id=1059387553 instance=ExtResource("4_x7773")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 18, 2, 30)
+
+[node name="VingDoll32" parent="Plushies" parent_id_path=PackedInt32Array(645504624) index="5" unique_id=1775122113 instance=ExtResource("4_x7773")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 6, 2, 30)
+
+[node name="VingDoll33" parent="Plushies" parent_id_path=PackedInt32Array(645504624) index="6" unique_id=605414939 instance=ExtResource("4_x7773")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 14, 2, 30)
+
+[node name="VingDoll34" parent="Plushies" parent_id_path=PackedInt32Array(645504624) index="7" unique_id=556588740 instance=ExtResource("4_x7773")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 10, 2, 30)
+
+[node name="VingDoll41" parent="Plushies" parent_id_path=PackedInt32Array(645504624) index="8" unique_id=1706727219 instance=ExtResource("4_x7773")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -6, 2, 54)
+
+[node name="VingDoll42" parent="Plushies" parent_id_path=PackedInt32Array(645504624) index="9" unique_id=289043836 instance=ExtResource("4_x7773")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -18, 2, 54)
+
+[node name="VingDoll43" parent="Plushies" parent_id_path=PackedInt32Array(645504624) index="10" unique_id=1735971570 instance=ExtResource("4_x7773")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -10, 2, 42)
+
+[node name="VingDoll45" parent="Plushies" parent_id_path=PackedInt32Array(645504624) index="11" unique_id=1339288153 instance=ExtResource("4_x7773")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -14, 2, 50)
+
+[node name="VingDoll108" parent="Plushies" parent_id_path=PackedInt32Array(645504624) index="12" unique_id=919709208 instance=ExtResource("4_x7773")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 2, 2, 22)
+
+[node name="VingDoll109" parent="Plushies" parent_id_path=PackedInt32Array(645504624) index="13" unique_id=1748314173 instance=ExtResource("4_x7773")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -2, 2, 22)
+
+[node name="VingDoll110" parent="Plushies" parent_id_path=PackedInt32Array(645504624) index="14" unique_id=605632959 instance=ExtResource("4_x7773")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 2, 2, 18)
+
+[node name="VingDoll131" parent="Plushies" parent_id_path=PackedInt32Array(645504624) index="15" unique_id=735453133 instance=ExtResource("4_x7773")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -2, 2, 18)
+
+[node name="VingDoll44" parent="Plushies" parent_id_path=PackedInt32Array(645504624) index="16" unique_id=1484398151 instance=ExtResource("4_x7773")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 2, 2, 74)
+
+[node name="VingDoll46" parent="Plushies" parent_id_path=PackedInt32Array(645504624) index="17" unique_id=859245973 instance=ExtResource("4_x7773")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -6, 2, 70)
+
+[node name="VingDoll47" parent="Plushies" parent_id_path=PackedInt32Array(645504624) index="18" unique_id=621534778 instance=ExtResource("4_x7773")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -2, 2, 66)
+
+[node name="VingDoll49" parent="Plushies" parent_id_path=PackedInt32Array(645504624) index="19" unique_id=1414815177 instance=ExtResource("4_x7773")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 2, 2, 70)
+
+[node name="VingDoll50" parent="Plushies" parent_id_path=PackedInt32Array(645504624) index="20" unique_id=1477560725 instance=ExtResource("4_x7773")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -10, 2, -2)
+
+[node name="VingDoll48" parent="Plushies" parent_id_path=PackedInt32Array(645504624) index="21" unique_id=921718703 instance=ExtResource("4_x7773")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -6, 2, 66)
+
+[node name="VingDoll51" parent="Plushies" parent_id_path=PackedInt32Array(645504624) index="22" unique_id=2058093692 instance=ExtResource("4_x7773")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -2, 2, 62)
+
+[node name="VingDoll52" parent="Plushies" parent_id_path=PackedInt32Array(645504624) index="23" unique_id=1962142 instance=ExtResource("4_x7773")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 10, 2, 66)
+
+[node name="VingDoll53" parent="Plushies" parent_id_path=PackedInt32Array(645504624) index="24" unique_id=5135428 instance=ExtResource("4_x7773")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -14, 2, 62)
+
+[node name="VingDoll54" parent="Plushies" parent_id_path=PackedInt32Array(645504624) index="25" unique_id=658455445 instance=ExtResource("4_x7773")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 14, 2, 82)
+
+[node name="VingDoll55" parent="Plushies" parent_id_path=PackedInt32Array(645504624) index="26" unique_id=1523241775 instance=ExtResource("4_x7773")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 10, 2, 82)
+
+[node name="VingDoll56" parent="Plushies" parent_id_path=PackedInt32Array(645504624) index="27" unique_id=417711101 instance=ExtResource("4_x7773")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 14, 2, 78)
+
+[node name="VingDoll57" parent="Plushies" parent_id_path=PackedInt32Array(645504624) index="28" unique_id=93183544 instance=ExtResource("4_x7773")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 18, 2, 82)
+
+[node name="VingDoll58" parent="Plushies" parent_id_path=PackedInt32Array(645504624) index="29" unique_id=189974647 instance=ExtResource("4_x7773")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 14, 2, 58)
+
+[node name="VingDoll59" parent="Plushies" parent_id_path=PackedInt32Array(645504624) index="30" unique_id=395817762 instance=ExtResource("4_x7773")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 2, 2, 78)
+
+[node name="VingDoll60" parent="Plushies" parent_id_path=PackedInt32Array(645504624) index="31" unique_id=657221097 instance=ExtResource("4_x7773")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 14, 2, 66)
+
+[node name="VingDoll61" parent="Plushies" parent_id_path=PackedInt32Array(645504624) index="32" unique_id=1224938990 instance=ExtResource("4_x7773")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 18, 2, 74)
+
+[node name="VingDoll62" parent="Plushies" parent_id_path=PackedInt32Array(645504624) index="33" unique_id=689363782 instance=ExtResource("4_x7773")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 10, 2, 74)
+
+[node name="VingDoll99" parent="Plushies" parent_id_path=PackedInt32Array(645504624) index="34" unique_id=905789433 instance=ExtResource("4_x7773")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -14, 2, 82)
+
+[node name="VingDoll100" parent="Plushies" parent_id_path=PackedInt32Array(645504624) index="35" unique_id=464808006 instance=ExtResource("4_x7773")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -18, 2, 82)
+
+[node name="VingDoll101" parent="Plushies" parent_id_path=PackedInt32Array(645504624) index="36" unique_id=1470755893 instance=ExtResource("4_x7773")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -6, 2, 30)
+
+[node name="VingDoll102" parent="Plushies" parent_id_path=PackedInt32Array(645504624) index="37" unique_id=777190586 instance=ExtResource("4_x7773")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 6, 2, 2)
+
+[node name="VingDoll103" parent="Plushies" parent_id_path=PackedInt32Array(645504624) index="38" unique_id=1824575127 instance=ExtResource("4_x7773")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 6, 2, -2)
+
+[node name="VingDoll104" parent="Plushies" parent_id_path=PackedInt32Array(645504624) index="39" unique_id=463189422 instance=ExtResource("4_x7773")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 10, 2, 2)
+
+[node name="VingDoll105" parent="Plushies" parent_id_path=PackedInt32Array(645504624) index="40" unique_id=1332420379 instance=ExtResource("4_x7773")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -14, 2, 74)
+
+[node name="VingDoll106" parent="Plushies" parent_id_path=PackedInt32Array(645504624) index="41" unique_id=1410472428 instance=ExtResource("4_x7773")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -10, 2, 74)
+
+[node name="VingDoll107" parent="Plushies" parent_id_path=PackedInt32Array(645504624) index="42" unique_id=2105261219 instance=ExtResource("4_x7773")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 10, 2, -2)
+
+[node name="VingDoll63" parent="Plushies" parent_id_path=PackedInt32Array(645504624) index="43" unique_id=67739763 instance=ExtResource("4_x7773")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -10, 2, 98)
+
+[node name="VingDoll64" parent="Plushies" parent_id_path=PackedInt32Array(645504624) index="44" unique_id=138417752 instance=ExtResource("4_x7773")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -14, 2, 98)
+
+[node name="VingDoll65" parent="Plushies" parent_id_path=PackedInt32Array(645504624) index="45" unique_id=1960648551 instance=ExtResource("4_x7773")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -6, 2, 2)
+
+[node name="VingDoll66" parent="Plushies" parent_id_path=PackedInt32Array(645504624) index="46" unique_id=556374816 instance=ExtResource("4_x7773")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -6, 2, 98)
+
+[node name="VingDoll67" parent="Plushies" parent_id_path=PackedInt32Array(645504624) index="47" unique_id=1688852417 instance=ExtResource("4_x7773")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -2, 2, 94)
+
+[node name="VingDoll68" parent="Plushies" parent_id_path=PackedInt32Array(645504624) index="48" unique_id=1917290949 instance=ExtResource("4_x7773")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -14, 2, 94)
+
+[node name="VingDoll69" parent="Plushies" parent_id_path=PackedInt32Array(645504624) index="49" unique_id=1899132566 instance=ExtResource("4_x7773")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -6, 2, -2)
+
+[node name="VingDoll70" parent="Plushies" parent_id_path=PackedInt32Array(645504624) index="50" unique_id=1131892009 instance=ExtResource("4_x7773")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -6, 2, 82)
+
+[node name="VingDoll71" parent="Plushies" parent_id_path=PackedInt32Array(645504624) index="51" unique_id=932661713 instance=ExtResource("4_x7773")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -18, 2, 90)
+
+[node name="VingDoll72" parent="Plushies" parent_id_path=PackedInt32Array(645504624) index="52" unique_id=703371007 instance=ExtResource("4_x7773")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 6, 2, 110)
+
+[node name="VingDoll73" parent="Plushies" parent_id_path=PackedInt32Array(645504624) index="53" unique_id=992645131 instance=ExtResource("4_x7773")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -2, 2, 106)
+
+[node name="VingDoll74" parent="Plushies" parent_id_path=PackedInt32Array(645504624) index="54" unique_id=886237566 instance=ExtResource("4_x7773")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 6, 2, 102)
+
+[node name="VingDoll75" parent="Plushies" parent_id_path=PackedInt32Array(645504624) index="55" unique_id=1451595095 instance=ExtResource("4_x7773")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 10, 2, 106)
+
+[node name="VingDoll76" parent="Plushies" parent_id_path=PackedInt32Array(645504624) index="56" unique_id=1287509091 instance=ExtResource("4_x7773")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 14, 2, 94)
+
+[node name="VingDoll77" parent="Plushies" parent_id_path=PackedInt32Array(645504624) index="57" unique_id=820631647 instance=ExtResource("4_x7773")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 2, 2, 102)
+
+[node name="VingDoll78" parent="Plushies" parent_id_path=PackedInt32Array(645504624) index="58" unique_id=1101545752 instance=ExtResource("4_x7773")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 6, 2, 94)
+
+[node name="VingDoll79" parent="Plushies" parent_id_path=PackedInt32Array(645504624) index="59" unique_id=1731548461 instance=ExtResource("4_x7773")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 18, 2, 90)
+
+[node name="VingDoll80" parent="Plushies" parent_id_path=PackedInt32Array(645504624) index="60" unique_id=448961893 instance=ExtResource("4_x7773")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 2, 2, 98)
+
+[node name="VingDoll81" parent="Plushies" parent_id_path=PackedInt32Array(645504624) index="61" unique_id=2124272704 instance=ExtResource("4_x7773")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -10, 2, 114)
+
+[node name="VingDoll82" parent="Plushies" parent_id_path=PackedInt32Array(645504624) index="62" unique_id=1052640095 instance=ExtResource("4_x7773")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -14, 2, 118)
+
+[node name="VingDoll83" parent="Plushies" parent_id_path=PackedInt32Array(645504624) index="63" unique_id=1192228015 instance=ExtResource("4_x7773")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -10, 2, 110)
+
+[node name="VingDoll84" parent="Plushies" parent_id_path=PackedInt32Array(645504624) index="64" unique_id=456447297 instance=ExtResource("4_x7773")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -6, 2, 122)
+
+[node name="VingDoll85" parent="Plushies" parent_id_path=PackedInt32Array(645504624) index="65" unique_id=1097952156 instance=ExtResource("4_x7773")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -2, 2, 110)
+
+[node name="VingDoll86" parent="Plushies" parent_id_path=PackedInt32Array(645504624) index="66" unique_id=373340455 instance=ExtResource("4_x7773")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -14, 2, 110)
+
+[node name="VingDoll87" parent="Plushies" parent_id_path=PackedInt32Array(645504624) index="67" unique_id=27676758 instance=ExtResource("4_x7773")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -10, 2, 106)
+
+[node name="VingDoll88" parent="Plushies" parent_id_path=PackedInt32Array(645504624) index="68" unique_id=2073465435 instance=ExtResource("4_x7773")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -6, 2, 106)
+
+[node name="VingDoll89" parent="Plushies" parent_id_path=PackedInt32Array(645504624) index="69" unique_id=1128275581 instance=ExtResource("4_x7773")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -10, 2, 2)
+
+[node name="VingDoll90" parent="Plushies" parent_id_path=PackedInt32Array(645504624) index="70" unique_id=199053091 instance=ExtResource("4_x7773")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 14, 2, 126)
+
+[node name="VingDoll91" parent="Plushies" parent_id_path=PackedInt32Array(645504624) index="71" unique_id=183435318 instance=ExtResource("4_x7773")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 6, 2, 122)
+
+[node name="VingDoll92" parent="Plushies" parent_id_path=PackedInt32Array(645504624) index="72" unique_id=551919713 instance=ExtResource("4_x7773")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 14, 2, 118)
+
+[node name="VingDoll93" parent="Plushies" parent_id_path=PackedInt32Array(645504624) index="73" unique_id=322615516 instance=ExtResource("4_x7773")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 18, 2, 122)
+
+[node name="VingDoll94" parent="Plushies" parent_id_path=PackedInt32Array(645504624) index="74" unique_id=1862806863 instance=ExtResource("4_x7773")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 18, 2, 118)
+
+[node name="VingDoll95" parent="Plushies" parent_id_path=PackedInt32Array(645504624) index="75" unique_id=2000715447 instance=ExtResource("4_x7773")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 2, 2, 118)
+
+[node name="VingDoll96" parent="Plushies" parent_id_path=PackedInt32Array(645504624) index="76" unique_id=1577080146 instance=ExtResource("4_x7773")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 14, 2, 110)
+
+[node name="VingDoll97" parent="Plushies" parent_id_path=PackedInt32Array(645504624) index="77" unique_id=835472002 instance=ExtResource("4_x7773")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 18, 2, 114)
+
+[node name="VingDoll98" parent="Plushies" parent_id_path=PackedInt32Array(645504624) index="78" unique_id=1906849373 instance=ExtResource("4_x7773")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 10, 2, 114)
+
+[node name="VingDoll111" parent="Plushies" parent_id_path=PackedInt32Array(645504624) index="79" unique_id=1945671877 instance=ExtResource("4_x7773")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 2, 2, 134)
+
+[node name="VingDoll112" parent="Plushies" parent_id_path=PackedInt32Array(645504624) index="80" unique_id=19843656 instance=ExtResource("4_x7773")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -2, 2, 134)
+
+[node name="VingDoll113" parent="Plushies" parent_id_path=PackedInt32Array(645504624) index="81" unique_id=869012868 instance=ExtResource("4_x7773")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -6, 2, 134)
+
+[node name="VingDoll117" parent="Plushies" parent_id_path=PackedInt32Array(645504624) index="82" unique_id=2102632035 instance=ExtResource("4_x7773")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 14, 2, 134)
+
+[node name="VingDoll120" parent="Plushies" parent_id_path=PackedInt32Array(645504624) index="83" unique_id=1593683101 instance=ExtResource("4_x7773")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 18, 2, 134)
+
+[node name="VingDoll118" parent="Plushies" parent_id_path=PackedInt32Array(645504624) index="84" unique_id=1819467995 instance=ExtResource("4_x7773")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 10, 2, 134)
+
+[node name="VingDoll119" parent="Plushies" parent_id_path=PackedInt32Array(645504624) index="85" unique_id=77480598 instance=ExtResource("4_x7773")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 6, 2, 134)
+
+[node name="VingDoll114" parent="Plushies" parent_id_path=PackedInt32Array(645504624) index="86" unique_id=1672569618 instance=ExtResource("4_x7773")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -10, 2, 134)
+
+[node name="VingDoll115" parent="Plushies" parent_id_path=PackedInt32Array(645504624) index="87" unique_id=1060050886 instance=ExtResource("4_x7773")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -14, 2, 134)
+
+[node name="VingDoll116" parent="Plushies" parent_id_path=PackedInt32Array(645504624) index="88" unique_id=401423329 instance=ExtResource("4_x7773")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -18, 2, 134)
+
+[node name="VingDoll121" parent="Plushies" parent_id_path=PackedInt32Array(645504624) index="89" unique_id=1568919763 instance=ExtResource("4_x7773")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 2, 2, 130)
+
+[node name="VingDoll122" parent="Plushies" parent_id_path=PackedInt32Array(645504624) index="90" unique_id=445419640 instance=ExtResource("4_x7773")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -2, 2, 130)
+
+[node name="VingDoll123" parent="Plushies" parent_id_path=PackedInt32Array(645504624) index="91" unique_id=1173398178 instance=ExtResource("4_x7773")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -6, 2, 130)
+
+[node name="VingDoll124" parent="Plushies" parent_id_path=PackedInt32Array(645504624) index="92" unique_id=1668069703 instance=ExtResource("4_x7773")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 14, 2, 130)
+
+[node name="VingDoll125" parent="Plushies" parent_id_path=PackedInt32Array(645504624) index="93" unique_id=1831806166 instance=ExtResource("4_x7773")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 18, 2, 130)
+
+[node name="VingDoll126" parent="Plushies" parent_id_path=PackedInt32Array(645504624) index="94" unique_id=2137155964 instance=ExtResource("4_x7773")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 10, 2, 130)
+
+[node name="VingDoll127" parent="Plushies" parent_id_path=PackedInt32Array(645504624) index="95" unique_id=2034914687 instance=ExtResource("4_x7773")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 6, 2, 130)
+
+[node name="VingDoll128" parent="Plushies" parent_id_path=PackedInt32Array(645504624) index="96" unique_id=937335803 instance=ExtResource("4_x7773")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -10, 2, 130)
+
+[node name="VingDoll129" parent="Plushies" parent_id_path=PackedInt32Array(645504624) index="97" unique_id=213284153 instance=ExtResource("4_x7773")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -14, 2, 130)
+
+[node name="VingDoll130" parent="Plushies" parent_id_path=PackedInt32Array(645504624) index="98" unique_id=1653519763 instance=ExtResource("4_x7773")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -18, 2, 130)
+
+[node name="VingDoll36" parent="Plushies" parent_id_path=PackedInt32Array(645504624) index="99" unique_id=1811132134 instance=ExtResource("4_x7773")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 6, 2, 46)
+
+[node name="VingDoll37" parent="Plushies" parent_id_path=PackedInt32Array(645504624) index="100" unique_id=698937913 instance=ExtResource("4_x7773")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 2, 2, 46)
+
+[node name="VingDoll38" parent="Plushies" parent_id_path=PackedInt32Array(645504624) index="101" unique_id=698275060 instance=ExtResource("4_x7773")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 14, 2, 42)
+
+[node name="VingDoll39" parent="Plushies" parent_id_path=PackedInt32Array(645504624) index="102" unique_id=1638673486 instance=ExtResource("4_x7773")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -6, 2, 38)
+
+[node name="VingDoll40" parent="Plushies" parent_id_path=PackedInt32Array(645504624) index="103" unique_id=990362060 instance=ExtResource("4_x7773")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 6, 2, 58)
+
+[node name="VingDoll132" parent="Plushies" parent_id_path=PackedInt32Array(645504624) index="104" unique_id=1788370826 instance=ExtResource("4_x7773")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 2, 2, 30)
+
+[node name="VingDoll133" parent="Plushies" parent_id_path=PackedInt32Array(645504624) index="105" unique_id=2028419082 instance=ExtResource("4_x7773")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 10, 2, 50)
+
+[node name="VingDoll134" parent="Plushies" parent_id_path=PackedInt32Array(645504624) index="106" unique_id=163192168 instance=ExtResource("4_x7773")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 2, 2, 54)
+
+[node name="VingDoll2" parent="Plushies" parent_id_path=PackedInt32Array(645504624) index="107" unique_id=1705985120 instance=ExtResource("4_x7773")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 14, 2, -2)
+
+[node name="VingDoll5" parent="Plushies" parent_id_path=PackedInt32Array(645504624) index="108" unique_id=701670704 instance=ExtResource("4_x7773")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 14, 2, 2)
+
+[node name="VingDoll3" parent="Plushies" parent_id_path=PackedInt32Array(645504624) index="109" unique_id=126045065 instance=ExtResource("4_x7773")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 18, 2, -2)
+
+[node name="VingDoll4" parent="Plushies" parent_id_path=PackedInt32Array(645504624) index="110" unique_id=1801142236 instance=ExtResource("4_x7773")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 18, 2, 2)
+
+[node name="VingDoll6" parent="Plushies" parent_id_path=PackedInt32Array(645504624) index="111" unique_id=231030546 instance=ExtResource("4_x7773")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -18, 2, 2)
+
+[node name="VingDoll9" parent="Plushies" parent_id_path=PackedInt32Array(645504624) index="112" unique_id=1207591475 instance=ExtResource("4_x7773")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -18, 2, -2)
+
+[node name="VingDoll7" parent="Plushies" parent_id_path=PackedInt32Array(645504624) index="113" unique_id=754478337 instance=ExtResource("4_x7773")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -14, 2, -2)
+
+[node name="VingDoll8" parent="Plushies" parent_id_path=PackedInt32Array(645504624) index="114" unique_id=763519757 instance=ExtResource("4_x7773")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -14, 2, 2)
+
+[node name="VingDoll10" parent="Plushies" parent_id_path=PackedInt32Array(645504624) index="115" unique_id=986012016 instance=ExtResource("4_x7773")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -2, 2, 2)
+
+[node name="VingDoll11" parent="Plushies" parent_id_path=PackedInt32Array(645504624) index="116" unique_id=2145691951 instance=ExtResource("4_x7773")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 2, 2, 2)
+
+[node name="VingDoll12" parent="Plushies" parent_id_path=PackedInt32Array(645504624) index="117" unique_id=887304189 instance=ExtResource("4_x7773")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -2, 2, 6)
+
+[node name="VingDoll13" parent="Plushies" parent_id_path=PackedInt32Array(645504624) index="118" unique_id=368507473 instance=ExtResource("4_x7773")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 2, 2, 6)
+
+[node name="VingDoll14" parent="Plushies" parent_id_path=PackedInt32Array(645504624) index="119" unique_id=1624268508 instance=ExtResource("4_x7773")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -2, 2, 10)
+
+[node name="VingDoll15" parent="Plushies" parent_id_path=PackedInt32Array(645504624) index="120" unique_id=604966937 instance=ExtResource("4_x7773")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 2, 2, 10)
+
+[node name="VingDoll16" parent="Plushies" parent_id_path=PackedInt32Array(645504624) index="121" unique_id=1050872463 instance=ExtResource("4_x7773")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -2, 2, 14)
+
+[node name="VingDoll17" parent="Plushies" parent_id_path=PackedInt32Array(645504624) index="122" unique_id=749688847 instance=ExtResource("4_x7773")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 2, 2, 14)
+
+[node name="Jawsh" parent="Characters" parent_id_path=PackedInt32Array(86619700) index="0" unique_id=208343381 instance=ExtResource("3_1xbp4")]
+transform = Transform3D(-1, 0, -8.742278e-08, 0, 1, 0, 8.742278e-08, 0, -1, 0, 1.55, -2)
+metadata/_edit_lock_ = true
+
+[node name="Ving" parent="Characters" parent_id_path=PackedInt32Array(86619700) index="1" unique_id=277050341 node_paths=PackedStringArray("player") instance=ExtResource("5_5828k")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 4, 144)
+player = NodePath("../Jawsh")
+
+[node name="Tilesets" parent="." index="4" unique_id=1299896088]
+metadata/_edit_group_ = true
+metadata/_edit_lock_ = true
+
+[node name="StaticBody3D" type="StaticBody3D" parent="Tilesets" index="0" unique_id=2035013334]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 2, 0.5, -2)
+
+[node name="RetroTile10" parent="Tilesets/StaticBody3D" index="0" unique_id=570993727 instance=ExtResource("3_x7773")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 4, 0, 0)
+
+[node name="RetroTile11" parent="Tilesets/StaticBody3D" index="1" unique_id=1929820635 instance=ExtResource("3_x7773")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 8, 0, 0)
+
+[node name="RetroTile12" parent="Tilesets/StaticBody3D" index="2" unique_id=764319717 instance=ExtResource("3_x7773")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 12, 0, 0)
+
+[node name="RetroTile13" parent="Tilesets/StaticBody3D" index="3" unique_id=246738982 instance=ExtResource("3_x7773")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 16, 0, 0)
+
+[node name="RetroTile5" parent="Tilesets/StaticBody3D" index="4" unique_id=1124769498 instance=ExtResource("3_x7773")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -16, 0, 0)
+
+[node name="RetroTile6" parent="Tilesets/StaticBody3D" index="5" unique_id=564488975 instance=ExtResource("3_x7773")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -20, 0, 0)
+
+[node name="RetroTile15" parent="Tilesets/StaticBody3D" index="6" unique_id=1755939839 instance=ExtResource("3_x7773")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 4, 0, 4)
+
+[node name="RetroTile16" parent="Tilesets/StaticBody3D" index="7" unique_id=1651593205 instance=ExtResource("3_x7773")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 8, 0, 4)
+
+[node name="RetroTile17" parent="Tilesets/StaticBody3D" index="8" unique_id=136864906 instance=ExtResource("3_x7773")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 12, 0, 4)
+
+[node name="RetroTile18" parent="Tilesets/StaticBody3D" index="9" unique_id=408957015 instance=ExtResource("3_x7773")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 16, 0, 4)
+
+[node name="RetroTile25" parent="Tilesets/StaticBody3D" index="10" unique_id=1719980679 instance=ExtResource("3_x7773")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -16, 0, 4)
+
+[node name="RetroTile26" parent="Tilesets/StaticBody3D" index="11" unique_id=2082801808 instance=ExtResource("3_x7773")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -20, 0, 4)
+
+[node name="RetroTile28" parent="Tilesets/StaticBody3D" index="12" unique_id=949301244 instance=ExtResource("3_x7773")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 4, 0, 8)
+
+[node name="RetroTile29" parent="Tilesets/StaticBody3D" index="13" unique_id=1269020128 instance=ExtResource("3_x7773")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 8, 0, 8)
+
+[node name="RetroTile30" parent="Tilesets/StaticBody3D" index="14" unique_id=41399769 instance=ExtResource("3_x7773")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 12, 0, 8)
+
+[node name="RetroTile31" parent="Tilesets/StaticBody3D" index="15" unique_id=1103653644 instance=ExtResource("3_x7773")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 16, 0, 8)
+
+[node name="RetroTile38" parent="Tilesets/StaticBody3D" index="16" unique_id=1936666320 instance=ExtResource("3_x7773")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -16, 0, 8)
+
+[node name="RetroTile39" parent="Tilesets/StaticBody3D" index="17" unique_id=486414623 instance=ExtResource("3_x7773")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -20, 0, 8)
+
+[node name="RetroTile41" parent="Tilesets/StaticBody3D" index="18" unique_id=1211967146 instance=ExtResource("3_x7773")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 4, 0, 12)
+
+[node name="RetroTile42" parent="Tilesets/StaticBody3D" index="19" unique_id=537907872 instance=ExtResource("3_x7773")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 8, 0, 12)
+
+[node name="RetroTile43" parent="Tilesets/StaticBody3D" index="20" unique_id=700821951 instance=ExtResource("3_x7773")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 12, 0, 12)
+
+[node name="RetroTile44" parent="Tilesets/StaticBody3D" index="21" unique_id=1373196179 instance=ExtResource("3_x7773")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 16, 0, 12)
+
+[node name="RetroTile51" parent="Tilesets/StaticBody3D" index="22" unique_id=79202795 instance=ExtResource("3_x7773")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -16, 0, 12)
+
+[node name="RetroTile52" parent="Tilesets/StaticBody3D" index="23" unique_id=1631484358 instance=ExtResource("3_x7773")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -20, 0, 12)
+
+[node name="RetroTile54" parent="Tilesets/StaticBody3D" index="24" unique_id=442223657 instance=ExtResource("3_x7773")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 4, 0, 16)
+
+[node name="RetroTile55" parent="Tilesets/StaticBody3D" index="25" unique_id=357341973 instance=ExtResource("3_x7773")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 8, 0, 16)
+
+[node name="RetroTile56" parent="Tilesets/StaticBody3D" index="26" unique_id=1033796812 instance=ExtResource("3_x7773")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 12, 0, 16)
+
+[node name="RetroTile57" parent="Tilesets/StaticBody3D" index="27" unique_id=509138087 instance=ExtResource("3_x7773")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 16, 0, 16)
+
+[node name="RetroTile64" parent="Tilesets/StaticBody3D" index="28" unique_id=237528580 instance=ExtResource("3_x7773")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -16, 0, 16)
+
+[node name="RetroTile65" parent="Tilesets/StaticBody3D" index="29" unique_id=1651751404 instance=ExtResource("3_x7773")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -20, 0, 16)
+
+[node name="RetroTile67" parent="Tilesets/StaticBody3D" index="30" unique_id=804546456 instance=ExtResource("3_x7773")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 4, 0, 20)
+
+[node name="RetroTile68" parent="Tilesets/StaticBody3D" index="31" unique_id=143086160 instance=ExtResource("3_x7773")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 8, 0, 20)
+
+[node name="RetroTile69" parent="Tilesets/StaticBody3D" index="32" unique_id=942521782 instance=ExtResource("3_x7773")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 12, 0, 20)
+
+[node name="RetroTile70" parent="Tilesets/StaticBody3D" index="33" unique_id=519403383 instance=ExtResource("3_x7773")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 16, 0, 20)
+
+[node name="RetroTile77" parent="Tilesets/StaticBody3D" index="34" unique_id=168677468 instance=ExtResource("3_x7773")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -16, 0, 20)
+
+[node name="RetroTile78" parent="Tilesets/StaticBody3D" index="35" unique_id=1697032869 instance=ExtResource("3_x7773")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -20, 0, 20)
+
+[node name="RetroTile80" parent="Tilesets/StaticBody3D" index="36" unique_id=429733144 instance=ExtResource("3_x7773")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 4, 0, 24)
+
+[node name="RetroTile81" parent="Tilesets/StaticBody3D" index="37" unique_id=1576067533 instance=ExtResource("3_x7773")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 8, 0, 24)
+
+[node name="RetroTile82" parent="Tilesets/StaticBody3D" index="38" unique_id=1091512564 instance=ExtResource("3_x7773")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 12, 0, 24)
+
+[node name="RetroTile83" parent="Tilesets/StaticBody3D" index="39" unique_id=365377145 instance=ExtResource("3_x7773")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 16, 0, 24)
+
+[node name="RetroTile90" parent="Tilesets/StaticBody3D" index="40" unique_id=539687498 instance=ExtResource("3_x7773")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -16, 0, 24)
+
+[node name="RetroTile91" parent="Tilesets/StaticBody3D" index="41" unique_id=1687195988 instance=ExtResource("3_x7773")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -20, 0, 24)
+
+[node name="RetroTile93" parent="Tilesets/StaticBody3D" index="42" unique_id=506725932 instance=ExtResource("3_x7773")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 4, 0, 28)
+
+[node name="RetroTile94" parent="Tilesets/StaticBody3D" index="43" unique_id=543666548 instance=ExtResource("3_x7773")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 8, 0, 28)
+
+[node name="RetroTile95" parent="Tilesets/StaticBody3D" index="44" unique_id=642230032 instance=ExtResource("3_x7773")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 12, 0, 28)
+
+[node name="RetroTile96" parent="Tilesets/StaticBody3D" index="45" unique_id=234325559 instance=ExtResource("3_x7773")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 16, 0, 28)
+
+[node name="RetroTile103" parent="Tilesets/StaticBody3D" index="46" unique_id=665356574 instance=ExtResource("3_x7773")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -16, 0, 28)
+
+[node name="RetroTile104" parent="Tilesets/StaticBody3D" index="47" unique_id=2132585206 instance=ExtResource("3_x7773")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -20, 0, 28)
+
+[node name="RetroTile106" parent="Tilesets/StaticBody3D" index="48" unique_id=1132194848 instance=ExtResource("3_x7773")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 4, 0, 32)
+
+[node name="RetroTile107" parent="Tilesets/StaticBody3D" index="49" unique_id=1007993703 instance=ExtResource("3_x7773")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 8, 0, 32)
+
+[node name="RetroTile108" parent="Tilesets/StaticBody3D" index="50" unique_id=433446434 instance=ExtResource("3_x7773")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 12, 0, 32)
+
+[node name="RetroTile109" parent="Tilesets/StaticBody3D" index="51" unique_id=1901164133 instance=ExtResource("3_x7773")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 16, 0, 32)
+
+[node name="RetroTile116" parent="Tilesets/StaticBody3D" index="52" unique_id=1976785188 instance=ExtResource("3_x7773")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -16, 0, 32)
+
+[node name="RetroTile117" parent="Tilesets/StaticBody3D" index="53" unique_id=176611512 instance=ExtResource("3_x7773")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -20, 0, 32)
+
+[node name="RetroTile119" parent="Tilesets/StaticBody3D" index="54" unique_id=1483617887 instance=ExtResource("3_x7773")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 4, 0, 36)
+
+[node name="RetroTile120" parent="Tilesets/StaticBody3D" index="55" unique_id=1498011587 instance=ExtResource("3_x7773")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 8, 0, 36)
+
+[node name="RetroTile121" parent="Tilesets/StaticBody3D" index="56" unique_id=1788420852 instance=ExtResource("3_x7773")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 12, 0, 36)
+
+[node name="RetroTile122" parent="Tilesets/StaticBody3D" index="57" unique_id=1235774016 instance=ExtResource("3_x7773")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 16, 0, 36)
+
+[node name="RetroTile129" parent="Tilesets/StaticBody3D" index="58" unique_id=1605842906 instance=ExtResource("3_x7773")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -16, 0, 36)
+
+[node name="RetroTile130" parent="Tilesets/StaticBody3D" index="59" unique_id=2134472139 instance=ExtResource("3_x7773")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -20, 0, 36)
+
+[node name="RetroTile132" parent="Tilesets/StaticBody3D" index="60" unique_id=1546016308 instance=ExtResource("3_x7773")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 4, 0, 40)
+
+[node name="RetroTile133" parent="Tilesets/StaticBody3D" index="61" unique_id=1236336155 instance=ExtResource("3_x7773")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 8, 0, 40)
+
+[node name="RetroTile134" parent="Tilesets/StaticBody3D" index="62" unique_id=1988063673 instance=ExtResource("3_x7773")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 12, 0, 40)
+
+[node name="RetroTile135" parent="Tilesets/StaticBody3D" index="63" unique_id=164233300 instance=ExtResource("3_x7773")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 16, 0, 40)
+
+[node name="RetroTile142" parent="Tilesets/StaticBody3D" index="64" unique_id=167130173 instance=ExtResource("3_x7773")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -16, 0, 40)
+
+[node name="RetroTile143" parent="Tilesets/StaticBody3D" index="65" unique_id=382556365 instance=ExtResource("3_x7773")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -20, 0, 40)
+
+[node name="RetroTile145" parent="Tilesets/StaticBody3D" index="66" unique_id=1657371144 instance=ExtResource("3_x7773")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 4, 0, 44)
+
+[node name="RetroTile146" parent="Tilesets/StaticBody3D" index="67" unique_id=936102402 instance=ExtResource("3_x7773")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 8, 0, 44)
+
+[node name="RetroTile147" parent="Tilesets/StaticBody3D" index="68" unique_id=738554614 instance=ExtResource("3_x7773")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 12, 0, 44)
+
+[node name="RetroTile148" parent="Tilesets/StaticBody3D" index="69" unique_id=1390841702 instance=ExtResource("3_x7773")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 16, 0, 44)
+
+[node name="RetroTile155" parent="Tilesets/StaticBody3D" index="70" unique_id=1403155535 instance=ExtResource("3_x7773")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -16, 0, 44)
+
+[node name="RetroTile156" parent="Tilesets/StaticBody3D" index="71" unique_id=106545725 instance=ExtResource("3_x7773")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -20, 0, 44)
+
+[node name="RetroTile158" parent="Tilesets/StaticBody3D" index="72" unique_id=886795378 instance=ExtResource("3_x7773")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 4, 0, 48)
+
+[node name="RetroTile159" parent="Tilesets/StaticBody3D" index="73" unique_id=1812971918 instance=ExtResource("3_x7773")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 8, 0, 48)
+
+[node name="RetroTile160" parent="Tilesets/StaticBody3D" index="74" unique_id=1692611749 instance=ExtResource("3_x7773")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 12, 0, 48)
+
+[node name="RetroTile161" parent="Tilesets/StaticBody3D" index="75" unique_id=1957841684 instance=ExtResource("3_x7773")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 16, 0, 48)
+
+[node name="RetroTile168" parent="Tilesets/StaticBody3D" index="76" unique_id=436785958 instance=ExtResource("3_x7773")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -16, 0, 48)
+
+[node name="RetroTile169" parent="Tilesets/StaticBody3D" index="77" unique_id=2077976966 instance=ExtResource("3_x7773")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -20, 0, 48)
+
+[node name="RetroTile171" parent="Tilesets/StaticBody3D" index="78" unique_id=38274372 instance=ExtResource("3_x7773")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 4, 0, 52)
+
+[node name="RetroTile172" parent="Tilesets/StaticBody3D" index="79" unique_id=545964609 instance=ExtResource("3_x7773")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 8, 0, 52)
+
+[node name="RetroTile173" parent="Tilesets/StaticBody3D" index="80" unique_id=739108491 instance=ExtResource("3_x7773")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 12, 0, 52)
+
+[node name="RetroTile174" parent="Tilesets/StaticBody3D" index="81" unique_id=1309597804 instance=ExtResource("3_x7773")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 16, 0, 52)
+
+[node name="RetroTile181" parent="Tilesets/StaticBody3D" index="82" unique_id=1925641842 instance=ExtResource("3_x7773")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -16, 0, 52)
+
+[node name="RetroTile182" parent="Tilesets/StaticBody3D" index="83" unique_id=196664391 instance=ExtResource("3_x7773")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -20, 0, 52)
+
+[node name="RetroTile184" parent="Tilesets/StaticBody3D" index="84" unique_id=56681911 instance=ExtResource("3_x7773")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 4, 0, 56)
+
+[node name="RetroTile185" parent="Tilesets/StaticBody3D" index="85" unique_id=137426154 instance=ExtResource("3_x7773")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 8, 0, 56)
+
+[node name="RetroTile186" parent="Tilesets/StaticBody3D" index="86" unique_id=698294534 instance=ExtResource("3_x7773")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 12, 0, 56)
+
+[node name="RetroTile187" parent="Tilesets/StaticBody3D" index="87" unique_id=371647572 instance=ExtResource("3_x7773")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 16, 0, 56)
+
+[node name="RetroTile194" parent="Tilesets/StaticBody3D" index="88" unique_id=756007887 instance=ExtResource("3_x7773")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -16, 0, 56)
+
+[node name="RetroTile195" parent="Tilesets/StaticBody3D" index="89" unique_id=1460007951 instance=ExtResource("3_x7773")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -20, 0, 56)
+
+[node name="RetroTile197" parent="Tilesets/StaticBody3D" index="90" unique_id=42762256 instance=ExtResource("3_x7773")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 4, 0, 60)
+
+[node name="RetroTile198" parent="Tilesets/StaticBody3D" index="91" unique_id=1041559346 instance=ExtResource("3_x7773")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 8, 0, 60)
+
+[node name="RetroTile199" parent="Tilesets/StaticBody3D" index="92" unique_id=678413359 instance=ExtResource("3_x7773")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 12, 0, 60)
+
+[node name="RetroTile200" parent="Tilesets/StaticBody3D" index="93" unique_id=1668509044 instance=ExtResource("3_x7773")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 16, 0, 60)
+
+[node name="RetroTile207" parent="Tilesets/StaticBody3D" index="94" unique_id=1616772029 instance=ExtResource("3_x7773")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -16, 0, 60)
+
+[node name="RetroTile208" parent="Tilesets/StaticBody3D" index="95" unique_id=1236206356 instance=ExtResource("3_x7773")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -20, 0, 60)
+
+[node name="RetroTile210" parent="Tilesets/StaticBody3D" index="96" unique_id=758946859 instance=ExtResource("3_x7773")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 4, 0, 64)
+
+[node name="RetroTile211" parent="Tilesets/StaticBody3D" index="97" unique_id=133541844 instance=ExtResource("3_x7773")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 8, 0, 64)
+
+[node name="RetroTile212" parent="Tilesets/StaticBody3D" index="98" unique_id=1264258306 instance=ExtResource("3_x7773")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 12, 0, 64)
+
+[node name="RetroTile213" parent="Tilesets/StaticBody3D" index="99" unique_id=89891069 instance=ExtResource("3_x7773")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 16, 0, 64)
+
+[node name="RetroTile220" parent="Tilesets/StaticBody3D" index="100" unique_id=1737807820 instance=ExtResource("3_x7773")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -16, 0, 64)
+
+[node name="RetroTile221" parent="Tilesets/StaticBody3D" index="101" unique_id=791585844 instance=ExtResource("3_x7773")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -20, 0, 64)
+
+[node name="RetroTile223" parent="Tilesets/StaticBody3D" index="102" unique_id=788136165 instance=ExtResource("3_x7773")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 4, 0, 68)
+
+[node name="RetroTile224" parent="Tilesets/StaticBody3D" index="103" unique_id=1302452006 instance=ExtResource("3_x7773")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 8, 0, 68)
+
+[node name="RetroTile225" parent="Tilesets/StaticBody3D" index="104" unique_id=1003983140 instance=ExtResource("3_x7773")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 12, 0, 68)
+
+[node name="RetroTile226" parent="Tilesets/StaticBody3D" index="105" unique_id=2112545970 instance=ExtResource("3_x7773")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 16, 0, 68)
+
+[node name="RetroTile233" parent="Tilesets/StaticBody3D" index="106" unique_id=962955773 instance=ExtResource("3_x7773")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -16, 0, 68)
+
+[node name="RetroTile234" parent="Tilesets/StaticBody3D" index="107" unique_id=1588726616 instance=ExtResource("3_x7773")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -20, 0, 68)
+
+[node name="RetroTile236" parent="Tilesets/StaticBody3D" index="108" unique_id=1960097335 instance=ExtResource("3_x7773")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 4, 0, 72)
+
+[node name="RetroTile237" parent="Tilesets/StaticBody3D" index="109" unique_id=1807920476 instance=ExtResource("3_x7773")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 8, 0, 72)
+
+[node name="RetroTile238" parent="Tilesets/StaticBody3D" index="110" unique_id=178711145 instance=ExtResource("3_x7773")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 12, 0, 72)
+
+[node name="RetroTile239" parent="Tilesets/StaticBody3D" index="111" unique_id=1204527641 instance=ExtResource("3_x7773")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 16, 0, 72)
+
+[node name="RetroTile246" parent="Tilesets/StaticBody3D" index="112" unique_id=422752834 instance=ExtResource("3_x7773")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -16, 0, 72)
+
+[node name="RetroTile247" parent="Tilesets/StaticBody3D" index="113" unique_id=1744580711 instance=ExtResource("3_x7773")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -20, 0, 72)
+
+[node name="RetroTile249" parent="Tilesets/StaticBody3D" index="114" unique_id=2003884358 instance=ExtResource("3_x7773")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 4, 0, 76)
+
+[node name="RetroTile250" parent="Tilesets/StaticBody3D" index="115" unique_id=1435966729 instance=ExtResource("3_x7773")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 8, 0, 76)
+
+[node name="RetroTile251" parent="Tilesets/StaticBody3D" index="116" unique_id=1940524971 instance=ExtResource("3_x7773")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 12, 0, 76)
+
+[node name="RetroTile252" parent="Tilesets/StaticBody3D" index="117" unique_id=611079334 instance=ExtResource("3_x7773")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 16, 0, 76)
+
+[node name="RetroTile259" parent="Tilesets/StaticBody3D" index="118" unique_id=552736257 instance=ExtResource("3_x7773")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -16, 0, 76)
+
+[node name="RetroTile260" parent="Tilesets/StaticBody3D" index="119" unique_id=506509132 instance=ExtResource("3_x7773")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -20, 0, 76)
+
+[node name="RetroTile262" parent="Tilesets/StaticBody3D" index="120" unique_id=1590362803 instance=ExtResource("3_x7773")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 4, 0, 80)
+
+[node name="RetroTile263" parent="Tilesets/StaticBody3D" index="121" unique_id=1432803444 instance=ExtResource("3_x7773")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 8, 0, 80)
+
+[node name="RetroTile264" parent="Tilesets/StaticBody3D" index="122" unique_id=1945414344 instance=ExtResource("3_x7773")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 12, 0, 80)
+
+[node name="RetroTile265" parent="Tilesets/StaticBody3D" index="123" unique_id=407507496 instance=ExtResource("3_x7773")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 16, 0, 80)
+
+[node name="RetroTile272" parent="Tilesets/StaticBody3D" index="124" unique_id=41398177 instance=ExtResource("3_x7773")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -16, 0, 80)
+
+[node name="RetroTile273" parent="Tilesets/StaticBody3D" index="125" unique_id=1300913322 instance=ExtResource("3_x7773")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -20, 0, 80)
+
+[node name="RetroTile275" parent="Tilesets/StaticBody3D" index="126" unique_id=1129471208 instance=ExtResource("3_x7773")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 4, 0, 84)
+
+[node name="RetroTile276" parent="Tilesets/StaticBody3D" index="127" unique_id=2019904424 instance=ExtResource("3_x7773")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 8, 0, 84)
+
+[node name="RetroTile277" parent="Tilesets/StaticBody3D" index="128" unique_id=1908589644 instance=ExtResource("3_x7773")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 12, 0, 84)
+
+[node name="RetroTile278" parent="Tilesets/StaticBody3D" index="129" unique_id=138117800 instance=ExtResource("3_x7773")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 16, 0, 84)
+
+[node name="RetroTile285" parent="Tilesets/StaticBody3D" index="130" unique_id=2052848817 instance=ExtResource("3_x7773")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -16, 0, 84)
+
+[node name="RetroTile286" parent="Tilesets/StaticBody3D" index="131" unique_id=2020519052 instance=ExtResource("3_x7773")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -20, 0, 84)
+
+[node name="RetroTile288" parent="Tilesets/StaticBody3D" index="132" unique_id=1577395742 instance=ExtResource("3_x7773")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 4, 0, 88)
+
+[node name="RetroTile289" parent="Tilesets/StaticBody3D" index="133" unique_id=1347034841 instance=ExtResource("3_x7773")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 8, 0, 88)
+
+[node name="RetroTile290" parent="Tilesets/StaticBody3D" index="134" unique_id=1904205997 instance=ExtResource("3_x7773")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 12, 0, 88)
+
+[node name="RetroTile291" parent="Tilesets/StaticBody3D" index="135" unique_id=1061628538 instance=ExtResource("3_x7773")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 16, 0, 88)
+
+[node name="RetroTile298" parent="Tilesets/StaticBody3D" index="136" unique_id=600853664 instance=ExtResource("3_x7773")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -16, 0, 88)
+
+[node name="RetroTile299" parent="Tilesets/StaticBody3D" index="137" unique_id=1381853613 instance=ExtResource("3_x7773")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -20, 0, 88)
+
+[node name="RetroTile301" parent="Tilesets/StaticBody3D" index="138" unique_id=678945014 instance=ExtResource("3_x7773")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 4, 0, 92)
+
+[node name="RetroTile302" parent="Tilesets/StaticBody3D" index="139" unique_id=73413253 instance=ExtResource("3_x7773")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 8, 0, 92)
+
+[node name="RetroTile303" parent="Tilesets/StaticBody3D" index="140" unique_id=997402541 instance=ExtResource("3_x7773")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 12, 0, 92)
+
+[node name="RetroTile304" parent="Tilesets/StaticBody3D" index="141" unique_id=379783330 instance=ExtResource("3_x7773")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 16, 0, 92)
+
+[node name="RetroTile311" parent="Tilesets/StaticBody3D" index="142" unique_id=1250719272 instance=ExtResource("3_x7773")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -16, 0, 92)
+
+[node name="RetroTile312" parent="Tilesets/StaticBody3D" index="143" unique_id=69445403 instance=ExtResource("3_x7773")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -20, 0, 92)
+
+[node name="RetroTile314" parent="Tilesets/StaticBody3D" index="144" unique_id=1689307599 instance=ExtResource("3_x7773")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 4, 0, 96)
+
+[node name="RetroTile14" parent="Tilesets/StaticBody3D" index="145" unique_id=391785373 instance=ExtResource("3_x7773")]
+
+[node name="RetroTile19" parent="Tilesets/StaticBody3D" index="146" unique_id=1762248859 instance=ExtResource("3_x7773")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 4)
+
+[node name="RetroTile32" parent="Tilesets/StaticBody3D" index="147" unique_id=803668245 instance=ExtResource("3_x7773")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 8)
+
+[node name="RetroTile45" parent="Tilesets/StaticBody3D" index="148" unique_id=1204310865 instance=ExtResource("3_x7773")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 12)
+
+[node name="RetroTile58" parent="Tilesets/StaticBody3D" index="149" unique_id=866870375 instance=ExtResource("3_x7773")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 16)
+
+[node name="RetroTile71" parent="Tilesets/StaticBody3D" index="150" unique_id=227090407 instance=ExtResource("3_x7773")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 20)
+
+[node name="RetroTile84" parent="Tilesets/StaticBody3D" index="151" unique_id=1511042492 instance=ExtResource("3_x7773")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 24)
+
+[node name="RetroTile97" parent="Tilesets/StaticBody3D" index="152" unique_id=789720250 instance=ExtResource("3_x7773")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 28)
+
+[node name="RetroTile110" parent="Tilesets/StaticBody3D" index="153" unique_id=1628916308 instance=ExtResource("3_x7773")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 32)
+
+[node name="RetroTile123" parent="Tilesets/StaticBody3D" index="154" unique_id=1560482185 instance=ExtResource("3_x7773")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 36)
+
+[node name="RetroTile136" parent="Tilesets/StaticBody3D" index="155" unique_id=592538244 instance=ExtResource("3_x7773")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 40)
+
+[node name="RetroTile149" parent="Tilesets/StaticBody3D" index="156" unique_id=228775157 instance=ExtResource("3_x7773")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 44)
+
+[node name="RetroTile162" parent="Tilesets/StaticBody3D" index="157" unique_id=624703856 instance=ExtResource("3_x7773")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 48)
+
+[node name="RetroTile175" parent="Tilesets/StaticBody3D" index="158" unique_id=1989649289 instance=ExtResource("3_x7773")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 52)
+
+[node name="RetroTile188" parent="Tilesets/StaticBody3D" index="159" unique_id=1277205618 instance=ExtResource("3_x7773")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 56)
+
+[node name="RetroTile201" parent="Tilesets/StaticBody3D" index="160" unique_id=1703604452 instance=ExtResource("3_x7773")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 60)
+
+[node name="RetroTile214" parent="Tilesets/StaticBody3D" index="161" unique_id=1807790977 instance=ExtResource("3_x7773")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 64)
+
+[node name="RetroTile227" parent="Tilesets/StaticBody3D" index="162" unique_id=179039339 instance=ExtResource("3_x7773")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 68)
+
+[node name="RetroTile240" parent="Tilesets/StaticBody3D" index="163" unique_id=1916318554 instance=ExtResource("3_x7773")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 72)
+
+[node name="RetroTile253" parent="Tilesets/StaticBody3D" index="164" unique_id=1303223230 instance=ExtResource("3_x7773")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 76)
+
+[node name="RetroTile266" parent="Tilesets/StaticBody3D" index="165" unique_id=1438695948 instance=ExtResource("3_x7773")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 80)
+
+[node name="RetroTile279" parent="Tilesets/StaticBody3D" index="166" unique_id=141250878 instance=ExtResource("3_x7773")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 84)
+
+[node name="RetroTile292" parent="Tilesets/StaticBody3D" index="167" unique_id=248169153 instance=ExtResource("3_x7773")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 88)
+
+[node name="RetroTile305" parent="Tilesets/StaticBody3D" index="168" unique_id=2006633940 instance=ExtResource("3_x7773")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 92)
+
+[node name="RetroTile318" parent="Tilesets/StaticBody3D" index="169" unique_id=1511759143 instance=ExtResource("3_x7773")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 96)
+
+[node name="RetroTile20" parent="Tilesets/StaticBody3D" index="170" unique_id=1559822196 instance=ExtResource("3_x7773")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -4, 0, 0)
+
+[node name="RetroTile21" parent="Tilesets/StaticBody3D" index="171" unique_id=55268583 instance=ExtResource("3_x7773")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -4, 0, 4)
+
+[node name="RetroTile33" parent="Tilesets/StaticBody3D" index="172" unique_id=586558100 instance=ExtResource("3_x7773")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -4, 0, 8)
+
+[node name="RetroTile46" parent="Tilesets/StaticBody3D" index="173" unique_id=295121280 instance=ExtResource("3_x7773")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -4, 0, 12)
+
+[node name="RetroTile59" parent="Tilesets/StaticBody3D" index="174" unique_id=599215953 instance=ExtResource("3_x7773")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -4, 0, 16)
+
+[node name="RetroTile72" parent="Tilesets/StaticBody3D" index="175" unique_id=1546724758 instance=ExtResource("3_x7773")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -4, 0, 20)
+
+[node name="RetroTile85" parent="Tilesets/StaticBody3D" index="176" unique_id=93532323 instance=ExtResource("3_x7773")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -4, 0, 24)
+
+[node name="RetroTile98" parent="Tilesets/StaticBody3D" index="177" unique_id=1909478223 instance=ExtResource("3_x7773")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -4, 0, 28)
+
+[node name="RetroTile111" parent="Tilesets/StaticBody3D" index="178" unique_id=1351416761 instance=ExtResource("3_x7773")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -4, 0, 32)
+
+[node name="RetroTile124" parent="Tilesets/StaticBody3D" index="179" unique_id=1838566733 instance=ExtResource("3_x7773")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -4, 0, 36)
+
+[node name="RetroTile137" parent="Tilesets/StaticBody3D" index="180" unique_id=1515591546 instance=ExtResource("3_x7773")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -4, 0, 40)
+
+[node name="RetroTile150" parent="Tilesets/StaticBody3D" index="181" unique_id=560549037 instance=ExtResource("3_x7773")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -4, 0, 44)
+
+[node name="RetroTile163" parent="Tilesets/StaticBody3D" index="182" unique_id=1811208450 instance=ExtResource("3_x7773")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -4, 0, 48)
+
+[node name="RetroTile176" parent="Tilesets/StaticBody3D" index="183" unique_id=1778128637 instance=ExtResource("3_x7773")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -4, 0, 52)
+
+[node name="RetroTile189" parent="Tilesets/StaticBody3D" index="184" unique_id=852776022 instance=ExtResource("3_x7773")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -4, 0, 56)
+
+[node name="RetroTile202" parent="Tilesets/StaticBody3D" index="185" unique_id=111102790 instance=ExtResource("3_x7773")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -4, 0, 60)
+
+[node name="RetroTile215" parent="Tilesets/StaticBody3D" index="186" unique_id=1698467326 instance=ExtResource("3_x7773")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -4, 0, 64)
+
+[node name="RetroTile228" parent="Tilesets/StaticBody3D" index="187" unique_id=183083381 instance=ExtResource("3_x7773")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -4, 0, 68)
+
+[node name="RetroTile241" parent="Tilesets/StaticBody3D" index="188" unique_id=1033332587 instance=ExtResource("3_x7773")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -4, 0, 72)
+
+[node name="RetroTile254" parent="Tilesets/StaticBody3D" index="189" unique_id=4197603 instance=ExtResource("3_x7773")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -4, 0, 76)
+
+[node name="RetroTile267" parent="Tilesets/StaticBody3D" index="190" unique_id=1661165828 instance=ExtResource("3_x7773")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -4, 0, 80)
+
+[node name="RetroTile280" parent="Tilesets/StaticBody3D" index="191" unique_id=279690164 instance=ExtResource("3_x7773")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -4, 0, 84)
+
+[node name="RetroTile293" parent="Tilesets/StaticBody3D" index="192" unique_id=1303962577 instance=ExtResource("3_x7773")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -4, 0, 88)
+
+[node name="RetroTile306" parent="Tilesets/StaticBody3D" index="193" unique_id=1091553151 instance=ExtResource("3_x7773")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -4, 0, 92)
+
+[node name="RetroTile319" parent="Tilesets/StaticBody3D" index="194" unique_id=608903936 instance=ExtResource("3_x7773")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -4, 0, 96)
+
+[node name="RetroTile22" parent="Tilesets/StaticBody3D" index="195" unique_id=1610732246 instance=ExtResource("3_x7773")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -8, 0, 0)
+
+[node name="RetroTile23" parent="Tilesets/StaticBody3D" index="196" unique_id=596621201 instance=ExtResource("3_x7773")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -8, 0, 4)
+
+[node name="RetroTile34" parent="Tilesets/StaticBody3D" index="197" unique_id=1284595028 instance=ExtResource("3_x7773")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -8, 0, 8)
+
+[node name="RetroTile47" parent="Tilesets/StaticBody3D" index="198" unique_id=805647752 instance=ExtResource("3_x7773")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -8, 0, 12)
+
+[node name="RetroTile60" parent="Tilesets/StaticBody3D" index="199" unique_id=302084025 instance=ExtResource("3_x7773")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -8, 0, 16)
+
+[node name="RetroTile73" parent="Tilesets/StaticBody3D" index="200" unique_id=212372629 instance=ExtResource("3_x7773")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -8, 0, 20)
+
+[node name="RetroTile86" parent="Tilesets/StaticBody3D" index="201" unique_id=1914974646 instance=ExtResource("3_x7773")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -8, 0, 24)
+
+[node name="RetroTile99" parent="Tilesets/StaticBody3D" index="202" unique_id=1348613883 instance=ExtResource("3_x7773")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -8, 0, 28)
+
+[node name="RetroTile112" parent="Tilesets/StaticBody3D" index="203" unique_id=1589500714 instance=ExtResource("3_x7773")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -8, 0, 32)
+
+[node name="RetroTile125" parent="Tilesets/StaticBody3D" index="204" unique_id=291396215 instance=ExtResource("3_x7773")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -8, 0, 36)
+
+[node name="RetroTile138" parent="Tilesets/StaticBody3D" index="205" unique_id=1424099930 instance=ExtResource("3_x7773")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -8, 0, 40)
+
+[node name="RetroTile151" parent="Tilesets/StaticBody3D" index="206" unique_id=812565379 instance=ExtResource("3_x7773")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -8, 0, 44)
+
+[node name="RetroTile164" parent="Tilesets/StaticBody3D" index="207" unique_id=303026087 instance=ExtResource("3_x7773")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -8, 0, 48)
+
+[node name="RetroTile177" parent="Tilesets/StaticBody3D" index="208" unique_id=2000337118 instance=ExtResource("3_x7773")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -8, 0, 52)
+
+[node name="RetroTile190" parent="Tilesets/StaticBody3D" index="209" unique_id=1867649012 instance=ExtResource("3_x7773")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -8, 0, 56)
+
+[node name="RetroTile203" parent="Tilesets/StaticBody3D" index="210" unique_id=1590011394 instance=ExtResource("3_x7773")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -8, 0, 60)
+
+[node name="RetroTile216" parent="Tilesets/StaticBody3D" index="211" unique_id=1210335975 instance=ExtResource("3_x7773")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -8, 0, 64)
+
+[node name="RetroTile229" parent="Tilesets/StaticBody3D" index="212" unique_id=1699452199 instance=ExtResource("3_x7773")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -8, 0, 68)
+
+[node name="RetroTile242" parent="Tilesets/StaticBody3D" index="213" unique_id=1398179643 instance=ExtResource("3_x7773")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -8, 0, 72)
+
+[node name="RetroTile255" parent="Tilesets/StaticBody3D" index="214" unique_id=387436070 instance=ExtResource("3_x7773")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -8, 0, 76)
+
+[node name="RetroTile268" parent="Tilesets/StaticBody3D" index="215" unique_id=2084547778 instance=ExtResource("3_x7773")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -8, 0, 80)
+
+[node name="RetroTile281" parent="Tilesets/StaticBody3D" index="216" unique_id=1134399166 instance=ExtResource("3_x7773")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -8, 0, 84)
+
+[node name="RetroTile294" parent="Tilesets/StaticBody3D" index="217" unique_id=1605971077 instance=ExtResource("3_x7773")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -8, 0, 88)
+
+[node name="RetroTile307" parent="Tilesets/StaticBody3D" index="218" unique_id=494424734 instance=ExtResource("3_x7773")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -8, 0, 92)
+
+[node name="RetroTile320" parent="Tilesets/StaticBody3D" index="219" unique_id=313886014 instance=ExtResource("3_x7773")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -8, 0, 96)
+
+[node name="RetroTile24" parent="Tilesets/StaticBody3D" index="220" unique_id=240731988 instance=ExtResource("3_x7773")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -12, 0, 0)
+
+[node name="RetroTile27" parent="Tilesets/StaticBody3D" index="221" unique_id=49212028 instance=ExtResource("3_x7773")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -12, 0, 4)
+
+[node name="RetroTile35" parent="Tilesets/StaticBody3D" index="222" unique_id=1356408026 instance=ExtResource("3_x7773")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -12, 0, 8)
+
+[node name="RetroTile48" parent="Tilesets/StaticBody3D" index="223" unique_id=200872711 instance=ExtResource("3_x7773")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -12, 0, 12)
+
+[node name="RetroTile61" parent="Tilesets/StaticBody3D" index="224" unique_id=1049405369 instance=ExtResource("3_x7773")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -12, 0, 16)
+
+[node name="RetroTile74" parent="Tilesets/StaticBody3D" index="225" unique_id=1972795137 instance=ExtResource("3_x7773")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -12, 0, 20)
+
+[node name="RetroTile87" parent="Tilesets/StaticBody3D" index="226" unique_id=540554796 instance=ExtResource("3_x7773")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -12, 0, 24)
+
+[node name="RetroTile100" parent="Tilesets/StaticBody3D" index="227" unique_id=1658125274 instance=ExtResource("3_x7773")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -12, 0, 28)
+
+[node name="RetroTile113" parent="Tilesets/StaticBody3D" index="228" unique_id=188397213 instance=ExtResource("3_x7773")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -12, 0, 32)
+
+[node name="RetroTile126" parent="Tilesets/StaticBody3D" index="229" unique_id=1575058985 instance=ExtResource("3_x7773")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -12, 0, 36)
+
+[node name="RetroTile139" parent="Tilesets/StaticBody3D" index="230" unique_id=1064885309 instance=ExtResource("3_x7773")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -12, 0, 40)
+
+[node name="RetroTile152" parent="Tilesets/StaticBody3D" index="231" unique_id=821510272 instance=ExtResource("3_x7773")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -12, 0, 44)
+
+[node name="RetroTile165" parent="Tilesets/StaticBody3D" index="232" unique_id=1388675706 instance=ExtResource("3_x7773")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -12, 0, 48)
+
+[node name="RetroTile178" parent="Tilesets/StaticBody3D" index="233" unique_id=77553124 instance=ExtResource("3_x7773")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -12, 0, 52)
+
+[node name="RetroTile191" parent="Tilesets/StaticBody3D" index="234" unique_id=2086498412 instance=ExtResource("3_x7773")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -12, 0, 56)
+
+[node name="RetroTile204" parent="Tilesets/StaticBody3D" index="235" unique_id=184925840 instance=ExtResource("3_x7773")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -12, 0, 60)
+
+[node name="RetroTile217" parent="Tilesets/StaticBody3D" index="236" unique_id=1376044956 instance=ExtResource("3_x7773")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -12, 0, 64)
+
+[node name="RetroTile230" parent="Tilesets/StaticBody3D" index="237" unique_id=788756127 instance=ExtResource("3_x7773")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -12, 0, 68)
+
+[node name="RetroTile243" parent="Tilesets/StaticBody3D" index="238" unique_id=1443920462 instance=ExtResource("3_x7773")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -12, 0, 72)
+
+[node name="RetroTile256" parent="Tilesets/StaticBody3D" index="239" unique_id=730114280 instance=ExtResource("3_x7773")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -12, 0, 76)
+
+[node name="RetroTile269" parent="Tilesets/StaticBody3D" index="240" unique_id=189238930 instance=ExtResource("3_x7773")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -12, 0, 80)
+
+[node name="RetroTile282" parent="Tilesets/StaticBody3D" index="241" unique_id=188003972 instance=ExtResource("3_x7773")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -12, 0, 84)
+
+[node name="RetroTile295" parent="Tilesets/StaticBody3D" index="242" unique_id=976107483 instance=ExtResource("3_x7773")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -12, 0, 88)
+
+[node name="RetroTile308" parent="Tilesets/StaticBody3D" index="243" unique_id=1332623399 instance=ExtResource("3_x7773")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -12, 0, 92)
+
+[node name="RetroTile321" parent="Tilesets/StaticBody3D" index="244" unique_id=2096675416 instance=ExtResource("3_x7773")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -12, 0, 96)
+
+[node name="RetroTile315" parent="Tilesets/StaticBody3D" index="245" unique_id=581449000 instance=ExtResource("3_x7773")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 8, 0, 96)
+
+[node name="RetroTile316" parent="Tilesets/StaticBody3D" index="246" unique_id=741216102 instance=ExtResource("3_x7773")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 12, 0, 96)
+
+[node name="RetroTile317" parent="Tilesets/StaticBody3D" index="247" unique_id=1037870867 instance=ExtResource("3_x7773")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 16, 0, 96)
+
+[node name="RetroTile324" parent="Tilesets/StaticBody3D" index="248" unique_id=140777652 instance=ExtResource("3_x7773")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -16, 0, 96)
+
+[node name="RetroTile325" parent="Tilesets/StaticBody3D" index="249" unique_id=228623631 instance=ExtResource("3_x7773")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -20, 0, 96)
+
+[node name="RetroTile328" parent="Tilesets/StaticBody3D" index="250" unique_id=1408916301 instance=ExtResource("3_x7773")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 8, 0, 100)
+
+[node name="RetroTile329" parent="Tilesets/StaticBody3D" index="251" unique_id=1352665404 instance=ExtResource("3_x7773")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 12, 0, 100)
+
+[node name="RetroTile330" parent="Tilesets/StaticBody3D" index="252" unique_id=448382470 instance=ExtResource("3_x7773")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 16, 0, 100)
+
+[node name="RetroTile337" parent="Tilesets/StaticBody3D" index="253" unique_id=209875757 instance=ExtResource("3_x7773")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -16, 0, 100)
+
+[node name="RetroTile338" parent="Tilesets/StaticBody3D" index="254" unique_id=1487486259 instance=ExtResource("3_x7773")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -20, 0, 100)
+
+[node name="RetroTile341" parent="Tilesets/StaticBody3D" index="255" unique_id=281377877 instance=ExtResource("3_x7773")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 8, 0, 104)
+
+[node name="RetroTile342" parent="Tilesets/StaticBody3D" index="256" unique_id=1855315988 instance=ExtResource("3_x7773")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 12, 0, 104)
+
+[node name="RetroTile343" parent="Tilesets/StaticBody3D" index="257" unique_id=924221386 instance=ExtResource("3_x7773")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 16, 0, 104)
+
+[node name="RetroTile350" parent="Tilesets/StaticBody3D" index="258" unique_id=1215127861 instance=ExtResource("3_x7773")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -16, 0, 104)
+
+[node name="RetroTile351" parent="Tilesets/StaticBody3D" index="259" unique_id=1906953903 instance=ExtResource("3_x7773")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -20, 0, 104)
+
+[node name="RetroTile354" parent="Tilesets/StaticBody3D" index="260" unique_id=1604889350 instance=ExtResource("3_x7773")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 8, 0, 108)
+
+[node name="RetroTile331" parent="Tilesets/StaticBody3D" index="261" unique_id=1197919261 instance=ExtResource("3_x7773")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 4, 0, 100)
+
+[node name="RetroTile344" parent="Tilesets/StaticBody3D" index="262" unique_id=647724080 instance=ExtResource("3_x7773")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 4, 0, 104)
+
+[node name="RetroTile357" parent="Tilesets/StaticBody3D" index="263" unique_id=1945611746 instance=ExtResource("3_x7773")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 4, 0, 108)
+
+[node name="RetroTile332" parent="Tilesets/StaticBody3D" index="264" unique_id=1421579301 instance=ExtResource("3_x7773")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 100)
+
+[node name="RetroTile345" parent="Tilesets/StaticBody3D" index="265" unique_id=97700685 instance=ExtResource("3_x7773")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 104)
+
+[node name="RetroTile358" parent="Tilesets/StaticBody3D" index="266" unique_id=1347940420 instance=ExtResource("3_x7773")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 108)
+
+[node name="RetroTile333" parent="Tilesets/StaticBody3D" index="267" unique_id=370511634 instance=ExtResource("3_x7773")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -4, 0, 100)
+
+[node name="RetroTile346" parent="Tilesets/StaticBody3D" index="268" unique_id=1730351867 instance=ExtResource("3_x7773")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -4, 0, 104)
+
+[node name="RetroTile359" parent="Tilesets/StaticBody3D" index="269" unique_id=1498772283 instance=ExtResource("3_x7773")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -4, 0, 108)
+
+[node name="RetroTile334" parent="Tilesets/StaticBody3D" index="270" unique_id=2062706964 instance=ExtResource("3_x7773")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -8, 0, 100)
+
+[node name="RetroTile347" parent="Tilesets/StaticBody3D" index="271" unique_id=2134708354 instance=ExtResource("3_x7773")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -8, 0, 104)
+
+[node name="RetroTile360" parent="Tilesets/StaticBody3D" index="272" unique_id=186828682 instance=ExtResource("3_x7773")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -8, 0, 108)
+
+[node name="RetroTile335" parent="Tilesets/StaticBody3D" index="273" unique_id=1945222247 instance=ExtResource("3_x7773")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -12, 0, 100)
+
+[node name="RetroTile348" parent="Tilesets/StaticBody3D" index="274" unique_id=19674966 instance=ExtResource("3_x7773")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -12, 0, 104)
+
+[node name="RetroTile361" parent="Tilesets/StaticBody3D" index="275" unique_id=1572878442 instance=ExtResource("3_x7773")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -12, 0, 108)
+
+[node name="RetroTile355" parent="Tilesets/StaticBody3D" index="276" unique_id=970169708 instance=ExtResource("3_x7773")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 12, 0, 108)
+
+[node name="RetroTile356" parent="Tilesets/StaticBody3D" index="277" unique_id=1355794052 instance=ExtResource("3_x7773")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 16, 0, 108)
+
+[node name="RetroTile363" parent="Tilesets/StaticBody3D" index="278" unique_id=1888401598 instance=ExtResource("3_x7773")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -16, 0, 108)
+
+[node name="RetroTile364" parent="Tilesets/StaticBody3D" index="279" unique_id=1136679003 instance=ExtResource("3_x7773")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -20, 0, 108)
+
+[node name="RetroTile367" parent="Tilesets/StaticBody3D" index="280" unique_id=1620167755 instance=ExtResource("3_x7773")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 8, 0, 112)
+
+[node name="RetroTile368" parent="Tilesets/StaticBody3D" index="281" unique_id=1315460183 instance=ExtResource("3_x7773")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 12, 0, 112)
+
+[node name="RetroTile369" parent="Tilesets/StaticBody3D" index="282" unique_id=1979216718 instance=ExtResource("3_x7773")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 16, 0, 112)
+
+[node name="RetroTile375" parent="Tilesets/StaticBody3D" index="283" unique_id=864435320 instance=ExtResource("3_x7773")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -12, 0, 112)
+
+[node name="RetroTile376" parent="Tilesets/StaticBody3D" index="284" unique_id=848789019 instance=ExtResource("3_x7773")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -16, 0, 112)
+
+[node name="RetroTile377" parent="Tilesets/StaticBody3D" index="285" unique_id=531795000 instance=ExtResource("3_x7773")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -20, 0, 112)
+
+[node name="RetroTile380" parent="Tilesets/StaticBody3D" index="286" unique_id=314148691 instance=ExtResource("3_x7773")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 8, 0, 116)
+
+[node name="RetroTile381" parent="Tilesets/StaticBody3D" index="287" unique_id=2131249621 instance=ExtResource("3_x7773")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 12, 0, 116)
+
+[node name="RetroTile382" parent="Tilesets/StaticBody3D" index="288" unique_id=219309223 instance=ExtResource("3_x7773")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 16, 0, 116)
+
+[node name="RetroTile388" parent="Tilesets/StaticBody3D" index="289" unique_id=781408739 instance=ExtResource("3_x7773")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -12, 0, 116)
+
+[node name="RetroTile389" parent="Tilesets/StaticBody3D" index="290" unique_id=851919860 instance=ExtResource("3_x7773")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -16, 0, 116)
+
+[node name="RetroTile390" parent="Tilesets/StaticBody3D" index="291" unique_id=586460510 instance=ExtResource("3_x7773")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -20, 0, 116)
+
+[node name="RetroTile393" parent="Tilesets/StaticBody3D" index="292" unique_id=989300834 instance=ExtResource("3_x7773")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 8, 0, 120)
+
+[node name="RetroTile394" parent="Tilesets/StaticBody3D" index="293" unique_id=1734727568 instance=ExtResource("3_x7773")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 12, 0, 120)
+
+[node name="RetroTile395" parent="Tilesets/StaticBody3D" index="294" unique_id=1944055776 instance=ExtResource("3_x7773")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 16, 0, 120)
+
+[node name="RetroTile401" parent="Tilesets/StaticBody3D" index="295" unique_id=1737664480 instance=ExtResource("3_x7773")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -12, 0, 120)
+
+[node name="RetroTile402" parent="Tilesets/StaticBody3D" index="296" unique_id=1912659253 instance=ExtResource("3_x7773")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -16, 0, 120)
+
+[node name="RetroTile403" parent="Tilesets/StaticBody3D" index="297" unique_id=15750610 instance=ExtResource("3_x7773")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -20, 0, 120)
+
+[node name="RetroTile406" parent="Tilesets/StaticBody3D" index="298" unique_id=208225261 instance=ExtResource("3_x7773")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 8, 0, 124)
+
+[node name="RetroTile407" parent="Tilesets/StaticBody3D" index="299" unique_id=1792612988 instance=ExtResource("3_x7773")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 12, 0, 124)
+
+[node name="RetroTile408" parent="Tilesets/StaticBody3D" index="300" unique_id=1064916386 instance=ExtResource("3_x7773")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 16, 0, 124)
+
+[node name="RetroTile414" parent="Tilesets/StaticBody3D" index="301" unique_id=566231346 instance=ExtResource("3_x7773")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -12, 0, 124)
+
+[node name="RetroTile415" parent="Tilesets/StaticBody3D" index="302" unique_id=2137940804 instance=ExtResource("3_x7773")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -16, 0, 124)
+
+[node name="RetroTile416" parent="Tilesets/StaticBody3D" index="303" unique_id=957147609 instance=ExtResource("3_x7773")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -20, 0, 124)
+
+[node name="RetroTile419" parent="Tilesets/StaticBody3D" index="304" unique_id=665201255 instance=ExtResource("3_x7773")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 8, 0, 128)
+
+[node name="RetroTile420" parent="Tilesets/StaticBody3D" index="305" unique_id=1620122406 instance=ExtResource("3_x7773")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 12, 0, 128)
+
+[node name="RetroTile421" parent="Tilesets/StaticBody3D" index="306" unique_id=1562438589 instance=ExtResource("3_x7773")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 16, 0, 128)
+
+[node name="RetroTile427" parent="Tilesets/StaticBody3D" index="307" unique_id=230399000 instance=ExtResource("3_x7773")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -12, 0, 128)
+
+[node name="RetroTile428" parent="Tilesets/StaticBody3D" index="308" unique_id=165155097 instance=ExtResource("3_x7773")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -16, 0, 128)
+
+[node name="RetroTile429" parent="Tilesets/StaticBody3D" index="309" unique_id=2111744066 instance=ExtResource("3_x7773")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -20, 0, 128)
+
+[node name="RetroTile432" parent="Tilesets/StaticBody3D" index="310" unique_id=1068316654 instance=ExtResource("3_x7773")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 8, 0, 132)
+
+[node name="RetroTile433" parent="Tilesets/StaticBody3D" index="311" unique_id=1223570709 instance=ExtResource("3_x7773")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 12, 0, 132)
+
+[node name="RetroTile434" parent="Tilesets/StaticBody3D" index="312" unique_id=1193978710 instance=ExtResource("3_x7773")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 16, 0, 132)
+
+[node name="RetroTile440" parent="Tilesets/StaticBody3D" index="313" unique_id=392843832 instance=ExtResource("3_x7773")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -12, 0, 132)
+
+[node name="RetroTile441" parent="Tilesets/StaticBody3D" index="314" unique_id=384948852 instance=ExtResource("3_x7773")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -16, 0, 132)
+
+[node name="RetroTile442" parent="Tilesets/StaticBody3D" index="315" unique_id=1361682975 instance=ExtResource("3_x7773")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -20, 0, 132)
+
+[node name="RetroTile445" parent="Tilesets/StaticBody3D" index="316" unique_id=1611462087 instance=ExtResource("3_x7773")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 8, 0, 136)
+
+[node name="RetroTile446" parent="Tilesets/StaticBody3D" index="317" unique_id=880795422 instance=ExtResource("3_x7773")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 12, 0, 136)
+
+[node name="RetroTile447" parent="Tilesets/StaticBody3D" index="318" unique_id=124452026 instance=ExtResource("3_x7773")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 16, 0, 136)
+
+[node name="RetroTile453" parent="Tilesets/StaticBody3D" index="319" unique_id=914400120 instance=ExtResource("3_x7773")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -12, 0, 136)
+
+[node name="RetroTile378" parent="Tilesets/StaticBody3D" index="320" unique_id=836652911 instance=ExtResource("3_x7773")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -8, 0, 112)
+
+[node name="RetroTile391" parent="Tilesets/StaticBody3D" index="321" unique_id=783944421 instance=ExtResource("3_x7773")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -8, 0, 116)
+
+[node name="RetroTile404" parent="Tilesets/StaticBody3D" index="322" unique_id=2053230417 instance=ExtResource("3_x7773")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -8, 0, 120)
+
+[node name="RetroTile417" parent="Tilesets/StaticBody3D" index="323" unique_id=1442347704 instance=ExtResource("3_x7773")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -8, 0, 124)
+
+[node name="RetroTile430" parent="Tilesets/StaticBody3D" index="324" unique_id=1729846496 instance=ExtResource("3_x7773")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -8, 0, 128)
+
+[node name="RetroTile443" parent="Tilesets/StaticBody3D" index="325" unique_id=1719472579 instance=ExtResource("3_x7773")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -8, 0, 132)
+
+[node name="RetroTile456" parent="Tilesets/StaticBody3D" index="326" unique_id=1086143639 instance=ExtResource("3_x7773")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -8, 0, 136)
+
+[node name="RetroTile379" parent="Tilesets/StaticBody3D" index="327" unique_id=941081655 instance=ExtResource("3_x7773")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -4, 0, 112)
+
+[node name="RetroTile392" parent="Tilesets/StaticBody3D" index="328" unique_id=1387074748 instance=ExtResource("3_x7773")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -4, 0, 116)
+
+[node name="RetroTile405" parent="Tilesets/StaticBody3D" index="329" unique_id=74551617 instance=ExtResource("3_x7773")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -4, 0, 120)
+
+[node name="RetroTile418" parent="Tilesets/StaticBody3D" index="330" unique_id=527991974 instance=ExtResource("3_x7773")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -4, 0, 124)
+
+[node name="RetroTile431" parent="Tilesets/StaticBody3D" index="331" unique_id=1579943110 instance=ExtResource("3_x7773")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -4, 0, 128)
+
+[node name="RetroTile444" parent="Tilesets/StaticBody3D" index="332" unique_id=217323285 instance=ExtResource("3_x7773")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -4, 0, 132)
+
+[node name="RetroTile457" parent="Tilesets/StaticBody3D" index="333" unique_id=1078570475 instance=ExtResource("3_x7773")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -4, 0, 136)
+
+[node name="RetroTile383" parent="Tilesets/StaticBody3D" index="334" unique_id=1039866570 instance=ExtResource("3_x7773")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 112)
+
+[node name="RetroTile396" parent="Tilesets/StaticBody3D" index="335" unique_id=1050371134 instance=ExtResource("3_x7773")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 116)
+
+[node name="RetroTile409" parent="Tilesets/StaticBody3D" index="336" unique_id=485728246 instance=ExtResource("3_x7773")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 120)
+
+[node name="RetroTile422" parent="Tilesets/StaticBody3D" index="337" unique_id=1757936347 instance=ExtResource("3_x7773")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 124)
+
+[node name="RetroTile435" parent="Tilesets/StaticBody3D" index="338" unique_id=137520254 instance=ExtResource("3_x7773")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 128)
+
+[node name="RetroTile448" parent="Tilesets/StaticBody3D" index="339" unique_id=1876832542 instance=ExtResource("3_x7773")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 132)
+
+[node name="RetroTile458" parent="Tilesets/StaticBody3D" index="340" unique_id=992689670 instance=ExtResource("3_x7773")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 136)
+
+[node name="RetroTile384" parent="Tilesets/StaticBody3D" index="341" unique_id=943156774 instance=ExtResource("3_x7773")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 4, 0, 112)
+
+[node name="RetroTile397" parent="Tilesets/StaticBody3D" index="342" unique_id=838027476 instance=ExtResource("3_x7773")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 4, 0, 116)
+
+[node name="RetroTile410" parent="Tilesets/StaticBody3D" index="343" unique_id=1825872291 instance=ExtResource("3_x7773")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 4, 0, 120)
+
+[node name="RetroTile423" parent="Tilesets/StaticBody3D" index="344" unique_id=47167757 instance=ExtResource("3_x7773")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 4, 0, 124)
+
+[node name="RetroTile436" parent="Tilesets/StaticBody3D" index="345" unique_id=1281274117 instance=ExtResource("3_x7773")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 4, 0, 128)
+
+[node name="RetroTile449" parent="Tilesets/StaticBody3D" index="346" unique_id=129394685 instance=ExtResource("3_x7773")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 4, 0, 132)
+
+[node name="RetroTile459" parent="Tilesets/StaticBody3D" index="347" unique_id=1541935597 instance=ExtResource("3_x7773")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 4, 0, 136)
+
+[node name="RetroTile454" parent="Tilesets/StaticBody3D" index="348" unique_id=235931214 instance=ExtResource("3_x7773")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -16, 0, 136)
+
+[node name="RetroTile455" parent="Tilesets/StaticBody3D" index="349" unique_id=1670591230 instance=ExtResource("3_x7773")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -20, 0, 136)
+
+[node name="GridMap" type="GridMap" parent="Tilesets" index="1" unique_id=305708064]
+mesh_library = ExtResource("2_u3eju")
+cell_size = Vector3(4, 1, 4)
+data = {
+"cells": PackedInt32Array(0, 0, 0, 65535, 65535, 0, 65535, 0, 0, 0, 65535, 0, 1, 0, 0, 1, 65535, 0, 65534, 0, 0, 65534, 65535, 0, 65533, 0, 0, 65533, 65535, 0, 3, 0, 0, 3, 65535, 0, 2, 65535, 0, 2, 0, 0, 65532, 0, 0, 65532, 65535, 0, 65531, 65535, 0, 65531, 0, 0, 4, 0, 0, 4, 65535, 0, 65531, 1, 0, 65531, 2, 0, 65531, 3, 0, 65531, 4, 0, 65531, 5, 0, 65531, 6, 0, 65531, 7, 0, 65531, 8, 0, 65531, 9, 0, 65531, 10, 0, 65531, 11, 0, 65531, 12, 0, 65531, 13, 0, 65531, 14, 0, 65531, 15, 0, 65531, 16, 0, 65531, 17, 0, 65531, 18, 0, 65531, 19, 0, 65531, 20, 0, 65531, 21, 0, 65532, 1, 0, 65532, 2, 0, 65532, 3, 0, 65532, 4, 0, 65532, 5, 0, 65532, 6, 0, 65532, 7, 0, 65532, 8, 0, 65532, 9, 0, 65532, 10, 0, 65532, 11, 0, 65532, 12, 0, 65532, 13, 0, 65532, 14, 0, 65532, 15, 0, 65532, 16, 0, 65532, 17, 0, 65532, 18, 0, 65532, 19, 0, 65532, 20, 0, 65532, 21, 0, 65533, 1, 0, 65533, 2, 0, 65533, 3, 0, 65533, 4, 0, 65533, 5, 0, 65533, 6, 0, 65533, 7, 0, 65533, 8, 0, 65533, 9, 0, 65533, 10, 0, 65533, 11, 0, 65533, 12, 0, 65533, 13, 0, 65533, 14, 0, 65533, 15, 0, 65533, 16, 0, 65533, 17, 0, 65533, 18, 0, 65533, 19, 0, 65533, 20, 0, 65533, 21, 0, 65534, 1, 0, 65534, 2, 0, 65534, 3, 0, 65534, 4, 0, 65534, 5, 0, 65534, 6, 0, 65534, 7, 0, 65534, 8, 0, 65534, 9, 0, 65534, 10, 0, 65534, 11, 0, 65534, 12, 0, 65534, 13, 0, 65534, 14, 0, 65534, 15, 0, 65534, 16, 0, 65534, 17, 0, 65534, 18, 0, 65534, 19, 0, 65534, 20, 0, 65534, 21, 0, 65535, 1, 0, 65535, 2, 0, 65535, 3, 0, 65535, 4, 0, 65535, 5, 0, 65535, 6, 0, 65535, 7, 0, 65535, 8, 0, 65535, 9, 0, 65535, 10, 0, 65535, 11, 0, 65535, 12, 0, 65535, 13, 0, 65535, 14, 0, 65535, 15, 0, 65535, 16, 0, 65535, 17, 0, 65535, 18, 0, 65535, 19, 0, 65535, 20, 0, 65535, 21, 0, 0, 1, 0, 0, 2, 0, 0, 3, 0, 0, 4, 0, 0, 5, 0, 0, 6, 0, 0, 7, 0, 0, 8, 0, 0, 9, 0, 0, 10, 0, 0, 11, 0, 0, 12, 0, 0, 13, 0, 0, 14, 0, 0, 15, 0, 0, 16, 0, 0, 17, 0, 0, 18, 0, 0, 19, 0, 0, 20, 0, 0, 21, 0, 1, 1, 0, 1, 2, 0, 1, 3, 0, 1, 4, 0, 1, 5, 0, 1, 6, 0, 1, 7, 0, 1, 8, 0, 1, 9, 0, 1, 10, 0, 1, 11, 0, 1, 12, 0, 1, 13, 0, 1, 14, 0, 1, 15, 0, 1, 16, 0, 1, 17, 0, 1, 18, 0, 1, 19, 0, 1, 20, 0, 1, 21, 0, 2, 1, 0, 2, 2, 0, 2, 3, 0, 2, 4, 0, 2, 5, 0, 2, 6, 0, 2, 7, 0, 2, 8, 0, 2, 9, 0, 2, 10, 0, 2, 11, 0, 2, 12, 0, 2, 13, 0, 2, 14, 0, 2, 15, 0, 2, 16, 0, 2, 17, 0, 2, 18, 0, 2, 19, 0, 2, 20, 0, 2, 21, 0, 3, 1, 0, 3, 2, 0, 3, 3, 0, 3, 4, 0, 3, 5, 0, 3, 6, 0, 3, 7, 0, 3, 8, 0, 3, 9, 0, 3, 10, 0, 3, 11, 0, 3, 12, 0, 3, 13, 0, 3, 14, 0, 3, 15, 0, 3, 16, 0, 3, 17, 0, 3, 18, 0, 3, 19, 0, 3, 20, 0, 3, 21, 0, 4, 1, 0, 4, 2, 0, 4, 3, 0, 4, 4, 0, 4, 5, 0, 4, 6, 0, 4, 7, 0, 4, 8, 0, 4, 9, 0, 4, 10, 0, 4, 11, 0, 4, 12, 0, 4, 13, 0, 4, 14, 0, 4, 15, 0, 4, 16, 0, 4, 17, 0, 4, 18, 0, 4, 19, 0, 4, 20, 0, 4, 21, 0, 65531, 22, 0, 65532, 22, 0, 65532, 23, 0, 65532, 24, 0, 65533, 24, 0, 65533, 25, 0, 65533, 26, 0, 65534, 26, 0, 65534, 27, 0, 65534, 28, 0, 65535, 28, 0, 65535, 29, 0, 0, 29, 0, 65531, 23, 0, 65531, 24, 0, 65531, 25, 0, 65531, 26, 0, 65531, 27, 0, 65531, 28, 0, 65531, 29, 0, 65532, 29, 0, 65532, 30, 0, 65533, 30, 0, 65534, 30, 0, 65535, 30, 0, 0, 30, 0, 1, 30, 0, 2, 30, 0, 3, 30, 0, 3, 29, 0, 4, 29, 0, 4, 30, 0, 4, 28, 0, 4, 27, 0, 4, 26, 0, 4, 25, 0, 4, 24, 0, 4, 23, 0, 4, 22, 0, 3, 22, 0, 3, 23, 0, 3, 24, 0, 3, 25, 0, 3, 26, 0, 3, 27, 0, 3, 28, 0, 2, 28, 0, 2, 29, 0, 1, 29, 0, 1, 28, 0, 2, 27, 0, 2, 26, 0, 2, 25, 0, 2, 24, 0, 2, 23, 0, 1, 23, 0, 1, 24, 0, 1, 25, 0, 1, 26, 0, 1, 27, 0, 2, 22, 0, 1, 22, 0, 0, 22, 0, 0, 23, 0, 65535, 22, 0, 65535, 23, 0, 65535, 24, 0, 65535, 25, 0, 0, 25, 0, 0, 24, 0, 65535, 26, 0, 0, 26, 0, 0, 27, 0, 65535, 27, 0, 0, 28, 0, 65534, 29, 0, 65533, 29, 0, 65531, 30, 0, 65532, 28, 0, 65532, 27, 0, 65533, 28, 0, 65533, 27, 0, 65532, 26, 0, 65532, 25, 0, 65533, 23, 0, 65534, 24, 0, 65534, 25, 0, 65534, 23, 0, 65534, 22, 0, 65533, 22, 0, 4, 31, 0, 3, 31, 0, 2, 31, 0, 1, 31, 0, 0, 31, 0, 65535, 31, 0, 65534, 31, 0, 65533, 31, 0, 65532, 31, 0, 65531, 31, 0, 65531, 32, 0, 65532, 32, 0, 65533, 32, 0, 65534, 32, 0, 65535, 32, 0, 0, 32, 0, 1, 32, 0, 2, 32, 0, 3, 32, 0, 4, 32, 0, 4, 33, 0, 3, 33, 0, 2, 33, 0, 1, 33, 0, 0, 33, 0, 65535, 33, 0, 65534, 33, 0, 65533, 33, 0, 65532, 33, 0, 65531, 33, 0)
+}

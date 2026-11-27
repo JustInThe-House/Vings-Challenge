@@ -8,7 +8,6 @@
 [ext_resource type="Theme" uid="uid://dl24m3jg7tisc" path="res://menu/menu_theme.tres" id="6_b4h5o"]
 [ext_resource type="Script" uid="uid://srfebxlggwdl" path="res://menu/main/controls_text.gd" id="7_dbvex"]
 [ext_resource type="Script" uid="uid://d1oughiqwl5q4" path="res://menu/main/main_menu.gd" id="8_uysh8"]
-[ext_resource type="Script" uid="uid://b11x2ny6j8vlv" path="res://menu/main/controls.gd" id="10_dxffa"]
 [ext_resource type="Script" uid="uid://c8jinqy00b0sn" path="res://panel_container_default.gd" id="10_eorms"]
 [ext_resource type="Script" uid="uid://be5jbn7v64sel" path="res://menu/main/play.gd" id="10_h81yq"]
 [ext_resource type="Script" uid="uid://dslxsf5gtjycb" path="res://menu/main/exit.gd" id="12_42cyn"]
@@ -21,7 +20,7 @@
 [ext_resource type="Script" uid="uid://degr85ucdjdkh" path="res://menu/main/settings/back.gd" id="18_s34wi"]
 [ext_resource type="FontFile" uid="uid://bbnj7pnyjtedq" path="res://PlaypenSans-VariableFont_wght.ttf" id="19_sy1yj"]
 [ext_resource type="Script" uid="uid://b7lt6ewkcevc1" path="res://menu/main/title.gd" id="20_b4h5o"]
-[ext_resource type="PackedScene" uid="uid://2vhyxlcuax51" path="res://menu/main/level select/levels_menu.tscn" id="20_h81yq"]
+[ext_resource type="PackedScene" uid="uid://2vhyxlcuax51" path="res://menu/main/level_select/levels_menu.tscn" id="20_h81yq"]
 [ext_resource type="Script" uid="uid://bkwd3bxi6nd0q" path="res://menu/main/text_gradient_noise.gd" id="21_dbvex"]
 
 [sub_resource type="FontVariation" id="FontVariation_wof8q"]
@@ -435,8 +434,8 @@ script = ExtResource("7_dbvex")
 layout_mode = 0
 offset_left = 115.0
 offset_top = 220.0
-offset_right = 404.0
-offset_bottom = 642.00104
+offset_right = 434.0
+offset_bottom = 782.0
 theme_override_constants/separation = -2
 script = ExtResource("8_uysh8")
 metadata/_edit_group_ = true
@@ -445,64 +444,47 @@ metadata/_edit_group_ = true
 layout_mode = 2
 offset_transform_position = Vector2(0, 18.305)
 mouse_filter = 2
+theme = ExtResource("6_b4h5o")
 script = ExtResource("10_eorms")
 metadata/_custom_type_script = "uid://c8jinqy00b0sn"
 
-[node name="Play" type="Button" parent="Actions & Info/MainMenu/Play" unique_id=1224134852 node_paths=PackedStringArray("focus_up", "focus_down")]
+[node name="Play" type="Button" parent="Actions & Info/MainMenu/Play" unique_id=1136125143 node_paths=PackedStringArray("focus_up", "focus_down")]
 layout_mode = 2
 mouse_filter = 2
-theme = ExtResource("6_b4h5o")
 text = "Play"
 flat = true
 script = ExtResource("10_h81yq")
 focus_up = NodePath("../../Exit/Exit")
-focus_down = NodePath("../../Extra/Extra")
-metadata/_custom_type_script = "uid://cooh3bgcdntm"
-
-[node name="Extra" type="PanelContainer" parent="Actions & Info/MainMenu" unique_id=828899529]
-layout_mode = 2
-mouse_filter = 2
-script = ExtResource("10_eorms")
-metadata/_custom_type_script = "uid://c8jinqy00b0sn"
-
-[node name="Extra" type="Button" parent="Actions & Info/MainMenu/Extra" unique_id=1377217862 node_paths=PackedStringArray("focus_up", "focus_down")]
-layout_mode = 2
-mouse_filter = 2
-theme = ExtResource("6_b4h5o")
-text = "Extra"
-flat = true
-script = ExtResource("12_eorms")
-focus_up = NodePath("../../Play/Play")
 focus_down = NodePath("../../Controls/Controls")
 metadata/_custom_type_script = "uid://cooh3bgcdntm"
 
 [node name="Controls" type="PanelContainer" parent="Actions & Info/MainMenu" unique_id=278692789]
 layout_mode = 2
 mouse_filter = 2
+theme = ExtResource("6_b4h5o")
 script = ExtResource("10_eorms")
 metadata/_custom_type_script = "uid://c8jinqy00b0sn"
 
 [node name="Controls" type="Button" parent="Actions & Info/MainMenu/Controls" unique_id=1991594738 node_paths=PackedStringArray("focus_up", "focus_down")]
 layout_mode = 2
 mouse_filter = 2
-theme = ExtResource("6_b4h5o")
 text = "Controls"
 flat = true
-script = ExtResource("10_dxffa")
-focus_up = NodePath("../../Extra/Extra")
+script = ExtResource("12_eorms")
+focus_up = NodePath("../../Play/Play")
 focus_down = NodePath("../../Settings/Settings")
 metadata/_custom_type_script = "uid://cooh3bgcdntm"
 
 [node name="Settings" type="PanelContainer" parent="Actions & Info/MainMenu" unique_id=212620247]
 layout_mode = 2
 mouse_filter = 2
+theme = ExtResource("6_b4h5o")
 script = ExtResource("10_eorms")
 metadata/_custom_type_script = "uid://c8jinqy00b0sn"
 
 [node name="Settings" type="Button" parent="Actions & Info/MainMenu/Settings" unique_id=630214938 node_paths=PackedStringArray("focus_up", "focus_down")]
 layout_mode = 2
 mouse_filter = 2
-theme = ExtResource("6_b4h5o")
 text = "Settings"
 flat = true
 script = ExtResource("12_eorms")
@@ -513,13 +495,13 @@ metadata/_custom_type_script = "uid://cooh3bgcdntm"
 [node name="Exit" type="PanelContainer" parent="Actions & Info/MainMenu" unique_id=827589820]
 layout_mode = 2
 mouse_filter = 2
+theme = ExtResource("6_b4h5o")
 script = ExtResource("10_eorms")
 metadata/_custom_type_script = "uid://c8jinqy00b0sn"
 
 [node name="Exit" type="Button" parent="Actions & Info/MainMenu/Exit" unique_id=1276312024 node_paths=PackedStringArray("focus_up", "focus_down")]
 layout_mode = 2
 mouse_filter = 2
-theme = ExtResource("6_b4h5o")
 text = "Exit"
 flat = true
 script = ExtResource("12_42cyn")
@@ -542,13 +524,13 @@ metadata/_edit_group_ = true
 [node name="PanelContainerDefault" type="PanelContainer" parent="SettingsMenu" unique_id=1082425692]
 layout_mode = 2
 mouse_filter = 2
+theme = ExtResource("6_b4h5o")
 script = ExtResource("10_eorms")
 metadata/_custom_type_script = "uid://c8jinqy00b0sn"
 
 [node name="Volume" type="Button" parent="SettingsMenu/PanelContainerDefault" unique_id=728727972 node_paths=PackedStringArray("focus_up", "focus_down")]
 layout_mode = 2
 mouse_filter = 2
-theme = ExtResource("6_b4h5o")
 text = "Volume"
 flat = true
 script = ExtResource("14_ndece")
@@ -559,13 +541,13 @@ metadata/_custom_type_script = "uid://cooh3bgcdntm"
 [node name="PanelContainerDefault2" type="PanelContainer" parent="SettingsMenu" unique_id=1797628964]
 layout_mode = 2
 mouse_filter = 2
+theme = ExtResource("6_b4h5o")
 script = ExtResource("10_eorms")
 metadata/_custom_type_script = "uid://c8jinqy00b0sn"
 
 [node name="Vsync" type="Button" parent="SettingsMenu/PanelContainerDefault2" unique_id=194653266 node_paths=PackedStringArray("focus_up", "focus_down")]
 layout_mode = 2
 mouse_filter = 2
-theme = ExtResource("6_b4h5o")
 text = "Vsync"
 flat = true
 script = ExtResource("15_6q5d0")
@@ -576,13 +558,13 @@ metadata/_custom_type_script = "uid://cooh3bgcdntm"
 [node name="PanelContainerDefault3" type="PanelContainer" parent="SettingsMenu" unique_id=1196277433]
 layout_mode = 2
 mouse_filter = 2
+theme = ExtResource("6_b4h5o")
 script = ExtResource("10_eorms")
 metadata/_custom_type_script = "uid://c8jinqy00b0sn"
 
 [node name="FPSCap" type="Button" parent="SettingsMenu/PanelContainerDefault3" unique_id=2061444368 node_paths=PackedStringArray("focus_up", "focus_down")]
 layout_mode = 2
 mouse_filter = 2
-theme = ExtResource("6_b4h5o")
 text = "FPS Cap"
 flat = true
 script = ExtResource("16_lrfri")
@@ -593,13 +575,13 @@ metadata/_custom_type_script = "uid://cooh3bgcdntm"
 [node name="PanelContainerDefault4" type="PanelContainer" parent="SettingsMenu" unique_id=1655906641]
 layout_mode = 2
 mouse_filter = 2
+theme = ExtResource("6_b4h5o")
 script = ExtResource("10_eorms")
 metadata/_custom_type_script = "uid://c8jinqy00b0sn"
 
 [node name="Shaders" type="Button" parent="SettingsMenu/PanelContainerDefault4" unique_id=2040512252 node_paths=PackedStringArray("focus_up", "focus_down")]
 layout_mode = 2
 mouse_filter = 2
-theme = ExtResource("6_b4h5o")
 text = "Shaders"
 flat = true
 script = ExtResource("17_bu6d0")
@@ -610,14 +592,13 @@ metadata/_custom_type_script = "uid://cooh3bgcdntm"
 [node name="PanelContainerDefault5" type="PanelContainer" parent="SettingsMenu" unique_id=629730566]
 layout_mode = 2
 mouse_filter = 2
+theme = ExtResource("6_b4h5o")
 script = ExtResource("10_eorms")
 metadata/_custom_type_script = "uid://c8jinqy00b0sn"
 
 [node name="Back" type="Button" parent="SettingsMenu/PanelContainerDefault5" unique_id=1662957655 node_paths=PackedStringArray("focus_up", "focus_down")]
-unique_name_in_owner = true
 layout_mode = 2
 mouse_filter = 2
-theme = ExtResource("6_b4h5o")
 text = "Back"
 flat = true
 script = ExtResource("18_s34wi")
@@ -689,9 +670,5 @@ grow_vertical = 2
 
 [connection signal="focus_exited" from="Actions & Info/MainMenu/Controls/Controls" to="Actions & Info/ControlsText" method="_on_controls_focus_exited"]
 [connection signal="pressed" from="Actions & Info/MainMenu/Controls/Controls" to="Actions & Info/ControlsText" method="_on_controls_pressed"]
-[connection signal="pressed" from="Actions & Info/MainMenu/Settings/Settings" to="Actions & Info/MainMenu" method="_on_settings_pressed"]
 [connection signal="pressed" from="Actions & Info/MainMenu/Settings/Settings" to="SettingsMenu" method="_on_settings_pressed"]
-[connection signal="pressed" from="Actions & Info/MainMenu/Settings/Settings" to="Title" method="_on_settings_pressed"]
-[connection signal="pressed" from="SettingsMenu/PanelContainerDefault5/Back" to="Actions & Info/MainMenu" method="_on_back_pressed"]
 [connection signal="pressed" from="SettingsMenu/PanelContainerDefault5/Back" to="SettingsMenu" method="_on_back_pressed"]
-[connection signal="pressed" from="SettingsMenu/PanelContainerDefault5/Back" to="Title" method="_on_back_pressed"]

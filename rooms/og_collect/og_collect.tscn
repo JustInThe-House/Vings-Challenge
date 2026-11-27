@@ -36,9 +36,11 @@ shader_parameter/vinnette_alpla = 1.0
 shader_parameter/vinnette_inner_radius = 0.0
 shader_parameter/vinnette_outer_radius = 0.5000000074506
 
-[node name="OGCollect" unique_id=667571701 instance=ExtResource("1_sd0x4")]
+[node name="OGCollect" unique_id=667571701 node_paths=PackedStringArray("ving", "player") instance=ExtResource("1_sd0x4")]
 script = ExtResource("2_kpegu")
 next_scene = ExtResource("2_3l13n")
+ving = NodePath("Characters/Ving")
+player = NodePath("Characters/Jawsh")
 
 [node name="WorldEnvironment" type="WorldEnvironment" parent="Environment" parent_id_path=PackedInt32Array(1465366472) index="0" unique_id=1905996744]
 environment = SubResource("Environment_iq7hb")
