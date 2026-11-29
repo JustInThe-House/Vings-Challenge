@@ -393,24 +393,6 @@ color = Color(0, 0.439, 0, 1)
 polygon = PackedVector2Array(-23.443024, -80.29827, 2.9353027, 0.06915283, 89.83978, 0.51670074, 17.768982, 64.61727, 25.041687, 132.25371, -25.140198, 83.52638, -76.86151, 130.11186, -68.77661, 58.799088, -147.78436, -0.97104263, -52.26477, 0.06915283)
 uv = PackedVector2Array(-12.62262, -74.21881, 16.126953, 4.5763855, 98.11658, 4.5763855, 13.9973755, 53.55719, 40.61737, 117.44519, -26.465027, 58.881195, -76.51062, 115.3156, -63.733032, 48.2332, -154.24103, 8.835587, -64.79785, 6.7059937)
 
-[node name="Credits" type="Label" parent="Actions & Info" unique_id=1533966352]
-propagate_maximum_size = true
-layout_mode = 0
-offset_left = 970.0
-offset_top = 540.0
-offset_right = 1274.0
-offset_bottom = 767.0
-theme = ExtResource("6_b4h5o")
-theme_override_colors/font_color = Color(1, 1, 1, 1)
-theme_override_constants/line_spacing = -2
-theme_override_font_sizes/font_size = 30
-text = "Created by
-JustInTheHouse
-Sprites & Models by
-Swaglexoid
-"
-horizontal_alignment = 1
-
 [node name="ControlsText" type="Label" parent="Actions & Info" unique_id=1669372822]
 layout_mode = 0
 offset_left = 416.0
@@ -452,7 +434,6 @@ metadata/_custom_type_script = "uid://c8jinqy00b0sn"
 layout_mode = 2
 mouse_filter = 2
 text = "Play"
-flat = true
 script = ExtResource("10_h81yq")
 focus_up = NodePath("../../Exit/Exit")
 focus_down = NodePath("../../Controls/Controls")
@@ -469,7 +450,6 @@ metadata/_custom_type_script = "uid://c8jinqy00b0sn"
 layout_mode = 2
 mouse_filter = 2
 text = "Controls"
-flat = true
 script = ExtResource("12_eorms")
 focus_up = NodePath("../../Play/Play")
 focus_down = NodePath("../../Settings/Settings")
@@ -486,7 +466,6 @@ metadata/_custom_type_script = "uid://c8jinqy00b0sn"
 layout_mode = 2
 mouse_filter = 2
 text = "Settings"
-flat = true
 script = ExtResource("12_eorms")
 focus_up = NodePath("../../Controls/Controls")
 focus_down = NodePath("../../Exit/Exit")
@@ -503,7 +482,6 @@ metadata/_custom_type_script = "uid://c8jinqy00b0sn"
 layout_mode = 2
 mouse_filter = 2
 text = "Exit"
-flat = true
 script = ExtResource("12_42cyn")
 focus_up = NodePath("../../Settings/Settings")
 focus_down = NodePath("../../Play/Play")
@@ -532,7 +510,6 @@ metadata/_custom_type_script = "uid://c8jinqy00b0sn"
 layout_mode = 2
 mouse_filter = 2
 text = "Volume"
-flat = true
 script = ExtResource("14_ndece")
 focus_up = NodePath("../../PanelContainerDefault5/Back")
 focus_down = NodePath("../../PanelContainerDefault2/Vsync")
@@ -549,7 +526,6 @@ metadata/_custom_type_script = "uid://c8jinqy00b0sn"
 layout_mode = 2
 mouse_filter = 2
 text = "Vsync"
-flat = true
 script = ExtResource("15_6q5d0")
 focus_up = NodePath("../../PanelContainerDefault/Volume")
 focus_down = NodePath("../../PanelContainerDefault3/FPSCap")
@@ -566,7 +542,6 @@ metadata/_custom_type_script = "uid://c8jinqy00b0sn"
 layout_mode = 2
 mouse_filter = 2
 text = "FPS Cap"
-flat = true
 script = ExtResource("16_lrfri")
 focus_up = NodePath("../../PanelContainerDefault2/Vsync")
 focus_down = NodePath("../../PanelContainerDefault4/Shaders")
@@ -583,7 +558,6 @@ metadata/_custom_type_script = "uid://c8jinqy00b0sn"
 layout_mode = 2
 mouse_filter = 2
 text = "Shaders"
-flat = true
 script = ExtResource("17_bu6d0")
 focus_up = NodePath("../../PanelContainerDefault3/FPSCap")
 focus_down = NodePath("../../PanelContainerDefault5/Back")
@@ -600,7 +574,6 @@ metadata/_custom_type_script = "uid://c8jinqy00b0sn"
 layout_mode = 2
 mouse_filter = 2
 text = "Back"
-flat = true
 script = ExtResource("18_s34wi")
 focus_up = NodePath("../../PanelContainerDefault4/Shaders")
 focus_down = NodePath("../../PanelContainerDefault/Volume")
@@ -659,14 +632,6 @@ grow_horizontal = 2
 grow_vertical = 2
 color = Color(1, 1, 1, 0)
 metadata/_edit_lock_ = true
-
-[node name="CreditsMenu" type="Control" parent="." unique_id=2082839619]
-layout_mode = 1
-anchors_preset = 15
-anchor_right = 1.0
-anchor_bottom = 1.0
-grow_horizontal = 2
-grow_vertical = 2
 
 [connection signal="focus_exited" from="Actions & Info/MainMenu/Controls/Controls" to="Actions & Info/ControlsText" method="_on_controls_focus_exited"]
 [connection signal="pressed" from="Actions & Info/MainMenu/Controls/Controls" to="Actions & Info/ControlsText" method="_on_controls_pressed"]

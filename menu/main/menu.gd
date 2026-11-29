@@ -6,7 +6,6 @@ extends Control
 
 func _ready() -> void:
 	$"Actions & Info/MainMenu/Play/Play".grab_focus.call_deferred()
-	$CreditsMenu.visible = false
 	#$LevelsMenu.visible = false
 	$SettingsMenu.visible = false
 	

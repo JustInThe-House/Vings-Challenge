@@ -4,6 +4,16 @@
 
 [sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_61wfl"]
 
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_h81yq"]
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_g4v7s"]
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_yf5fn"]
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_8eoxr"]
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_3gngh"]
+
 [sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_47fo3"]
 
 [sub_resource type="FontVariation" id="FontVariation_68678"]
@@ -20,5 +30,12 @@ Button/colors/font_color = Color(0, 0.4392157, 0, 1)
 Button/colors/font_focus_color = Color(0, 0.4392157, 0, 1)
 Button/colors/font_outline_color = Color(0, 1, 0, 1)
 Button/styles/focus = SubResource("StyleBoxEmpty_61wfl")
+Button/styles/normal = SubResource("StyleBoxEmpty_h81yq")
+FoldableContainer/colors/collapsed_font_color = Color(0, 0.4392157, 0, 1)
+FoldableContainer/colors/font_color = Color(0, 0.4392157, 0, 1)
+FoldableContainer/styles/focus = SubResource("StyleBoxEmpty_g4v7s")
+FoldableContainer/styles/panel = SubResource("StyleBoxEmpty_yf5fn")
+FoldableContainer/styles/title_collapsed_panel = SubResource("StyleBoxEmpty_8eoxr")
+FoldableContainer/styles/title_panel = SubResource("StyleBoxEmpty_3gngh")
 Label/colors/font_color = Color(0, 0.4392157, 0, 1)
 PanelContainer/styles/panel = SubResource("StyleBoxEmpty_47fo3")

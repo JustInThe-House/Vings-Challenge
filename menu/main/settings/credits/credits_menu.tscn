@@ -1,0 +1,143 @@
+[gd_scene format=3 uid="uid://cma2j076al6m8"]
+
+[ext_resource type="Theme" uid="uid://dl24m3jg7tisc" path="res://menu/menu_theme.tres" id="1_6mri8"]
+[ext_resource type="Script" uid="uid://c8jinqy00b0sn" path="res://panel_container_default.gd" id="2_8eoxr"]
+[ext_resource type="Script" uid="uid://cooh3bgcdntm" path="res://menu/main/main_menu_button.gd" id="3_8eoxr"]
+
+[node name="CreditsMenu" type="MarginContainer" unique_id=1505303743]
+custom_minimum_size = Vector2(1280, 720)
+custom_maximum_size = Vector2(1280, 720)
+clip_contents = true
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 2
+theme = ExtResource("1_6mri8")
+theme_override_constants/margin_left = 160
+theme_override_constants/margin_top = 90
+theme_override_constants/margin_right = 160
+theme_override_constants/margin_bottom = 90
+
+[node name="VBoxContainer" type="VBoxContainer" parent="." unique_id=666767856]
+clip_contents = true
+layout_mode = 2
+
+[node name="Credits&Licenses" type="VBoxContainer" parent="VBoxContainer" unique_id=1630568443]
+custom_maximum_size = Vector2(-1, 500)
+layout_mode = 2
+size_flags_vertical = 3
+
+[node name="Credits" type="FoldableContainer" parent="VBoxContainer/Credits&Licenses" unique_id=2122267256]
+layout_mode = 2
+title = "Credits"
+title_alignment = 1
+
+[node name="VBoxContainer" type="VBoxContainer" parent="VBoxContainer/Credits&Licenses/Credits" unique_id=1703917055]
+layout_mode = 2
+theme_override_constants/separation = -10
+
+[node name="PanelContainerDefault" type="PanelContainer" parent="VBoxContainer/Credits&Licenses/Credits/VBoxContainer" unique_id=757721754]
+layout_mode = 2
+mouse_filter = 2
+script = ExtResource("2_8eoxr")
+metadata/_custom_type_script = "uid://c8jinqy00b0sn"
+
+[node name="Label" type="Label" parent="VBoxContainer/Credits&Licenses/Credits/VBoxContainer/PanelContainerDefault" unique_id=1941882055]
+layout_mode = 2
+theme_override_font_sizes/font_size = 48
+text = "Created by JustInTheHouse"
+horizontal_alignment = 1
+
+[node name="PanelContainerDefault2" type="PanelContainer" parent="VBoxContainer/Credits&Licenses/Credits/VBoxContainer" unique_id=582892518]
+layout_mode = 2
+mouse_filter = 2
+script = ExtResource("2_8eoxr")
+metadata/_custom_type_script = "uid://c8jinqy00b0sn"
+
+[node name="Label" type="Label" parent="VBoxContainer/Credits&Licenses/Credits/VBoxContainer/PanelContainerDefault2" unique_id=605296793]
+layout_mode = 2
+theme_override_font_sizes/font_size = 48
+text = "VinG doll and sprite by Swaglexoid"
+horizontal_alignment = 1
+
+[node name="Licenses" type="FoldableContainer" parent="VBoxContainer/Credits&Licenses" unique_id=979098634]
+layout_mode = 2
+title = "Licenses"
+title_alignment = 1
+
+[node name="VBoxContainer" type="VBoxContainer" parent="VBoxContainer/Credits&Licenses/Licenses" unique_id=612789576]
+layout_mode = 2
+theme_override_constants/separation = -10
+
+[node name="Label" type="Label" parent="VBoxContainer/Credits&Licenses/Licenses/VBoxContainer" unique_id=128343464]
+visible = false
+layout_mode = 2
+theme_override_font_sizes/font_size = 16
+text = "MIT License
+
+Copyright (c) 2026 SlayHorizon (Ekonia Online)
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the \"Software\"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED \"AS IS\", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE."
+
+[node name="PanelContainerDefault" type="PanelContainer" parent="VBoxContainer/Credits&Licenses/Licenses/VBoxContainer" unique_id=1057227030]
+layout_mode = 2
+mouse_filter = 2
+script = ExtResource("2_8eoxr")
+metadata/_custom_type_script = "uid://c8jinqy00b0sn"
+
+[node name="MainMenuButton2" type="Button" parent="VBoxContainer/Credits&Licenses/Licenses/VBoxContainer/PanelContainerDefault" unique_id=59425595]
+layout_mode = 2
+theme_override_font_sizes/font_size = 48
+text = "Godot"
+script = ExtResource("3_8eoxr")
+metadata/_custom_type_script = "uid://cooh3bgcdntm"
+
+[node name="PanelContainerDefault2" type="PanelContainer" parent="VBoxContainer/Credits&Licenses/Licenses/VBoxContainer" unique_id=1363528795]
+layout_mode = 2
+mouse_filter = 2
+script = ExtResource("2_8eoxr")
+metadata/_custom_type_script = "uid://c8jinqy00b0sn"
+
+[node name="MainMenuButton" type="Button" parent="VBoxContainer/Credits&Licenses/Licenses/VBoxContainer/PanelContainerDefault2" unique_id=682193877]
+layout_mode = 2
+theme_override_font_sizes/font_size = 48
+text = "Discord Rich Presence for Godot"
+script = ExtResource("3_8eoxr")
+metadata/_custom_type_script = "uid://cooh3bgcdntm"
+
+[node name="PanelContainerDefault3" type="PanelContainer" parent="VBoxContainer/Credits&Licenses/Licenses/VBoxContainer" unique_id=2023024795]
+layout_mode = 2
+mouse_filter = 2
+script = ExtResource("2_8eoxr")
+metadata/_custom_type_script = "uid://c8jinqy00b0sn"
+
+[node name="MainMenuButton3" type="Button" parent="VBoxContainer/Credits&Licenses/Licenses/VBoxContainer/PanelContainerDefault3" unique_id=702456912]
+layout_mode = 2
+theme_override_font_sizes/font_size = 48
+text = "Aseprite Wizard"
+script = ExtResource("3_8eoxr")
+metadata/_custom_type_script = "uid://cooh3bgcdntm"
+
+[node name="Copyright" type="Label" parent="VBoxContainer" unique_id=2031724956]
+layout_mode = 2
+theme_override_font_sizes/font_size = 20
+text = "Copyright JustInTheHouse 2026"
+horizontal_alignment = 1
