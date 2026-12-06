@@ -21,14 +21,16 @@ fog_depth_curve = 0.32987857
 fog_depth_begin = 0.0
 fog_depth_end = 120.0
 
-[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_8ps3v"]
-albedo_color = Color(0, 1.0162731, 0, 1)
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_aj7dx"]
+cull_mode = 1
+albedo_color = Color(0, 1, 0, 1)
 metallic = 1.0
-normal_enabled = true
-normal_scale = 16.0
-clearcoat_enabled = true
-clearcoat_roughness = 1.0
-anisotropy_enabled = true
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_tecx8"]
+next_pass = SubResource("StandardMaterial3D_aj7dx")
+albedo_color = Color(0, 1, 0, 1)
+metallic = 1.0
+rim_enabled = true
 
 [sub_resource type="WorldBoundaryShape3D" id="WorldBoundaryShape3D_qnajc"]
 
@@ -42,14 +44,13 @@ environment = SubResource("Environment_aj7dx")
 [node name="DirectionalLight3D" type="DirectionalLight3D" parent="Environment" parent_id_path=PackedInt32Array(1465366472) index="1" unique_id=1557435639]
 transform = Transform3D(-0.10452834, 0.8946299, -0.43440896, 0, 0.4368018, 0.89955777, 0.9945219, 0.09402928, -0.045658167, 0, 0, 4)
 layers = 4
-shadow_enabled = true
 directional_shadow_max_distance = 1.0
 
 [node name="VingDoll" parent="Plushies" parent_id_path=PackedInt32Array(645504624) index="0" unique_id=919709208 instance=ExtResource("2_ogy5b")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 14, 2, 344)
 
-[node name="MeshInstance3D" parent="Plushies/VingDoll" index="0" unique_id=1765326569]
-material_overlay = SubResource("StandardMaterial3D_8ps3v")
+[node name="Cube_007" parent="Plushies/VingDoll/ving_plush" parent_id_path=PackedInt32Array(919709208, 106672094) index="0" unique_id=435791346]
+material_override = SubResource("StandardMaterial3D_tecx8")
 
 [node name="Vings" type="Node3D" parent="Characters" parent_id_path=PackedInt32Array(86619700) index="0" unique_id=1100669024]
 
@@ -136,6 +137,7 @@ transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -2, 1.5, 0)
 [node name="DeathZone" parent="Objects" parent_id_path=PackedInt32Array(1611502452) index="0" unique_id=2143889982 instance=ExtResource("5_561lo")]
 
 [node name="CollisionShape3D" type="CollisionShape3D" parent="Objects/DeathZone" index="0" unique_id=744642551]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -5, 0)
 shape = SubResource("WorldBoundaryShape3D_qnajc")
 
 [node name="Collisions" type="StaticBody3D" parent="Tilesets" parent_id_path=PackedInt32Array(1299896088) index="0" unique_id=958734297]
@@ -553,6 +555,7 @@ transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -2, 0.5, 24)
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -2, 0.5, 20)
 
 [editable path="Plushies/VingDoll"]
+[editable path="Plushies/VingDoll/ving_plush"]
 [editable path="Characters/Vings/Ving2"]
 [editable path="Characters/Vings/Ving4"]
 [editable path="Characters/Vings/Ving5"]

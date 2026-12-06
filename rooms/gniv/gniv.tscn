@@ -1,0 +1,116 @@
+[gd_scene format=3 uid="uid://beltsunqxho4j"]
+
+[ext_resource type="PackedScene" uid="uid://b4kpknug5n8b5" path="res://rooms/room.tscn" id="1_g48cx"]
+[ext_resource type="PackedScene" uid="uid://tpedlxwfyd3t" path="res://jawsh/jawsh.tscn" id="2_ady88"]
+[ext_resource type="PackedScene" uid="uid://iexp3yrskvn0" path="res://objects/mirror/mirror.tscn" id="3_282tl"]
+[ext_resource type="PackedScene" uid="uid://bgg2lh1y175pr" path="res://events/death_zone/death_zone.tscn" id="4_282tl"]
+[ext_resource type="PackedScene" uid="uid://dxop7c2ewomca" path="res://tilesets/retro_tile.tscn" id="4_hpw34"]
+[ext_resource type="Shader" uid="uid://de6g6ysshd3a3" path="res://objects/mirror/mirror.gdshader" id="4_p7edh"]
+
+[sub_resource type="Environment" id="Environment_ady88"]
+background_mode = 1
+background_color = Color(0.4509804, 0.4509804, 0.4509804, 1)
+fog_enabled = true
+fog_mode = 1
+fog_light_color = Color(0, 0, 0, 1)
+fog_light_energy = 0.0
+fog_density = 1.0
+fog_depth_curve = 0.32987857
+fog_depth_begin = 0.0
+fog_depth_end = 80.0
+
+[sub_resource type="QuadMesh" id="QuadMesh_irj4p"]
+resource_local_to_scene = true
+size = Vector2(4, 4)
+
+[sub_resource type="ViewportTexture" id="ViewportTexture_l1q5t"]
+viewport_path = NodePath("Objects/Mirrors/Mirror/SubViewport")
+
+[sub_resource type="ShaderMaterial" id="ShaderMaterial_cl8uc"]
+resource_local_to_scene = true
+render_priority = 0
+shader = ExtResource("4_p7edh")
+shader_parameter/tex = SubResource("ViewportTexture_l1q5t")
+
+[sub_resource type="WorldBoundaryShape3D" id="WorldBoundaryShape3D_hpw34"]
+
+[node name="Room" unique_id=646101215 instance=ExtResource("1_g48cx")]
+
+[node name="WorldEnvironment" type="WorldEnvironment" parent="Environment" parent_id_path=PackedInt32Array(1465366472) index="0" unique_id=1127641173]
+environment = SubResource("Environment_ady88")
+
+[node name="DirectionalLight3D" type="DirectionalLight3D" parent="Environment" parent_id_path=PackedInt32Array(1465366472) index="1" unique_id=1244459710]
+transform = Transform3D(-0.10452834, 0.8946299, -0.43440896, 0, 0.4368018, 0.89955777, 0.9945219, 0.09402928, -0.045658167, 0, 0, 4)
+layers = 4
+directional_shadow_max_distance = 1.0
+
+[node name="Jawsh" parent="Characters" parent_id_path=PackedInt32Array(86619700) index="0" unique_id=208343381 instance=ExtResource("2_ady88")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 2, 0)
+
+[node name="Mirrors" type="Node3D" parent="Objects" parent_id_path=PackedInt32Array(1611502452) index="0" unique_id=1055497902]
+
+[node name="Mirror" parent="Objects/Mirrors" index="0" unique_id=1921574537 instance=ExtResource("3_282tl")]
+transform = Transform3D(-4.371139e-08, 0, -1, 0, 1, 0, 1, 0, -4.371139e-08, 6, 2.5, 4)
+size = Vector2(4, 4)
+
+[node name="Quad" parent="Objects/Mirrors/Mirror" index="0" unique_id=310140744]
+mesh = SubResource("QuadMesh_irj4p")
+surface_material_override/0 = SubResource("ShaderMaterial_cl8uc")
+
+[node name="SubViewport" parent="Objects/Mirrors/Mirror" index="2" unique_id=1287652189]
+size = Vector2i(800, 800)
+
+[node name="Camera3D" parent="Objects/Mirrors/Mirror/SubViewport" index="0" unique_id=555742378]
+transform = Transform3D(8.8489806e-08, 0, 1, 0, 1, 0, -1, 0, 8.8489806e-08, 11.388612, 5.8102064, -5.5372224)
+size = 4.0
+frustum_offset = Vector2(-9.537223, -3.3102064)
+near = 5.4386115
+far = 111.44348
+
+[node name="Mirror2" parent="Objects/Mirrors" index="1" unique_id=1736734177 instance=ExtResource("3_282tl")]
+transform = Transform3D(-4.371139e-08, 0, -1, 0, 1, 0, 1, 0, -4.371139e-08, 6, 2.5, -4)
+size = Vector2(4, 4)
+
+[node name="Mirror3" parent="Objects/Mirrors" index="2" unique_id=685491594 instance=ExtResource("3_282tl")]
+transform = Transform3D(1.3113416e-07, 0, 1, 0, 1, 0, -1, 0, 1.3113416e-07, -6, 2.5, -4)
+size = Vector2(4, 4)
+
+[node name="Mirror4" parent="Objects/Mirrors" index="3" unique_id=1608774421 instance=ExtResource("3_282tl")]
+transform = Transform3D(1.3113416e-07, 0, 1, 0, 1, 0, -1, 0, 1.3113416e-07, -6, 2.5, 4)
+size = Vector2(4, 4)
+
+[node name="DeathZone" parent="Objects" parent_id_path=PackedInt32Array(1611502452) index="1" unique_id=2143889982 instance=ExtResource("4_282tl")]
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="Objects/DeathZone" index="0" unique_id=1094415143]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -5, 0)
+shape = SubResource("WorldBoundaryShape3D_hpw34")
+
+[node name="StaticBody3D" type="StaticBody3D" parent="Tilesets" parent_id_path=PackedInt32Array(1299896088) index="0" unique_id=219882274]
+
+[node name="RetroTile10" parent="Tilesets/StaticBody3D" index="0" unique_id=570993727 instance=ExtResource("4_hpw34")]
+
+[node name="RetroTile11" parent="Tilesets/StaticBody3D" index="1" unique_id=963913528 instance=ExtResource("4_hpw34")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 4, 0, 0)
+
+[node name="RetroTile12" parent="Tilesets/StaticBody3D" index="2" unique_id=1305736215 instance=ExtResource("4_hpw34")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 4, 0, 4)
+
+[node name="RetroTile13" parent="Tilesets/StaticBody3D" index="3" unique_id=532590889 instance=ExtResource("4_hpw34")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 4)
+
+[node name="RetroTile14" parent="Tilesets/StaticBody3D" index="4" unique_id=304785684 instance=ExtResource("4_hpw34")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -4, 0, 4)
+
+[node name="RetroTile15" parent="Tilesets/StaticBody3D" index="5" unique_id=967002560 instance=ExtResource("4_hpw34")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -4, 0, 0)
+
+[node name="RetroTile16" parent="Tilesets/StaticBody3D" index="6" unique_id=1818142506 instance=ExtResource("4_hpw34")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -4, 0, -4)
+
+[node name="RetroTile17" parent="Tilesets/StaticBody3D" index="7" unique_id=2071539619 instance=ExtResource("4_hpw34")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, -4)
+
+[node name="RetroTile18" parent="Tilesets/StaticBody3D" index="8" unique_id=1280566218 instance=ExtResource("4_hpw34")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 4, 0, -4)
+
+[editable path="Objects/Mirrors/Mirror"]

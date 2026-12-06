@@ -15,18 +15,22 @@ func _ready() -> void:
 		$"Actions & Info/WinStar".visible = false
 	
 	if not SaveManager.save_data.first_time_playing:
-		Music.play()
+		
 		if not Universal.played_once:
+			Music.set_song(load("res://music/Ving's Challenge.ogg"))
+			Music.play()
 			animation_player.play("titlecard")
 			$"Actions & Info/ControlsText".visible = true
 		else:
 			if SaveManager.save_data.beat_game and not SaveManager.save_data.first_win:
+				Music.set_song(load("res://music/Ving's Challenge.ogg"))
 				animation_player.play("titlecard")
 				SaveManager.save_data.first_win = true
 			else:
+				Music.set_song(load("res://music/Menu.ogg"))
 				animation_player.play("finish")
 			$"Actions & Info/ControlsText".visible = false
-
+		Music.play()
 	else:
 		print("FIRST TIME")
 		#$"Actions & Info/ControlsText".visible = false

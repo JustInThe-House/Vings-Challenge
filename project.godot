@@ -52,7 +52,7 @@ movie_writer/movie_file="C:/Users/justi/Videos/Godot/output.avi"
 
 [editor_plugins]
 
-enabled=PackedStringArray("res://addons/AsepriteWizard/plugin.cfg", "res://addons/tilemap_layer_3d_cpp/plugin.cfg")
+enabled=PackedStringArray("res://addons/AsepriteWizard/plugin.cfg", "res://addons/gridmap-converter/plugin.cfg")
 
 [global_group]
 

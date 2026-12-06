@@ -1,6 +1,7 @@
 [gd_resource type="Theme" format=3 uid="uid://dl24m3jg7tisc"]
 
 [ext_resource type="FontFile" uid="uid://bbnj7pnyjtedq" path="res://PlaypenSans-VariableFont_wght.ttf" id="1_61wfl"]
+[ext_resource type="Texture2D" uid="uid://bgayddkhhwd4x" path="res://menu/blank.png" id="1_gljxt"]
 
 [sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_61wfl"]
 
@@ -10,7 +11,11 @@
 
 [sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_yf5fn"]
 
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_gljxt"]
+
 [sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_8eoxr"]
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_v4imr"]
 
 [sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_3gngh"]
 
@@ -33,9 +38,16 @@ Button/styles/focus = SubResource("StyleBoxEmpty_61wfl")
 Button/styles/normal = SubResource("StyleBoxEmpty_h81yq")
 FoldableContainer/colors/collapsed_font_color = Color(0, 0.4392157, 0, 1)
 FoldableContainer/colors/font_color = Color(0, 0.4392157, 0, 1)
+FoldableContainer/colors/hover_font_color = Color(0, 0.4392157, 0, 1)
+FoldableContainer/icons/expanded_arrow = ExtResource("1_gljxt")
+FoldableContainer/icons/expanded_arrow_mirrored = ExtResource("1_gljxt")
+FoldableContainer/icons/folded_arrow = ExtResource("1_gljxt")
+FoldableContainer/icons/folded_arrow_mirrored = ExtResource("1_gljxt")
 FoldableContainer/styles/focus = SubResource("StyleBoxEmpty_g4v7s")
 FoldableContainer/styles/panel = SubResource("StyleBoxEmpty_yf5fn")
+FoldableContainer/styles/title_collapsed_hover_panel = SubResource("StyleBoxEmpty_gljxt")
 FoldableContainer/styles/title_collapsed_panel = SubResource("StyleBoxEmpty_8eoxr")
+FoldableContainer/styles/title_hover_panel = SubResource("StyleBoxEmpty_v4imr")
 FoldableContainer/styles/title_panel = SubResource("StyleBoxEmpty_3gngh")
 Label/colors/font_color = Color(0, 0.4392157, 0, 1)
 PanelContainer/styles/panel = SubResource("StyleBoxEmpty_47fo3")

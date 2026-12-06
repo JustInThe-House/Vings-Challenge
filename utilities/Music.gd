@@ -15,4 +15,6 @@ func _on_game_paused() -> void:
 func _on_game_unpaused() -> void:
 	volume_db = 0.0
 	AudioServer.remove_bus_effect(0, 0)
-	
+
+func set_song(new_stream: AudioStream) -> void:
+	stream = new_stream

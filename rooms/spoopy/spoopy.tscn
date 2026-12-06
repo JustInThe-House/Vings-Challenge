@@ -1,0 +1,68 @@
+[gd_scene format=3 uid="uid://b1c5seiq1p24u"]
+
+[ext_resource type="PackedScene" uid="uid://b4kpknug5n8b5" path="res://rooms/room.tscn" id="1_ifebj"]
+[ext_resource type="PackedScene" uid="uid://u25vubh1fgmg" path="res://ving plush/ving_plush.tscn" id="2_3h101"]
+[ext_resource type="Script" uid="uid://65wuhanrd77a" path="res://rooms/spoopy/spoopy.gd" id="2_lsw8p"]
+[ext_resource type="PackedScene" uid="uid://tpedlxwfyd3t" path="res://jawsh/jawsh.tscn" id="2_rwxii"]
+[ext_resource type="Script" uid="uid://burjjfahy682u" path="res://rooms/spoopy/flashlight.gd" id="4_f5gef"]
+[ext_resource type="MeshLibrary" uid="uid://ditbxfq4us7ds" path="res://tilesets/retro_mesh_library.tres" id="5_f5gef"]
+[ext_resource type="PackedScene" uid="uid://bgg2lh1y175pr" path="res://events/death_zone/death_zone.tscn" id="6_0to6p"]
+
+[sub_resource type="Environment" id="Environment_f5gef"]
+background_mode = 1
+background_color = Color(0.4509804, 0.4509804, 0.4509804, 1)
+background_energy_multiplier = 0.1
+fog_enabled = true
+fog_mode = 1
+fog_light_color = Color(0, 0, 0, 1)
+fog_light_energy = 0.0
+fog_density = 1.0
+fog_depth_curve = 0.32987857
+fog_depth_begin = 0.0
+fog_depth_end = 20.0
+
+[sub_resource type="WorldBoundaryShape3D" id="WorldBoundaryShape3D_cki2c"]
+
+[node name="Room" unique_id=646101215 instance=ExtResource("1_ifebj")]
+script = ExtResource("2_lsw8p")
+
+[node name="WorldEnvironment" type="WorldEnvironment" parent="Environment" parent_id_path=PackedInt32Array(1465366472) index="0" unique_id=1765165933]
+environment = SubResource("Environment_f5gef")
+
+[node name="VingDoll" parent="Plushies" parent_id_path=PackedInt32Array(645504624) index="0" unique_id=919709208 instance=ExtResource("2_3h101")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 2, 4)
+
+[node name="Jawsh" parent="Characters" parent_id_path=PackedInt32Array(86619700) index="0" unique_id=208343381 instance=ExtResource("2_rwxii")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1.55, 0)
+metadata/_edit_group_ = true
+metadata/_edit_lock_ = true
+
+[node name="Flashlight" type="SpotLight3D" parent="Characters/Jawsh/SpringArmPivot/Camera3D" parent_id_path=PackedInt32Array(208343381, 377660430, 898324505) index="0" unique_id=1668355398]
+transform = Transform3D(1, 0, 0, 0, 0.92050487, 0.39073113, 0, -0.39073113, 0.92050487, 0, 2, 2)
+light_energy = 16.0
+light_cull_mask = 4294967293
+spot_range = 20.0
+spot_angle = 30.0
+script = ExtResource("4_f5gef")
+
+[node name="DeathZone" parent="Objects" parent_id_path=PackedInt32Array(1611502452) index="0" unique_id=2143889982 instance=ExtResource("6_0to6p")]
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="Objects/DeathZone" index="0" unique_id=1114530559]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -5, 0)
+shape = SubResource("WorldBoundaryShape3D_cki2c")
+
+[node name="Tilesets" parent="." index="4" unique_id=1299896088]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 2, 0, 2)
+
+[node name="StaticBody3D" type="StaticBody3D" parent="Tilesets" index="0" unique_id=110229002]
+
+[node name="GridMap" type="GridMap" parent="Tilesets" index="1" unique_id=40743154]
+mesh_library = ExtResource("5_f5gef")
+cell_size = Vector3(4, 1, 4)
+data = {
+"cells": PackedInt32Array(0, 0, 0, 0, 65535, 0, 0, 65534, 0, 65535, 65534, 0, 65535, 65535, 0, 65535, 0, 0, 65534, 0, 0, 65534, 65535, 0, 65534, 65534, 0)
+}
+metadata/_editor_floor_ = Vector3(0, 3, 0)
+
+[editable path="Characters/Jawsh"]
+[editable path="Characters/Jawsh/SpringArmPivot"]

@@ -1,4 +1,4 @@
-extends MeshInstance3D
+extends Node3D
 
 func _process(delta: float) -> void:
 	rotation.y += PI * 0.5 * delta

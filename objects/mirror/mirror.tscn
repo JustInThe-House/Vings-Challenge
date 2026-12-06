@@ -1,36 +1,44 @@
 [gd_scene format=3 uid="uid://iexp3yrskvn0"]
 
-[ext_resource type="Script" uid="uid://c504qa0gy1nta" path="res://entities/objects/common/mirror.gd" id="1_ctbvl"]
-[ext_resource type="Shader" uid="uid://de6g6ysshd3a3" path="res://entities/objects/common/mirror.gdshader" id="1_hodra"]
+[ext_resource type="Script" uid="uid://c504qa0gy1nta" path="res://objects/mirror/mirror.gd" id="1_ctbvl"]
+[ext_resource type="Shader" uid="uid://de6g6ysshd3a3" path="res://objects/mirror/mirror.gdshader" id="1_hodra"]
 
 [sub_resource type="QuadMesh" id="QuadMesh_5e7fk"]
 resource_local_to_scene = true
 
-[sub_resource type="ViewportTexture" id="ViewportTexture_ctbvl"]
+[sub_resource type="ViewportTexture" id="ViewportTexture_twmao"]
 viewport_path = NodePath("SubViewport")
 
 [sub_resource type="ShaderMaterial" id="ShaderMaterial_hodra"]
 resource_local_to_scene = true
 render_priority = 0
 shader = ExtResource("1_hodra")
-shader_parameter/tex = SubResource("ViewportTexture_ctbvl")
+shader_parameter/tex = SubResource("ViewportTexture_twmao")
 
-[node name="Mirror" type="Node3D" unique_id=1921574537]
+[sub_resource type="BoxShape3D" id="BoxShape3D_twmao"]
+size = Vector3(1, 1, 0.001)
+
+[node name="Mirror" type="StaticBody3D" unique_id=1736734177]
 script = ExtResource("1_ctbvl")
 cull_far = 100.0
 
 [node name="Quad" type="MeshInstance3D" parent="." unique_id=310140744]
+cast_shadow = 0
 mesh = SubResource("QuadMesh_5e7fk")
 surface_material_override/0 = SubResource("ShaderMaterial_hodra")
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="." unique_id=2120583881]
+shape = SubResource("BoxShape3D_twmao")
 
 [node name="SubViewport" type="SubViewport" parent="." unique_id=1287652189]
 size = Vector2i(200, 200)
 
 [node name="Camera3D" type="Camera3D" parent="SubViewport" unique_id=555742378]
 unique_name_in_owner = true
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -26.571556, 11.156254, 32.187885)
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.6185748, 0.72119564, 0.67855877)
 projection = 2
+current = true
 fov = 70.01
-frustum_offset = Vector2(26.571556, -11.156254)
-near = 32.237885
-far = 93.20381
+frustum_offset = Vector2(-0.6185748, -0.72119564)
+near = 0.7285588
+far = 101.167564

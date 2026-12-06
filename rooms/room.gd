@@ -25,3 +25,9 @@ func _on_plushie_collected() -> void:
 		print(plushies_collected)
 		if next_scene:
 			get_tree().change_scene_to_packed(next_scene)
+
+func _unhandled_input(event: InputEvent) -> void:
+	if Game.state == Game.GameState.ACTIVE and event.is_action_pressed("pause"):
+		var pause_menu = preload("res://menu/pause/pause_menu.tscn").instantiate()
+		Universal.game_paused.emit()
+		add_child(pause_menu)

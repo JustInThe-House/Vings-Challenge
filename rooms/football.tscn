@@ -1,11 +1,12 @@
 [gd_scene format=3 uid="uid://bkthq5lsma7oi"]
 
 [ext_resource type="PackedScene" uid="uid://b4kpknug5n8b5" path="res://rooms/room.tscn" id="1_kvx3a"]
-[ext_resource type="MeshLibrary" uid="uid://ditbxfq4us7ds" path="res://tilesets/retro_mesh_library.tres" id="2_u3eju"]
+[ext_resource type="Script" uid="uid://dkv87v38n461c" path="res://rooms/football.gd" id="2_vw076"]
 [ext_resource type="PackedScene" uid="uid://tpedlxwfyd3t" path="res://jawsh/jawsh.tscn" id="3_1xbp4"]
 [ext_resource type="PackedScene" uid="uid://dxop7c2ewomca" path="res://tilesets/retro_tile.tscn" id="3_x7773"]
 [ext_resource type="PackedScene" uid="uid://u25vubh1fgmg" path="res://ving plush/ving_plush.tscn" id="4_x7773"]
 [ext_resource type="PackedScene" uid="uid://cdtmwdfvfj3cg" path="res://ving/ving.tscn" id="5_5828k"]
+[ext_resource type="PackedScene" uid="uid://bgg2lh1y175pr" path="res://events/death_zone/death_zone.tscn" id="6_yw5nj"]
 
 [sub_resource type="Environment" id="Environment_aj7dx"]
 background_mode = 1
@@ -19,7 +20,12 @@ fog_depth_curve = 0.32987857
 fog_depth_begin = 0.0
 fog_depth_end = 80.0
 
-[node name="Room" unique_id=646101215 instance=ExtResource("1_kvx3a")]
+[sub_resource type="WorldBoundaryShape3D" id="WorldBoundaryShape3D_hv0bj"]
+
+[node name="Room" unique_id=646101215 node_paths=PackedStringArray("ving", "player") instance=ExtResource("1_kvx3a")]
+script = ExtResource("2_vw076")
+ving = NodePath("Characters/Ving")
+player = NodePath("Characters/Jawsh")
 
 [node name="Environment" parent="." index="0" unique_id=1465366472]
 metadata/_edit_group_ = true
@@ -31,7 +37,6 @@ environment = SubResource("Environment_aj7dx")
 [node name="DirectionalLight3D" type="DirectionalLight3D" parent="Environment" index="1" unique_id=1517462290]
 transform = Transform3D(-0.10452834, 0.8946299, -0.43440896, 0, 0.4368018, 0.89955777, 0.9945219, 0.09402928, -0.045658167, 0, 0, 4)
 layers = 4
-shadow_enabled = true
 directional_shadow_max_distance = 1.0
 
 [node name="VingDoll24" parent="Plushies" parent_id_path=PackedInt32Array(645504624) index="0" unique_id=1252065397 instance=ExtResource("4_x7773")]
@@ -411,9 +416,15 @@ metadata/_edit_lock_ = true
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 4, 144)
 player = NodePath("../Jawsh")
 
+[node name="DeathZone" parent="Objects" parent_id_path=PackedInt32Array(1611502452) index="0" unique_id=2143889982 instance=ExtResource("6_yw5nj")]
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="Objects/DeathZone" index="0" unique_id=1711928078]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -5, 0)
+shape = SubResource("WorldBoundaryShape3D_hv0bj")
+
 [node name="Tilesets" parent="." index="4" unique_id=1299896088]
-metadata/_edit_group_ = true
 metadata/_edit_lock_ = true
+metadata/_edit_group_ = true
 
 [node name="StaticBody3D" type="StaticBody3D" parent="Tilesets" index="0" unique_id=2035013334]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 2, 0.5, -2)
@@ -1466,10 +1477,3 @@ transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -16, 0, 136)
 
 [node name="RetroTile455" parent="Tilesets/StaticBody3D" index="349" unique_id=1670591230 instance=ExtResource("3_x7773")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -20, 0, 136)
-
-[node name="GridMap" type="GridMap" parent="Tilesets" index="1" unique_id=305708064]
-mesh_library = ExtResource("2_u3eju")
-cell_size = Vector3(4, 1, 4)
-data = {
-"cells": PackedInt32Array(0, 0, 0, 65535, 65535, 0, 65535, 0, 0, 0, 65535, 0, 1, 0, 0, 1, 65535, 0, 65534, 0, 0, 65534, 65535, 0, 65533, 0, 0, 65533, 65535, 0, 3, 0, 0, 3, 65535, 0, 2, 65535, 0, 2, 0, 0, 65532, 0, 0, 65532, 65535, 0, 65531, 65535, 0, 65531, 0, 0, 4, 0, 0, 4, 65535, 0, 65531, 1, 0, 65531, 2, 0, 65531, 3, 0, 65531, 4, 0, 65531, 5, 0, 65531, 6, 0, 65531, 7, 0, 65531, 8, 0, 65531, 9, 0, 65531, 10, 0, 65531, 11, 0, 65531, 12, 0, 65531, 13, 0, 65531, 14, 0, 65531, 15, 0, 65531, 16, 0, 65531, 17, 0, 65531, 18, 0, 65531, 19, 0, 65531, 20, 0, 65531, 21, 0, 65532, 1, 0, 65532, 2, 0, 65532, 3, 0, 65532, 4, 0, 65532, 5, 0, 65532, 6, 0, 65532, 7, 0, 65532, 8, 0, 65532, 9, 0, 65532, 10, 0, 65532, 11, 0, 65532, 12, 0, 65532, 13, 0, 65532, 14, 0, 65532, 15, 0, 65532, 16, 0, 65532, 17, 0, 65532, 18, 0, 65532, 19, 0, 65532, 20, 0, 65532, 21, 0, 65533, 1, 0, 65533, 2, 0, 65533, 3, 0, 65533, 4, 0, 65533, 5, 0, 65533, 6, 0, 65533, 7, 0, 65533, 8, 0, 65533, 9, 0, 65533, 10, 0, 65533, 11, 0, 65533, 12, 0, 65533, 13, 0, 65533, 14, 0, 65533, 15, 0, 65533, 16, 0, 65533, 17, 0, 65533, 18, 0, 65533, 19, 0, 65533, 20, 0, 65533, 21, 0, 65534, 1, 0, 65534, 2, 0, 65534, 3, 0, 65534, 4, 0, 65534, 5, 0, 65534, 6, 0, 65534, 7, 0, 65534, 8, 0, 65534, 9, 0, 65534, 10, 0, 65534, 11, 0, 65534, 12, 0, 65534, 13, 0, 65534, 14, 0, 65534, 15, 0, 65534, 16, 0, 65534, 17, 0, 65534, 18, 0, 65534, 19, 0, 65534, 20, 0, 65534, 21, 0, 65535, 1, 0, 65535, 2, 0, 65535, 3, 0, 65535, 4, 0, 65535, 5, 0, 65535, 6, 0, 65535, 7, 0, 65535, 8, 0, 65535, 9, 0, 65535, 10, 0, 65535, 11, 0, 65535, 12, 0, 65535, 13, 0, 65535, 14, 0, 65535, 15, 0, 65535, 16, 0, 65535, 17, 0, 65535, 18, 0, 65535, 19, 0, 65535, 20, 0, 65535, 21, 0, 0, 1, 0, 0, 2, 0, 0, 3, 0, 0, 4, 0, 0, 5, 0, 0, 6, 0, 0, 7, 0, 0, 8, 0, 0, 9, 0, 0, 10, 0, 0, 11, 0, 0, 12, 0, 0, 13, 0, 0, 14, 0, 0, 15, 0, 0, 16, 0, 0, 17, 0, 0, 18, 0, 0, 19, 0, 0, 20, 0, 0, 21, 0, 1, 1, 0, 1, 2, 0, 1, 3, 0, 1, 4, 0, 1, 5, 0, 1, 6, 0, 1, 7, 0, 1, 8, 0, 1, 9, 0, 1, 10, 0, 1, 11, 0, 1, 12, 0, 1, 13, 0, 1, 14, 0, 1, 15, 0, 1, 16, 0, 1, 17, 0, 1, 18, 0, 1, 19, 0, 1, 20, 0, 1, 21, 0, 2, 1, 0, 2, 2, 0, 2, 3, 0, 2, 4, 0, 2, 5, 0, 2, 6, 0, 2, 7, 0, 2, 8, 0, 2, 9, 0, 2, 10, 0, 2, 11, 0, 2, 12, 0, 2, 13, 0, 2, 14, 0, 2, 15, 0, 2, 16, 0, 2, 17, 0, 2, 18, 0, 2, 19, 0, 2, 20, 0, 2, 21, 0, 3, 1, 0, 3, 2, 0, 3, 3, 0, 3, 4, 0, 3, 5, 0, 3, 6, 0, 3, 7, 0, 3, 8, 0, 3, 9, 0, 3, 10, 0, 3, 11, 0, 3, 12, 0, 3, 13, 0, 3, 14, 0, 3, 15, 0, 3, 16, 0, 3, 17, 0, 3, 18, 0, 3, 19, 0, 3, 20, 0, 3, 21, 0, 4, 1, 0, 4, 2, 0, 4, 3, 0, 4, 4, 0, 4, 5, 0, 4, 6, 0, 4, 7, 0, 4, 8, 0, 4, 9, 0, 4, 10, 0, 4, 11, 0, 4, 12, 0, 4, 13, 0, 4, 14, 0, 4, 15, 0, 4, 16, 0, 4, 17, 0, 4, 18, 0, 4, 19, 0, 4, 20, 0, 4, 21, 0, 65531, 22, 0, 65532, 22, 0, 65532, 23, 0, 65532, 24, 0, 65533, 24, 0, 65533, 25, 0, 65533, 26, 0, 65534, 26, 0, 65534, 27, 0, 65534, 28, 0, 65535, 28, 0, 65535, 29, 0, 0, 29, 0, 65531, 23, 0, 65531, 24, 0, 65531, 25, 0, 65531, 26, 0, 65531, 27, 0, 65531, 28, 0, 65531, 29, 0, 65532, 29, 0, 65532, 30, 0, 65533, 30, 0, 65534, 30, 0, 65535, 30, 0, 0, 30, 0, 1, 30, 0, 2, 30, 0, 3, 30, 0, 3, 29, 0, 4, 29, 0, 4, 30, 0, 4, 28, 0, 4, 27, 0, 4, 26, 0, 4, 25, 0, 4, 24, 0, 4, 23, 0, 4, 22, 0, 3, 22, 0, 3, 23, 0, 3, 24, 0, 3, 25, 0, 3, 26, 0, 3, 27, 0, 3, 28, 0, 2, 28, 0, 2, 29, 0, 1, 29, 0, 1, 28, 0, 2, 27, 0, 2, 26, 0, 2, 25, 0, 2, 24, 0, 2, 23, 0, 1, 23, 0, 1, 24, 0, 1, 25, 0, 1, 26, 0, 1, 27, 0, 2, 22, 0, 1, 22, 0, 0, 22, 0, 0, 23, 0, 65535, 22, 0, 65535, 23, 0, 65535, 24, 0, 65535, 25, 0, 0, 25, 0, 0, 24, 0, 65535, 26, 0, 0, 26, 0, 0, 27, 0, 65535, 27, 0, 0, 28, 0, 65534, 29, 0, 65533, 29, 0, 65531, 30, 0, 65532, 28, 0, 65532, 27, 0, 65533, 28, 0, 65533, 27, 0, 65532, 26, 0, 65532, 25, 0, 65533, 23, 0, 65534, 24, 0, 65534, 25, 0, 65534, 23, 0, 65534, 22, 0, 65533, 22, 0, 4, 31, 0, 3, 31, 0, 2, 31, 0, 1, 31, 0, 0, 31, 0, 65535, 31, 0, 65534, 31, 0, 65533, 31, 0, 65532, 31, 0, 65531, 31, 0, 65531, 32, 0, 65532, 32, 0, 65533, 32, 0, 65534, 32, 0, 65535, 32, 0, 0, 32, 0, 1, 32, 0, 2, 32, 0, 3, 32, 0, 4, 32, 0, 4, 33, 0, 3, 33, 0, 2, 33, 0, 1, 33, 0, 0, 33, 0, 65535, 33, 0, 65534, 33, 0, 65533, 33, 0, 65532, 33, 0, 65531, 33, 0)
-}

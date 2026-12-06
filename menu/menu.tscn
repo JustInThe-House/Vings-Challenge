@@ -1,9 +1,9 @@
 [gd_scene format=3 uid="uid://46rn7i2lp30l"]
 
 [ext_resource type="Script" uid="uid://b2g6scueirri0" path="res://menu/main/menu.gd" id="1_tmd6c"]
-[ext_resource type="ArrayMesh" uid="uid://do6uqwp4sc66i" path="res://ving plush/Cube_008.res" id="2_tmd6c"]
-[ext_resource type="Script" uid="uid://i2lxwg26ruwe" path="res://menu/ving_doll.gd" id="3_h81yq"]
+[ext_resource type="Script" uid="uid://i2lxwg26ruwe" path="res://menu/ving_plush.gd" id="3_h81yq"]
 [ext_resource type="Script" uid="uid://bm74r6d1y5d5s" path="res://menu/trailer_part.gd" id="4_eorms"]
+[ext_resource type="PackedScene" uid="uid://2r200lht3x62" path="res://ving plush/ving_plush.blend" id="4_t2dg8"]
 [ext_resource type="Script" uid="uid://f0ked1idfsgc" path="res://menu/win_star_outline.gd" id="5_t2dg8"]
 [ext_resource type="Theme" uid="uid://dl24m3jg7tisc" path="res://menu/menu_theme.tres" id="6_b4h5o"]
 [ext_resource type="Script" uid="uid://srfebxlggwdl" path="res://menu/main/controls_text.gd" id="7_dbvex"]
@@ -332,17 +332,16 @@ handle_input_locally = false
 size = Vector2i(472, 158)
 render_target_update_mode = 4
 
-[node name="VingDoll" type="MeshInstance3D" parent="PlushieBG/Parallax2D/SubViewportContainer/SubViewport" unique_id=2077450482]
-transform = Transform3D(18, 0, 0, 0, -7.86805e-07, 18, 0, -18, -7.86805e-07, 0, 0.22418678, -0.028792828)
-mesh = ExtResource("2_tmd6c")
-script = ExtResource("3_h81yq")
-
 [node name="Camera3D" type="Camera3D" parent="PlushieBG/Parallax2D/SubViewportContainer/SubViewport" unique_id=1018916288]
 transform = Transform3D(0.7071068, 0.3535534, -0.61237246, 0, 0.8660254, 0.50000006, 0.7071068, -0.3535534, 0.61237246, -0.75, 0.75, 0.75)
 current = true
 
 [node name="OmniLight3D" type="OmniLight3D" parent="PlushieBG/Parallax2D/SubViewportContainer/SubViewport" unique_id=490197128]
 transform = Transform3D(0.7071068, 0.3535534, -0.61237246, 0, 0.8660254, 0.50000006, 0.7071068, -0.3535534, 0.61237246, -1, 1, 1)
+
+[node name="ving_plush" parent="PlushieBG/Parallax2D/SubViewportContainer/SubViewport" unique_id=106672094 instance=ExtResource("4_t2dg8")]
+transform = Transform3D(0.325, 0, 0, 0, 0.325, 0, 0, 0, 0.325, 0.01, 0.073, -0.064)
+script = ExtResource("3_h81yq")
 
 [node name="Actions & Info" type="Control" parent="." unique_id=2040444392]
 layout_mode = 1

@@ -1,14 +1,13 @@
 @tool
-extends Node3D
-
-# need orthogrpahic camera. it should be possible (probably easier than this current one
-
+extends StaticBody3D
 
 @export var size: Vector2 = Vector2(1,1):
 	set(value):
 		size = value
 		$Quad.mesh.size = size
 		$SubViewport.size = size * pixels_per_unit
+		$CollisionShape3D.shape.size.x = size.x
+		$CollisionShape3D.shape.size.y = size.y
 		
 @export var pixels_per_unit: int = 200
 @export var cull_near: float = 0.05

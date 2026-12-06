@@ -14,6 +14,9 @@ texture_filter = 2
 material = SubResource("StandardMaterial3D_3mbux")
 size = Vector3(4, 1, 4)
 
+[sub_resource type="BoxShape3D" id="BoxShape3D_nn2oa"]
+size = Vector3(4, 1, 4)
+
 [sub_resource type="StandardMaterial3D" id="StandardMaterial3D_26y1u"]
 albedo_texture = ExtResource("1_nn2oa")
 uv1_scale = Vector3(3, 2, 1)
@@ -23,6 +26,22 @@ texture_filter = 2
 material = SubResource("StandardMaterial3D_26y1u")
 size = Vector3(4, 4, 4)
 
+[sub_resource type="BoxShape3D" id="BoxShape3D_aqity"]
+size = Vector3(4, 4, 4)
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_nn2oa"]
+albedo_texture = SubResource("CompressedTexture2D_k2ffu")
+uv1_scale = Vector3(3, 2, 1)
+texture_filter = 2
+
+[sub_resource type="PrismMesh" id="PrismMesh_g4v7s"]
+material = SubResource("StandardMaterial3D_nn2oa")
+left_to_right = 0.0
+size = Vector3(8, 2, 4)
+
+[sub_resource type="ConvexPolygonShape3D" id="ConvexPolygonShape3D_nn2oa"]
+points = PackedVector3Array(-4, -1, -2, -4, 1, -2, 4, -1, -2, -4, -1, 2, -4, 1, 2, 4, -1, 2)
+
 [node name="RetroMeshLibrary" type="Node3D" unique_id=881683877]
 
 [node name="Tile" type="MeshInstance3D" parent="." unique_id=435701107]
@@ -30,8 +49,27 @@ cast_shadow = 0
 mesh = SubResource("BoxMesh_e6fos")
 metadata/_edit_group_ = true
 
+[node name="StaticBody3D" type="StaticBody3D" parent="Tile" unique_id=1120735182]
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="Tile/StaticBody3D" unique_id=665285943]
+shape = SubResource("BoxShape3D_nn2oa")
+
 [node name="Cube" type="MeshInstance3D" parent="." unique_id=876113753]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -4, 1.5, 0)
 cast_shadow = 0
 mesh = SubResource("BoxMesh_aqity")
 metadata/_edit_group_ = true
+
+[node name="StaticBody3D" type="StaticBody3D" parent="Cube" unique_id=1904035154]
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="Cube/StaticBody3D" unique_id=1640470]
+shape = SubResource("BoxShape3D_aqity")
+
+[node name="Slope" type="MeshInstance3D" parent="." unique_id=960960745]
+transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, 4, 1, 2)
+mesh = SubResource("PrismMesh_g4v7s")
+
+[node name="StaticBody3D" type="StaticBody3D" parent="Slope" unique_id=972665110]
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="Slope/StaticBody3D" unique_id=1649482669]
+shape = SubResource("ConvexPolygonShape3D_nn2oa")

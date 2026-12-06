@@ -5,6 +5,9 @@
 [ext_resource type="Theme" uid="uid://dl24m3jg7tisc" path="res://menu/menu_theme.tres" id="2_u8125"]
 [ext_resource type="Script" uid="uid://cooh3bgcdntm" path="res://menu/main/main_menu_button.gd" id="3_sjyhn"]
 [ext_resource type="Script" uid="uid://y7eda65xd57d" path="res://menu/main/level_select/og.gd" id="4_2ak5f"]
+[ext_resource type="Script" uid="uid://boaf34t8eg38x" path="res://menu/main/level_select/football.gd" id="5_27eae"]
+[ext_resource type="Script" uid="uid://d2nxeyvijbi7m" path="res://menu/main/level_select/gniv.gd" id="7_nu2wv"]
+[ext_resource type="Script" uid="uid://cdy1cbfxopwr6" path="res://menu/main/level_select/spoopy.gd" id="8_wd7vi"]
 
 [node name="LevelsMenu" type="GridContainer" unique_id=451293988]
 anchors_preset = 15
@@ -55,7 +58,7 @@ theme = ExtResource("2_u8125")
 theme_override_font_sizes/font_size = 55
 text = "Football"
 flat = true
-script = ExtResource("3_sjyhn")
+script = ExtResource("5_27eae")
 focus_left = NodePath("../../OG/OG")
 focus_right = NodePath("../../Slide&Slip/Slide&Slip")
 focus_down = NodePath("../../Back/Back")
@@ -100,7 +103,7 @@ theme = ExtResource("2_u8125")
 theme_override_font_sizes/font_size = 55
 text = "GniV"
 flat = true
-script = ExtResource("3_sjyhn")
+script = ExtResource("7_nu2wv")
 focus_right = NodePath("../../Back/Back")
 focus_up = NodePath("../../OG/OG")
 focus_down = NodePath("../../3xIsNothing/3xIsNothing")
@@ -192,7 +195,7 @@ theme = ExtResource("2_u8125")
 theme_override_font_sizes/font_size = 55
 text = "Spoopy"
 flat = true
-script = ExtResource("3_sjyhn")
+script = ExtResource("8_wd7vi")
 focus_left = NodePath("../../3xIsNothing/3xIsNothing")
 focus_right = NodePath("../../EndVinG/EndVinG")
 focus_up = NodePath("../../Back/Back")

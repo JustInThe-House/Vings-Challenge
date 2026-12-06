@@ -48,7 +48,6 @@ environment = SubResource("Environment_iq7hb")
 [node name="DirectionalLight3D" type="DirectionalLight3D" parent="Environment" parent_id_path=PackedInt32Array(1465366472) index="1" unique_id=1685887396]
 transform = Transform3D(-0.10452834, 0.8946299, -0.43440896, 0, 0.4368018, 0.89955777, 0.9945219, 0.09402928, -0.045658167, 0, 0, 4)
 layers = 4
-shadow_enabled = true
 directional_shadow_max_distance = 1.0
 
 [node name="VingDoll4" parent="Plushies" parent_id_path=PackedInt32Array(645504624) index="0" unique_id=919709208 instance=ExtResource("2_xc4kq")]
