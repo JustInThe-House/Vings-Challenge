@@ -11,7 +11,7 @@ class_name MainMenuButton extends Button
 @export_group("")
 
 # buttons will have a container, which will then have the manager. Use self.get_parent().get_parent()
-@onready var manager: Control = self.get_parent().get_parent()
+@onready var manager: Control = self.get_parent()
 
 ## Controls behavior of button's font's outline when in focus.
 @export_group("Font Outline")

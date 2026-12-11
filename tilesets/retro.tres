@@ -1,24 +1,10 @@
-[gd_resource type="TileSet" format=3 uid="uid://llyoyxntauki"]
+[gd_resource type="StandardMaterial3D" format=3 uid="uid://llyoyxntauki"]
 
-[ext_resource type="Texture2D" uid="uid://debqjq3fjf0j6" path="res://tilesets/retro_new.png" id="1_lpg31"]
-
-[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_os6nh"]
-texture = ExtResource("1_lpg31")
-texture_region_size = Vector2i(88, 88)
-0:0/0 = 0
-0:0/0/custom_data_2 = Vector2i(-1, -1)
-0:0/0/custom_data_4 = true
+[sub_resource type="CompressedTexture2D" id="CompressedTexture2D_k2ffu"]
+resource_name = "retro_tile"
+load_path = "res://.godot/imported/retro_new.png-e29ac855a9a3d1ced553a17fc6934921.ctex"
 
 [resource]
-tile_size = Vector2i(88, 88)
-custom_data_layer_0/name = "Animated"
-custom_data_layer_0/type = 1
-custom_data_layer_1/name = "AnimatedGroup"
-custom_data_layer_1/type = 35
-custom_data_layer_2/name = "VariantTile"
-custom_data_layer_2/type = 6
-custom_data_layer_3/name = "CollectionTiles"
-custom_data_layer_3/type = 35
-custom_data_layer_4/name = "Collision"
-custom_data_layer_4/type = 1
-sources/0 = SubResource("TileSetAtlasSource_os6nh")
+albedo_texture = SubResource("CompressedTexture2D_k2ffu")
+uv1_scale = Vector3(3, 2, 1)
+texture_filter = 2

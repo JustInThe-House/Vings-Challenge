@@ -1,13 +1,16 @@
 [gd_scene format=3 uid="uid://2vhyxlcuax51"]
 
 [ext_resource type="Script" uid="uid://bdgjox3b3hsn6" path="res://menu/main/level_select/levels_menu.gd" id="1_bb4tl"]
-[ext_resource type="Script" uid="uid://c8jinqy00b0sn" path="res://panel_container_default.gd" id="2_sjyhn"]
 [ext_resource type="Theme" uid="uid://dl24m3jg7tisc" path="res://menu/menu_theme.tres" id="2_u8125"]
-[ext_resource type="Script" uid="uid://cooh3bgcdntm" path="res://menu/main/main_menu_button.gd" id="3_sjyhn"]
 [ext_resource type="Script" uid="uid://y7eda65xd57d" path="res://menu/main/level_select/og.gd" id="4_2ak5f"]
 [ext_resource type="Script" uid="uid://boaf34t8eg38x" path="res://menu/main/level_select/football.gd" id="5_27eae"]
+[ext_resource type="Script" uid="uid://png4cwpvhxgk" path="res://menu/main/level_select/slide&slip.gd" id="6_kdg2e"]
 [ext_resource type="Script" uid="uid://d2nxeyvijbi7m" path="res://menu/main/level_select/gniv.gd" id="7_nu2wv"]
+[ext_resource type="Script" uid="uid://qswqwmwqc7rf" path="res://menu/main/level_select/back.gd" id="8_unn5g"]
 [ext_resource type="Script" uid="uid://cdy1cbfxopwr6" path="res://menu/main/level_select/spoopy.gd" id="8_wd7vi"]
+[ext_resource type="Script" uid="uid://b8ux2rrjyvmnp" path="res://menu/main/level_select/this_looks_bad.gd" id="9_vwa44"]
+[ext_resource type="Script" uid="uid://dunuwvj51h464" path="res://menu/main/level_select/3x_is_nothing.gd" id="10_w5cqf"]
+[ext_resource type="Script" uid="uid://caeiwlq8x5rsl" path="res://menu/main/level_select/end_vin_g.gd" id="12_1evch"]
 
 [node name="LevelsMenu" type="GridContainer" unique_id=451293988]
 anchors_preset = 15
@@ -19,16 +22,10 @@ mouse_filter = 2
 columns = 3
 script = ExtResource("1_bb4tl")
 
-[node name="OG" type="PanelContainer" parent="." unique_id=1263135241]
+[node name="OG" type="Button" parent="." unique_id=745700746 node_paths=PackedStringArray("focus_right", "focus_down")]
 layout_mode = 2
 size_flags_horizontal = 3
 size_flags_vertical = 3
-mouse_filter = 2
-script = ExtResource("2_sjyhn")
-metadata/_custom_type_script = "uid://c8jinqy00b0sn"
-
-[node name="OG" type="Button" parent="OG" unique_id=745700746 node_paths=PackedStringArray("focus_right", "focus_down")]
-layout_mode = 2
 offset_transform_enabled = true
 offset_transform_position = Vector2(0, 15)
 mouse_filter = 2
@@ -37,20 +34,23 @@ theme_override_font_sizes/font_size = 55
 text = "OG"
 flat = true
 script = ExtResource("4_2ak5f")
-focus_right = NodePath("../../Football/Football")
-focus_down = NodePath("../../GniV/GniV")
+focus_right = NodePath("../Football")
+focus_down = NodePath("../GniV")
 metadata/_custom_type_script = "uid://cooh3bgcdntm"
 
-[node name="Football" type="PanelContainer" parent="." unique_id=1334507463]
+[node name="Panel (add speedrun)" type="Panel" parent="OG" unique_id=509675152]
+show_behind_parent = true
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="Football" type="Button" parent="." unique_id=748803092 node_paths=PackedStringArray("focus_left", "focus_right", "focus_down")]
 layout_mode = 2
 size_flags_horizontal = 3
 size_flags_vertical = 3
-mouse_filter = 2
-script = ExtResource("2_sjyhn")
-metadata/_custom_type_script = "uid://c8jinqy00b0sn"
-
-[node name="Football" type="Button" parent="Football" unique_id=748803092 node_paths=PackedStringArray("focus_left", "focus_right", "focus_down")]
-layout_mode = 2
 offset_transform_enabled = true
 offset_transform_position = Vector2(0, 15)
 mouse_filter = 2
@@ -59,21 +59,24 @@ theme_override_font_sizes/font_size = 55
 text = "Football"
 flat = true
 script = ExtResource("5_27eae")
-focus_left = NodePath("../../OG/OG")
-focus_right = NodePath("../../Slide&Slip/Slide&Slip")
-focus_down = NodePath("../../Back/Back")
+focus_left = NodePath("../OG")
+focus_right = NodePath("../Slide&Slip")
+focus_down = NodePath("../Back")
 metadata/_custom_type_script = "uid://cooh3bgcdntm"
 
-[node name="Slide&Slip" type="PanelContainer" parent="." unique_id=1916923601]
+[node name="Panel" type="Panel" parent="Football" unique_id=1128681099]
+show_behind_parent = true
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="Slide&Slip" type="Button" parent="." unique_id=653543632 node_paths=PackedStringArray("focus_left", "focus_down")]
 layout_mode = 2
 size_flags_horizontal = 3
 size_flags_vertical = 3
-mouse_filter = 2
-script = ExtResource("2_sjyhn")
-metadata/_custom_type_script = "uid://c8jinqy00b0sn"
-
-[node name="Slide&Slip" type="Button" parent="Slide&Slip" unique_id=653543632 node_paths=PackedStringArray("focus_left", "focus_down")]
-layout_mode = 2
 offset_transform_enabled = true
 offset_transform_position = Vector2(0, 15)
 mouse_filter = 2
@@ -81,21 +84,24 @@ theme = ExtResource("2_u8125")
 theme_override_font_sizes/font_size = 55
 text = "Slide & slip"
 flat = true
-script = ExtResource("3_sjyhn")
-focus_left = NodePath("../../Football/Football")
-focus_down = NodePath("../../ThisLooksBad/ThisLooksBad")
+script = ExtResource("6_kdg2e")
+focus_left = NodePath("../Football")
+focus_down = NodePath("../ThisLooksBad")
 metadata/_custom_type_script = "uid://cooh3bgcdntm"
 
-[node name="GniV" type="PanelContainer" parent="." unique_id=1502264815]
+[node name="Panel" type="Panel" parent="Slide&Slip" unique_id=1564765572]
+show_behind_parent = true
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="GniV" type="Button" parent="." unique_id=1207731586 node_paths=PackedStringArray("focus_right", "focus_up", "focus_down")]
 layout_mode = 2
 size_flags_horizontal = 3
 size_flags_vertical = 3
-mouse_filter = 2
-script = ExtResource("2_sjyhn")
-metadata/_custom_type_script = "uid://c8jinqy00b0sn"
-
-[node name="GniV" type="Button" parent="GniV" unique_id=1207731586 node_paths=PackedStringArray("focus_right", "focus_up", "focus_down")]
-layout_mode = 2
 offset_transform_enabled = true
 offset_transform_position = Vector2(0, 15)
 mouse_filter = 2
@@ -104,21 +110,24 @@ theme_override_font_sizes/font_size = 55
 text = "GniV"
 flat = true
 script = ExtResource("7_nu2wv")
-focus_right = NodePath("../../Back/Back")
-focus_up = NodePath("../../OG/OG")
-focus_down = NodePath("../../3xIsNothing/3xIsNothing")
+focus_right = NodePath("../Back")
+focus_up = NodePath("../OG")
+focus_down = NodePath("../3xIsNothing")
 metadata/_custom_type_script = "uid://cooh3bgcdntm"
 
-[node name="Back" type="PanelContainer" parent="." unique_id=1073308853]
+[node name="Panel" type="Panel" parent="GniV" unique_id=1554176456]
+show_behind_parent = true
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="Back" type="Button" parent="." unique_id=1613306453 node_paths=PackedStringArray("focus_left", "focus_right", "focus_up", "focus_down")]
 layout_mode = 2
 size_flags_horizontal = 3
 size_flags_vertical = 3
-mouse_filter = 2
-script = ExtResource("2_sjyhn")
-metadata/_custom_type_script = "uid://c8jinqy00b0sn"
-
-[node name="Back" type="Button" parent="Back" unique_id=1613306453 node_paths=PackedStringArray("focus_left", "focus_right", "focus_up", "focus_down")]
-layout_mode = 2
 offset_transform_enabled = true
 offset_transform_position = Vector2(0, 15)
 mouse_filter = 2
@@ -126,23 +135,26 @@ theme = ExtResource("2_u8125")
 theme_override_font_sizes/font_size = 55
 text = "Back"
 flat = true
-script = ExtResource("3_sjyhn")
-focus_left = NodePath("../../GniV/GniV")
-focus_right = NodePath("../../ThisLooksBad/ThisLooksBad")
-focus_up = NodePath("../../Football/Football")
-focus_down = NodePath("../../Spoopy/Spoopy")
+script = ExtResource("8_unn5g")
+focus_left = NodePath("../GniV")
+focus_right = NodePath("../ThisLooksBad")
+focus_up = NodePath("../Football")
+focus_down = NodePath("../Spoopy")
 metadata/_custom_type_script = "uid://cooh3bgcdntm"
 
-[node name="ThisLooksBad" type="PanelContainer" parent="." unique_id=654269043]
+[node name="Panel" type="Panel" parent="Back" unique_id=2036770756]
+show_behind_parent = true
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="ThisLooksBad" type="Button" parent="." unique_id=830773701 node_paths=PackedStringArray("focus_left", "focus_up", "focus_down")]
 layout_mode = 2
 size_flags_horizontal = 3
 size_flags_vertical = 3
-mouse_filter = 2
-script = ExtResource("2_sjyhn")
-metadata/_custom_type_script = "uid://c8jinqy00b0sn"
-
-[node name="ThisLooksBad" type="Button" parent="ThisLooksBad" unique_id=830773701 node_paths=PackedStringArray("focus_left", "focus_up", "focus_down")]
-layout_mode = 2
 offset_transform_enabled = true
 offset_transform_position = Vector2(0, 15)
 mouse_filter = 2
@@ -150,22 +162,25 @@ theme = ExtResource("2_u8125")
 theme_override_font_sizes/font_size = 55
 text = "This looks bad"
 flat = true
-script = ExtResource("3_sjyhn")
-focus_left = NodePath("../../Back/Back")
-focus_up = NodePath("../../Slide&Slip/Slide&Slip")
-focus_down = NodePath("../../EndVinG/EndVinG")
+script = ExtResource("9_vwa44")
+focus_left = NodePath("../Back")
+focus_up = NodePath("../Slide&Slip")
+focus_down = NodePath("../EndVinG")
 metadata/_custom_type_script = "uid://cooh3bgcdntm"
 
-[node name="3xIsNothing" type="PanelContainer" parent="." unique_id=1322511131]
+[node name="Panel" type="Panel" parent="ThisLooksBad" unique_id=1634951052]
+show_behind_parent = true
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="3xIsNothing" type="Button" parent="." unique_id=2046571655 node_paths=PackedStringArray("focus_right", "focus_up")]
 layout_mode = 2
 size_flags_horizontal = 3
 size_flags_vertical = 3
-mouse_filter = 2
-script = ExtResource("2_sjyhn")
-metadata/_custom_type_script = "uid://c8jinqy00b0sn"
-
-[node name="3xIsNothing" type="Button" parent="3xIsNothing" unique_id=2046571655 node_paths=PackedStringArray("focus_right", "focus_up")]
-layout_mode = 2
 offset_transform_enabled = true
 offset_transform_position = Vector2(0, 15)
 mouse_filter = 2
@@ -173,21 +188,24 @@ theme = ExtResource("2_u8125")
 theme_override_font_sizes/font_size = 55
 text = "3x is nothing"
 flat = true
-script = ExtResource("3_sjyhn")
-focus_right = NodePath("../../Spoopy/Spoopy")
-focus_up = NodePath("../../GniV/GniV")
+script = ExtResource("10_w5cqf")
+focus_right = NodePath("../Spoopy")
+focus_up = NodePath("../GniV")
 metadata/_custom_type_script = "uid://cooh3bgcdntm"
 
-[node name="Spoopy" type="PanelContainer" parent="." unique_id=21234792]
+[node name="Panel" type="Panel" parent="3xIsNothing" unique_id=267556623]
+show_behind_parent = true
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="Spoopy" type="Button" parent="." unique_id=602343943 node_paths=PackedStringArray("focus_left", "focus_right", "focus_up")]
 layout_mode = 2
 size_flags_horizontal = 3
 size_flags_vertical = 3
-mouse_filter = 2
-script = ExtResource("2_sjyhn")
-metadata/_custom_type_script = "uid://c8jinqy00b0sn"
-
-[node name="Spoopy" type="Button" parent="Spoopy" unique_id=602343943 node_paths=PackedStringArray("focus_left", "focus_right", "focus_up")]
-layout_mode = 2
 offset_transform_enabled = true
 offset_transform_position = Vector2(0, 15)
 mouse_filter = 2
@@ -196,21 +214,24 @@ theme_override_font_sizes/font_size = 55
 text = "Spoopy"
 flat = true
 script = ExtResource("8_wd7vi")
-focus_left = NodePath("../../3xIsNothing/3xIsNothing")
-focus_right = NodePath("../../EndVinG/EndVinG")
-focus_up = NodePath("../../Back/Back")
+focus_left = NodePath("../3xIsNothing")
+focus_right = NodePath("../EndVinG")
+focus_up = NodePath("../Back")
 metadata/_custom_type_script = "uid://cooh3bgcdntm"
 
-[node name="EndVinG" type="PanelContainer" parent="." unique_id=317986229]
+[node name="Panel" type="Panel" parent="Spoopy" unique_id=1263099337]
+show_behind_parent = true
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="EndVinG" type="Button" parent="." unique_id=1581091755 node_paths=PackedStringArray("focus_left", "focus_up")]
 layout_mode = 2
 size_flags_horizontal = 3
 size_flags_vertical = 3
-mouse_filter = 2
-script = ExtResource("2_sjyhn")
-metadata/_custom_type_script = "uid://c8jinqy00b0sn"
-
-[node name="EndVinG" type="Button" parent="EndVinG" unique_id=1581091755 node_paths=PackedStringArray("focus_left", "focus_up")]
-layout_mode = 2
 offset_transform_enabled = true
 offset_transform_position = Vector2(0, 15)
 mouse_filter = 2
@@ -218,7 +239,16 @@ theme = ExtResource("2_u8125")
 theme_override_font_sizes/font_size = 55
 text = "EndVinG"
 flat = true
-script = ExtResource("3_sjyhn")
-focus_left = NodePath("../../Spoopy/Spoopy")
-focus_up = NodePath("../../ThisLooksBad/ThisLooksBad")
+script = ExtResource("12_1evch")
+focus_left = NodePath("../Spoopy")
+focus_up = NodePath("../ThisLooksBad")
 metadata/_custom_type_script = "uid://cooh3bgcdntm"
+
+[node name="Panel" type="Panel" parent="EndVinG" unique_id=671610865]
+show_behind_parent = true
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2

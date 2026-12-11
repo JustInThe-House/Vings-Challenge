@@ -1,6 +1,6 @@
 [gd_resource type="Theme" format=3 uid="uid://dl24m3jg7tisc"]
 
-[ext_resource type="FontFile" uid="uid://bbnj7pnyjtedq" path="res://PlaypenSans-VariableFont_wght.ttf" id="1_61wfl"]
+[ext_resource type="FontFile" uid="uid://bbnj7pnyjtedq" path="res://fonts/PlaypenSans-VariableFont_wght.ttf" id="1_61wfl"]
 [ext_resource type="Texture2D" uid="uid://bgayddkhhwd4x" path="res://menu/blank.png" id="1_gljxt"]
 
 [sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_61wfl"]

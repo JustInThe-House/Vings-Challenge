@@ -1,6 +1,6 @@
 [gd_scene format=3 uid="uid://d6en7rxagvxi"]
 
-[ext_resource type="Texture2D" uid="uid://debqjq3fjf0j6" path="res://tilesets/retro_new.png" id="1_nn2oa"]
+[ext_resource type="Texture2D" uid="uid://debqjq3fjf0j6" path="res://tilesets/retro.png" id="1_nn2oa"]
 
 [sub_resource type="CompressedTexture2D" id="CompressedTexture2D_k2ffu"]
 load_path = "res://.godot/imported/retro_new.png-e29ac855a9a3d1ced553a17fc6934921.ctex"

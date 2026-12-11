@@ -19,18 +19,18 @@ fog_depth_curve = 0.32987857
 fog_depth_begin = 0.0
 fog_depth_end = 80.0
 
-[sub_resource type="QuadMesh" id="QuadMesh_irj4p"]
+[sub_resource type="QuadMesh" id="QuadMesh_hpw34"]
 resource_local_to_scene = true
 size = Vector2(4, 4)
 
-[sub_resource type="ViewportTexture" id="ViewportTexture_l1q5t"]
+[sub_resource type="ViewportTexture" id="ViewportTexture_hpw34"]
 viewport_path = NodePath("Objects/Mirrors/Mirror/SubViewport")
 
-[sub_resource type="ShaderMaterial" id="ShaderMaterial_cl8uc"]
+[sub_resource type="ShaderMaterial" id="ShaderMaterial_irj4p"]
 resource_local_to_scene = true
 render_priority = 0
 shader = ExtResource("4_p7edh")
-shader_parameter/tex = SubResource("ViewportTexture_l1q5t")
+shader_parameter/tex = SubResource("ViewportTexture_hpw34")
 
 [sub_resource type="WorldBoundaryShape3D" id="WorldBoundaryShape3D_hpw34"]
 
@@ -54,18 +54,18 @@ transform = Transform3D(-4.371139e-08, 0, -1, 0, 1, 0, 1, 0, -4.371139e-08, 6, 2
 size = Vector2(4, 4)
 
 [node name="Quad" parent="Objects/Mirrors/Mirror" index="0" unique_id=310140744]
-mesh = SubResource("QuadMesh_irj4p")
-surface_material_override/0 = SubResource("ShaderMaterial_cl8uc")
+mesh = SubResource("QuadMesh_hpw34")
+surface_material_override/0 = SubResource("ShaderMaterial_irj4p")
 
 [node name="SubViewport" parent="Objects/Mirrors/Mirror" index="2" unique_id=1287652189]
 size = Vector2i(800, 800)
 
 [node name="Camera3D" parent="Objects/Mirrors/Mirror/SubViewport" index="0" unique_id=555742378]
-transform = Transform3D(8.8489806e-08, 0, 1, 0, 1, 0, -1, 0, 8.8489806e-08, 11.388612, 5.8102064, -5.5372224)
+transform = Transform3D(1.2424921e-07, 0, 1, 0, 1, 0, -1, 0, 1.2424921e-07, 9.837749, 3.925355, -4.4483914)
 size = 4.0
-frustum_offset = Vector2(-9.537223, -3.3102064)
-near = 5.4386115
-far = 111.44348
+frustum_offset = Vector2(-8.448392, -1.425355)
+near = 3.887748
+far = 109.38804
 
 [node name="Mirror2" parent="Objects/Mirrors" index="1" unique_id=1736734177 instance=ExtResource("3_282tl")]
 transform = Transform3D(-4.371139e-08, 0, -1, 0, 1, 0, 1, 0, -4.371139e-08, 6, 2.5, -4)

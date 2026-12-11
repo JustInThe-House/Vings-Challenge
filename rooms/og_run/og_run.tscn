@@ -49,7 +49,7 @@ directional_shadow_max_distance = 1.0
 [node name="VingDoll" parent="Plushies" parent_id_path=PackedInt32Array(645504624) index="0" unique_id=919709208 instance=ExtResource("2_ogy5b")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 14, 2, 344)
 
-[node name="Cube_007" parent="Plushies/VingDoll/ving_plush" parent_id_path=PackedInt32Array(919709208, 106672094) index="0" unique_id=435791346]
+[node name="Cube_007" parent="Plushies/VingDoll/ving_plush" parent_id_path=PackedInt32Array(919709208, 106672094) index="0" unique_id=1026505741]
 material_override = SubResource("StandardMaterial3D_tecx8")
 
 [node name="Vings" type="Node3D" parent="Characters" parent_id_path=PackedInt32Array(86619700) index="0" unique_id=1100669024]

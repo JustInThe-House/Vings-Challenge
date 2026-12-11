@@ -11,4 +11,4 @@ func press_button(_event: InputEvent) -> void:
 	text = "Shaders: " + ("OFF" if not SaveManager.save_data.shaders else "ON")
 
 func back_button(_event: InputEvent) -> void:
-	$"../../PanelContainerDefault5/Back".pressed.emit()
+	$"..".turn_menu_off()

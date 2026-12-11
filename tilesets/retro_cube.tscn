@@ -1,6 +1,6 @@
 [gd_scene format=3 uid="uid://772lksnd8320"]
 
-[ext_resource type="Texture2D" uid="uid://debqjq3fjf0j6" path="res://tilesets/retro_new.png" id="1_m2k1y"]
+[ext_resource type="Texture2D" uid="uid://debqjq3fjf0j6" path="res://tilesets/retro.png" id="1_m2k1y"]
 
 [sub_resource type="BoxShape3D" id="BoxShape3D_53udr"]
 size = Vector3(4, 4, 4)

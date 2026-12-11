@@ -4,10 +4,11 @@ var time := 0.0
 @export var size_timespeed := 3.0
 
 func _ready() -> void:
-	$"../Actions & Info/MainMenu/Play/Play".to_level_select.connect(_title_off)
-	$"../Actions & Info/MainMenu/Settings/Settings".pressed.connect(_title_off)
+	$"../Actions & Info/MainMenu/Play".to_level_select.connect(_title_off)
+	$"../Actions & Info/MainMenu/Settings".pressed.connect(_title_off)
 
-	$"../SettingsMenu/PanelContainerDefault5/Back".pressed.connect(_title_on)
+	$"../SettingsMenu".menu_off.connect(_title_on)
+	$"../LevelsMenu".menu_off.connect(_title_on)
 	
 func _process(delta: float) -> void:
 	time += delta * size_timespeed

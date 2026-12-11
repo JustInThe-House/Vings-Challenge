@@ -12,7 +12,7 @@ func _ready() -> void:
 	# pause music, play scary scream, then play music pitched up
 	await get_tree().create_timer(0.5).timeout
 	Game.state = Game.GameState.ACTIVE
-	var run_title = preload("res://rooms/ui_run.tscn").instantiate()
+	var run_title = preload("res://rooms/og_run/ui_run.tscn").instantiate()
 	run_title.position.y = 720.0
 	add_child(run_title)
 	move_child(run_title, 6)

@@ -5,7 +5,7 @@ extends Control
 @onready var animation_player := $AnimationPlayer
 
 func _ready() -> void:
-	$"Actions & Info/MainMenu/Play/Play".grab_focus.call_deferred()
+	$"Actions & Info/MainMenu/Play".grab_focus.call_deferred()
 	#$LevelsMenu.visible = false
 	$SettingsMenu.visible = false
 	

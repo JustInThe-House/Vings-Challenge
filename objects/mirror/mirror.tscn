@@ -35,10 +35,10 @@ size = Vector2i(200, 200)
 
 [node name="Camera3D" type="Camera3D" parent="SubViewport" unique_id=555742378]
 unique_name_in_owner = true
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.6185748, 0.72119564, 0.67855877)
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.8251956, 0.7009939, 0.43687513)
 projection = 2
 current = true
 fov = 70.01
-frustum_offset = Vector2(-0.6185748, -0.72119564)
-near = 0.7285588
+frustum_offset = Vector2(-0.8251956, -0.7009939)
+near = 0.48687515
 far = 101.167564

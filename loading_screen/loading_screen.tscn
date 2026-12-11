@@ -1,7 +1,7 @@
 [gd_scene format=3 uid="uid://ccihk46qo6yyj"]
 
 [ext_resource type="Script" uid="uid://d2lrotvnij2qk" path="res://loading_screen/loading_screen.gd" id="1_xgmd8"]
-[ext_resource type="FontFile" uid="uid://bbnj7pnyjtedq" path="res://PlaypenSans-VariableFont_wght.ttf" id="2_oetg4"]
+[ext_resource type="FontFile" uid="uid://bbnj7pnyjtedq" path="res://fonts/PlaypenSans-VariableFont_wght.ttf" id="2_oetg4"]
 [ext_resource type="Texture2D" uid="uid://jv7tdi2n2j2s" path="res://images/spoopy_edited.png" id="2_uectp"]
 
 [sub_resource type="FontVariation" id="FontVariation_g4v7s"]

@@ -8,7 +8,6 @@
 [ext_resource type="Theme" uid="uid://dl24m3jg7tisc" path="res://menu/menu_theme.tres" id="6_b4h5o"]
 [ext_resource type="Script" uid="uid://srfebxlggwdl" path="res://menu/main/controls_text.gd" id="7_dbvex"]
 [ext_resource type="Script" uid="uid://d1oughiqwl5q4" path="res://menu/main/main_menu.gd" id="8_uysh8"]
-[ext_resource type="Script" uid="uid://c8jinqy00b0sn" path="res://panel_container_default.gd" id="10_eorms"]
 [ext_resource type="Script" uid="uid://be5jbn7v64sel" path="res://menu/main/play.gd" id="10_h81yq"]
 [ext_resource type="Script" uid="uid://dslxsf5gtjycb" path="res://menu/main/exit.gd" id="12_42cyn"]
 [ext_resource type="Script" uid="uid://cooh3bgcdntm" path="res://menu/main/main_menu_button.gd" id="12_eorms"]
@@ -18,7 +17,7 @@
 [ext_resource type="Script" uid="uid://clg5ifmkmmn2c" path="res://menu/main/settings/fps_cap.gd" id="16_lrfri"]
 [ext_resource type="Script" uid="uid://6ulcod7q5irg" path="res://menu/main/settings/shaders.gd" id="17_bu6d0"]
 [ext_resource type="Script" uid="uid://degr85ucdjdkh" path="res://menu/main/settings/back.gd" id="18_s34wi"]
-[ext_resource type="FontFile" uid="uid://bbnj7pnyjtedq" path="res://PlaypenSans-VariableFont_wght.ttf" id="19_sy1yj"]
+[ext_resource type="FontFile" uid="uid://bbnj7pnyjtedq" path="res://fonts/PlaypenSans-VariableFont_wght.ttf" id="19_sy1yj"]
 [ext_resource type="Script" uid="uid://b7lt6ewkcevc1" path="res://menu/main/title.gd" id="20_b4h5o"]
 [ext_resource type="PackedScene" uid="uid://2vhyxlcuax51" path="res://menu/main/level_select/levels_menu.tscn" id="20_h81yq"]
 [ext_resource type="Script" uid="uid://bkwd3bxi6nd0q" path="res://menu/main/text_gradient_noise.gd" id="21_dbvex"]
@@ -417,73 +416,45 @@ offset_left = 115.0
 offset_top = 220.0
 offset_right = 434.0
 offset_bottom = 782.0
+theme = ExtResource("6_b4h5o")
 theme_override_constants/separation = -2
 script = ExtResource("8_uysh8")
 metadata/_edit_group_ = true
 
-[node name="Play" type="PanelContainer" parent="Actions & Info/MainMenu" unique_id=1868392300]
-layout_mode = 2
-offset_transform_position = Vector2(0, 18.305)
-mouse_filter = 2
-theme = ExtResource("6_b4h5o")
-script = ExtResource("10_eorms")
-metadata/_custom_type_script = "uid://c8jinqy00b0sn"
-
-[node name="Play" type="Button" parent="Actions & Info/MainMenu/Play" unique_id=1136125143 node_paths=PackedStringArray("focus_up", "focus_down")]
+[node name="Play" type="Button" parent="Actions & Info/MainMenu" unique_id=1136125143 node_paths=PackedStringArray("focus_up", "focus_down")]
 layout_mode = 2
 mouse_filter = 2
 text = "Play"
 script = ExtResource("10_h81yq")
-focus_up = NodePath("../../Exit/Exit")
-focus_down = NodePath("../../Controls/Controls")
+focus_up = NodePath("../Exit")
+focus_down = NodePath("../Controls")
 metadata/_custom_type_script = "uid://cooh3bgcdntm"
 
-[node name="Controls" type="PanelContainer" parent="Actions & Info/MainMenu" unique_id=278692789]
-layout_mode = 2
-mouse_filter = 2
-theme = ExtResource("6_b4h5o")
-script = ExtResource("10_eorms")
-metadata/_custom_type_script = "uid://c8jinqy00b0sn"
-
-[node name="Controls" type="Button" parent="Actions & Info/MainMenu/Controls" unique_id=1991594738 node_paths=PackedStringArray("focus_up", "focus_down")]
+[node name="Controls" type="Button" parent="Actions & Info/MainMenu" unique_id=1991594738 node_paths=PackedStringArray("focus_up", "focus_down")]
 layout_mode = 2
 mouse_filter = 2
 text = "Controls"
 script = ExtResource("12_eorms")
-focus_up = NodePath("../../Play/Play")
-focus_down = NodePath("../../Settings/Settings")
+focus_up = NodePath("../Play")
+focus_down = NodePath("../Settings")
 metadata/_custom_type_script = "uid://cooh3bgcdntm"
 
-[node name="Settings" type="PanelContainer" parent="Actions & Info/MainMenu" unique_id=212620247]
-layout_mode = 2
-mouse_filter = 2
-theme = ExtResource("6_b4h5o")
-script = ExtResource("10_eorms")
-metadata/_custom_type_script = "uid://c8jinqy00b0sn"
-
-[node name="Settings" type="Button" parent="Actions & Info/MainMenu/Settings" unique_id=630214938 node_paths=PackedStringArray("focus_up", "focus_down")]
+[node name="Settings" type="Button" parent="Actions & Info/MainMenu" unique_id=630214938 node_paths=PackedStringArray("focus_up", "focus_down")]
 layout_mode = 2
 mouse_filter = 2
 text = "Settings"
 script = ExtResource("12_eorms")
-focus_up = NodePath("../../Controls/Controls")
-focus_down = NodePath("../../Exit/Exit")
+focus_up = NodePath("../Controls")
+focus_down = NodePath("../Exit")
 metadata/_custom_type_script = "uid://cooh3bgcdntm"
 
-[node name="Exit" type="PanelContainer" parent="Actions & Info/MainMenu" unique_id=827589820]
-layout_mode = 2
-mouse_filter = 2
-theme = ExtResource("6_b4h5o")
-script = ExtResource("10_eorms")
-metadata/_custom_type_script = "uid://c8jinqy00b0sn"
-
-[node name="Exit" type="Button" parent="Actions & Info/MainMenu/Exit" unique_id=1276312024 node_paths=PackedStringArray("focus_up", "focus_down")]
+[node name="Exit" type="Button" parent="Actions & Info/MainMenu" unique_id=1276312024 node_paths=PackedStringArray("focus_up", "focus_down")]
 layout_mode = 2
 mouse_filter = 2
 text = "Exit"
 script = ExtResource("12_42cyn")
-focus_up = NodePath("../../Settings/Settings")
-focus_down = NodePath("../../Play/Play")
+focus_up = NodePath("../Settings")
+focus_down = NodePath("../Play")
 metadata/_custom_type_script = "uid://cooh3bgcdntm"
 
 [node name="SettingsMenu" type="VBoxContainer" parent="." unique_id=2041721182]
@@ -494,88 +465,63 @@ anchor_right = 1.0
 anchor_bottom = 1.0
 grow_horizontal = 2
 grow_vertical = 2
+theme = ExtResource("6_b4h5o")
 alignment = 1
 script = ExtResource("14_t2dg8")
 metadata/_edit_group_ = true
 
-[node name="PanelContainerDefault" type="PanelContainer" parent="SettingsMenu" unique_id=1082425692]
-layout_mode = 2
-mouse_filter = 2
-theme = ExtResource("6_b4h5o")
-script = ExtResource("10_eorms")
-metadata/_custom_type_script = "uid://c8jinqy00b0sn"
-
-[node name="Volume" type="Button" parent="SettingsMenu/PanelContainerDefault" unique_id=728727972 node_paths=PackedStringArray("focus_up", "focus_down")]
+[node name="Volume" type="Button" parent="SettingsMenu" unique_id=728727972 node_paths=PackedStringArray("focus_up", "focus_down")]
 layout_mode = 2
 mouse_filter = 2
 text = "Volume"
 script = ExtResource("14_ndece")
-focus_up = NodePath("../../PanelContainerDefault5/Back")
-focus_down = NodePath("../../PanelContainerDefault2/Vsync")
+focus_up = NodePath("../Back")
+focus_down = NodePath("../Vsync")
 metadata/_custom_type_script = "uid://cooh3bgcdntm"
 
-[node name="PanelContainerDefault2" type="PanelContainer" parent="SettingsMenu" unique_id=1797628964]
-layout_mode = 2
-mouse_filter = 2
-theme = ExtResource("6_b4h5o")
-script = ExtResource("10_eorms")
-metadata/_custom_type_script = "uid://c8jinqy00b0sn"
-
-[node name="Vsync" type="Button" parent="SettingsMenu/PanelContainerDefault2" unique_id=194653266 node_paths=PackedStringArray("focus_up", "focus_down")]
+[node name="Vsync" type="Button" parent="SettingsMenu" unique_id=194653266 node_paths=PackedStringArray("focus_up", "focus_down")]
 layout_mode = 2
 mouse_filter = 2
 text = "Vsync"
 script = ExtResource("15_6q5d0")
-focus_up = NodePath("../../PanelContainerDefault/Volume")
-focus_down = NodePath("../../PanelContainerDefault3/FPSCap")
+focus_up = NodePath("../Volume")
+focus_down = NodePath("../FPSCap")
 metadata/_custom_type_script = "uid://cooh3bgcdntm"
 
-[node name="PanelContainerDefault3" type="PanelContainer" parent="SettingsMenu" unique_id=1196277433]
-layout_mode = 2
-mouse_filter = 2
-theme = ExtResource("6_b4h5o")
-script = ExtResource("10_eorms")
-metadata/_custom_type_script = "uid://c8jinqy00b0sn"
-
-[node name="FPSCap" type="Button" parent="SettingsMenu/PanelContainerDefault3" unique_id=2061444368 node_paths=PackedStringArray("focus_up", "focus_down")]
+[node name="FPSCap" type="Button" parent="SettingsMenu" unique_id=2061444368 node_paths=PackedStringArray("focus_up", "focus_down")]
 layout_mode = 2
 mouse_filter = 2
 text = "FPS Cap"
 script = ExtResource("16_lrfri")
-focus_up = NodePath("../../PanelContainerDefault2/Vsync")
-focus_down = NodePath("../../PanelContainerDefault4/Shaders")
+focus_up = NodePath("../Vsync")
+focus_down = NodePath("../Shaders")
 metadata/_custom_type_script = "uid://cooh3bgcdntm"
 
-[node name="PanelContainerDefault4" type="PanelContainer" parent="SettingsMenu" unique_id=1655906641]
-layout_mode = 2
-mouse_filter = 2
-theme = ExtResource("6_b4h5o")
-script = ExtResource("10_eorms")
-metadata/_custom_type_script = "uid://c8jinqy00b0sn"
-
-[node name="Shaders" type="Button" parent="SettingsMenu/PanelContainerDefault4" unique_id=2040512252 node_paths=PackedStringArray("focus_up", "focus_down")]
+[node name="Shaders" type="Button" parent="SettingsMenu" unique_id=2040512252 node_paths=PackedStringArray("focus_up", "focus_down")]
 layout_mode = 2
 mouse_filter = 2
 text = "Shaders"
 script = ExtResource("17_bu6d0")
-focus_up = NodePath("../../PanelContainerDefault3/FPSCap")
-focus_down = NodePath("../../PanelContainerDefault5/Back")
+focus_up = NodePath("../FPSCap")
+focus_down = NodePath("../Credits")
 metadata/_custom_type_script = "uid://cooh3bgcdntm"
 
-[node name="PanelContainerDefault5" type="PanelContainer" parent="SettingsMenu" unique_id=629730566]
+[node name="Credits" type="Button" parent="SettingsMenu" unique_id=1038065257 node_paths=PackedStringArray("focus_up", "focus_down")]
 layout_mode = 2
 mouse_filter = 2
-theme = ExtResource("6_b4h5o")
-script = ExtResource("10_eorms")
-metadata/_custom_type_script = "uid://c8jinqy00b0sn"
+text = "Shaders"
+script = ExtResource("17_bu6d0")
+focus_up = NodePath("../Shaders")
+focus_down = NodePath("../Back")
+metadata/_custom_type_script = "uid://cooh3bgcdntm"
 
-[node name="Back" type="Button" parent="SettingsMenu/PanelContainerDefault5" unique_id=1662957655 node_paths=PackedStringArray("focus_up", "focus_down")]
+[node name="Back" type="Button" parent="SettingsMenu" unique_id=1662957655 node_paths=PackedStringArray("focus_up", "focus_down")]
 layout_mode = 2
 mouse_filter = 2
 text = "Back"
 script = ExtResource("18_s34wi")
-focus_up = NodePath("../../PanelContainerDefault4/Shaders")
-focus_down = NodePath("../../PanelContainerDefault/Volume")
+focus_up = NodePath("../Shaders")
+focus_down = NodePath("../Volume")
 metadata/_custom_type_script = "uid://cooh3bgcdntm"
 
 [node name="LevelsMenu" parent="." unique_id=451293988 instance=ExtResource("20_h81yq")]
@@ -632,7 +578,6 @@ grow_vertical = 2
 color = Color(1, 1, 1, 0)
 metadata/_edit_lock_ = true
 
-[connection signal="focus_exited" from="Actions & Info/MainMenu/Controls/Controls" to="Actions & Info/ControlsText" method="_on_controls_focus_exited"]
-[connection signal="pressed" from="Actions & Info/MainMenu/Controls/Controls" to="Actions & Info/ControlsText" method="_on_controls_pressed"]
-[connection signal="pressed" from="Actions & Info/MainMenu/Settings/Settings" to="SettingsMenu" method="_on_settings_pressed"]
-[connection signal="pressed" from="SettingsMenu/PanelContainerDefault5/Back" to="SettingsMenu" method="_on_back_pressed"]
+[connection signal="focus_exited" from="Actions & Info/MainMenu/Controls" to="Actions & Info/ControlsText" method="_on_controls_focus_exited"]
+[connection signal="pressed" from="Actions & Info/MainMenu/Controls" to="Actions & Info/ControlsText" method="_on_controls_pressed"]
+[connection signal="pressed" from="Actions & Info/MainMenu/Settings" to="SettingsMenu" method="_on_settings_pressed"]

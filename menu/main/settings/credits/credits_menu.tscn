@@ -14,9 +14,9 @@ grow_vertical = 2
 mouse_filter = 2
 theme = ExtResource("1_6mri8")
 theme_override_constants/margin_left = 160
-theme_override_constants/margin_top = 90
+theme_override_constants/margin_top = 75
 theme_override_constants/margin_right = 160
-theme_override_constants/margin_bottom = 90
+theme_override_constants/margin_bottom = 75
 
 [node name="VBoxContainer" type="VBoxContainer" parent="." unique_id=666767856]
 layout_mode = 2
@@ -29,25 +29,26 @@ theme_override_constants/separation = -19
 
 [node name="Credits" type="VBoxContainer" parent="VBoxContainer/Credits&Licenses" unique_id=1703917055]
 layout_mode = 2
-theme_override_constants/separation = -16
+theme_override_constants/separation = -18
 
 [node name="Label" type="Label" parent="VBoxContainer/Credits&Licenses/Credits" unique_id=207436424]
 layout_mode = 2
+theme_override_font_sizes/font_size = 64
 text = "Credits"
 horizontal_alignment = 1
 
-[node name="PanelContainerDefault" type="VBoxContainer" parent="VBoxContainer/Credits&Licenses/Credits" unique_id=2025418702]
+[node name="peopleiknow" type="VBoxContainer" parent="VBoxContainer/Credits&Licenses/Credits" unique_id=2025418702]
 layout_mode = 2
 mouse_filter = 2
 theme_override_constants/separation = -6
 
-[node name="Label" type="Label" parent="VBoxContainer/Credits&Licenses/Credits/PanelContainerDefault" unique_id=1941882055]
+[node name="Label" type="Label" parent="VBoxContainer/Credits&Licenses/Credits/peopleiknow" unique_id=1941882055]
 layout_mode = 2
 theme_override_font_sizes/font_size = 40
 text = "Created by JustInTheHouse"
 horizontal_alignment = 1
 
-[node name="Label2" type="Label" parent="VBoxContainer/Credits&Licenses/Credits/PanelContainerDefault" unique_id=605296793]
+[node name="Label2" type="Label" parent="VBoxContainer/Credits&Licenses/Credits/peopleiknow" unique_id=605296793]
 layout_mode = 2
 theme_override_font_sizes/font_size = 40
 text = "VinG doll and sprite by Swaglexoid"
@@ -55,55 +56,65 @@ horizontal_alignment = 1
 
 [node name="Licenses" type="VBoxContainer" parent="VBoxContainer/Credits&Licenses" unique_id=612789576]
 layout_mode = 2
-theme_override_constants/separation = -14
+theme_override_constants/separation = -18
 
 [node name="Label" type="Label" parent="VBoxContainer/Credits&Licenses/Licenses" unique_id=911997676]
 layout_mode = 2
+theme_override_font_sizes/font_size = 64
 text = "Licenses/Addons"
 horizontal_alignment = 1
 
-[node name="PanelContainerDefault" type="VBoxContainer" parent="VBoxContainer/Credits&Licenses/Licenses" unique_id=1176561168]
+[node name="Godot" type="VBoxContainer" parent="VBoxContainer/Credits&Licenses/Licenses" unique_id=1176561168]
 layout_mode = 2
 mouse_filter = 2
 
-[node name="Name" type="Label" parent="VBoxContainer/Credits&Licenses/Licenses/PanelContainerDefault" unique_id=685279608]
+[node name="Name" type="Label" parent="VBoxContainer/Credits&Licenses/Licenses/Godot" unique_id=685279608]
 layout_mode = 2
 theme_override_font_sizes/font_size = 40
 text = "Godot"
 horizontal_alignment = 1
 
-[node name="PanelContainerDefault2" type="VBoxContainer" parent="VBoxContainer/Credits&Licenses/Licenses" unique_id=1525116202]
+[node name="DRP" type="VBoxContainer" parent="VBoxContainer/Credits&Licenses/Licenses" unique_id=1525116202]
 layout_mode = 2
 mouse_filter = 2
 theme_override_constants/separation = -8
 
-[node name="Name" type="Label" parent="VBoxContainer/Credits&Licenses/Licenses/PanelContainerDefault2" unique_id=1177255564]
+[node name="Name" type="Label" parent="VBoxContainer/Credits&Licenses/Licenses/DRP" unique_id=1177255564]
 layout_mode = 2
 theme_override_font_sizes/font_size = 40
 text = "Discord Rich Presence for Godot"
 horizontal_alignment = 1
 
-[node name="Creator" type="Label" parent="VBoxContainer/Credits&Licenses/Licenses/PanelContainerDefault2" unique_id=1113971212]
+[node name="Creator" type="Label" parent="VBoxContainer/Credits&Licenses/Licenses/DRP" unique_id=1113971212]
 layout_mode = 2
 theme_override_font_sizes/font_size = 24
 text = "By SlayHorizon (Ekonia Online)"
 horizontal_alignment = 1
 
-[node name="PanelContainerDefault3" type="VBoxContainer" parent="VBoxContainer/Credits&Licenses/Licenses" unique_id=225966520]
+[node name="Fonts" type="VBoxContainer" parent="VBoxContainer/Credits&Licenses" unique_id=535264965]
 layout_mode = 2
-mouse_filter = 2
-theme_override_constants/separation = -8
+theme_override_constants/separation = -18
 
-[node name="Name" type="Label" parent="VBoxContainer/Credits&Licenses/Licenses/PanelContainerDefault3" unique_id=934361245]
+[node name="Label" type="Label" parent="VBoxContainer/Credits&Licenses/Fonts" unique_id=1014786655]
 layout_mode = 2
-theme_override_font_sizes/font_size = 40
-text = "Aseprite Wizard"
+theme_override_font_sizes/font_size = 64
+text = "Fonts"
 horizontal_alignment = 1
 
-[node name="Creator" type="Label" parent="VBoxContainer/Credits&Licenses/Licenses/PanelContainerDefault3" unique_id=2070403790]
+[node name="Playpen" type="VBoxContainer" parent="VBoxContainer/Credits&Licenses/Fonts" unique_id=615738288]
+layout_mode = 2
+theme_override_constants/separation = -8
+
+[node name="Name" type="Label" parent="VBoxContainer/Credits&Licenses/Fonts/Playpen" unique_id=1651847058]
+layout_mode = 2
+theme_override_font_sizes/font_size = 40
+text = "Playpen Sans"
+horizontal_alignment = 1
+
+[node name="Creator" type="Label" parent="VBoxContainer/Credits&Licenses/Fonts/Playpen" unique_id=1154587018]
 layout_mode = 2
 theme_override_font_sizes/font_size = 24
-text = "By Vinicius Gerevini"
+text = "By The Playpen Sans Project Authors"
 horizontal_alignment = 1
 
 [node name="Copyright" type="Label" parent="VBoxContainer" unique_id=2031724956]
