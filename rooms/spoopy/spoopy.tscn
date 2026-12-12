@@ -4,6 +4,7 @@
 [ext_resource type="PackedScene" uid="uid://u25vubh1fgmg" path="res://ving plush/ving_plush.tscn" id="2_3h101"]
 [ext_resource type="Script" uid="uid://65wuhanrd77a" path="res://rooms/spoopy/spoopy.gd" id="2_lsw8p"]
 [ext_resource type="PackedScene" uid="uid://tpedlxwfyd3t" path="res://jawsh/jawsh.tscn" id="2_rwxii"]
+[ext_resource type="Script" uid="uid://bf0bl5y8lnbng" path="res://components/world_env_component.gd" id="3_oavwm"]
 [ext_resource type="Script" uid="uid://burjjfahy682u" path="res://rooms/spoopy/flashlight.gd" id="4_f5gef"]
 [ext_resource type="PackedScene" uid="uid://bgg2lh1y175pr" path="res://events/death_zone/death_zone.tscn" id="6_0to6p"]
 [ext_resource type="PackedScene" uid="uid://d5wwvl6jpbdr" path="res://rooms/spoopy/spoopy_map.blend" id="7_cki2c"]
@@ -13,7 +14,6 @@
 background_mode = 1
 background_color = Color(0.4509804, 0.4509804, 0.4509804, 1)
 background_energy_multiplier = 0.1
-fog_enabled = true
 fog_mode = 1
 fog_light_color = Color(0, 0, 0, 1)
 fog_light_energy = 0.0
@@ -30,8 +30,10 @@ data = PackedVector3Array(-2.0001, -0.5, 1.9998, -2.0001, 0.5, 1.9998, 1.9999, 0
 [node name="Room" unique_id=646101215 instance=ExtResource("1_ifebj")]
 script = ExtResource("2_lsw8p")
 
-[node name="WorldEnvironment" type="WorldEnvironment" parent="Environment" parent_id_path=PackedInt32Array(1465366472) index="0" unique_id=1765165933]
+[node name="WorldEnvironmentComponent" type="WorldEnvironment" parent="Environment" parent_id_path=PackedInt32Array(1465366472) index="0" unique_id=1922605808]
 environment = SubResource("Environment_f5gef")
+script = ExtResource("3_oavwm")
+metadata/_custom_type_script = "uid://bf0bl5y8lnbng"
 
 [node name="VingDoll" parent="Plushies" parent_id_path=PackedInt32Array(645504624) index="0" unique_id=919709208 instance=ExtResource("2_3h101")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 2, 4)
@@ -57,17 +59,19 @@ shape = SubResource("WorldBoundaryShape3D_cki2c")
 [node name="Tilesets" parent="." index="4" unique_id=1299896088]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 2, 0, 2)
 
-[node name="StaticBody3D" type="StaticBody3D" parent="Tilesets" index="0" unique_id=110229002]
+[node name="Gridmaps" parent="Tilesets" index="0" unique_id=2083628346 instance=ExtResource("9_oavwm")]
+
+[node name="GridMap" parent="Tilesets/Gridmaps" index="0" unique_id=1552339381]
 visible = false
+collision_layer = 0
 
-[node name="spoopy_map" parent="Tilesets/StaticBody3D" index="0" unique_id=1752420903 instance=ExtResource("7_cki2c")]
+[node name="spoopy_map" parent="Tilesets" index="1" unique_id=1752420903 instance=ExtResource("7_cki2c")]
 
-[node name="CollisionShape3D" type="CollisionShape3D" parent="Tilesets/StaticBody3D/spoopy_map/GridMap" parent_id_path=PackedInt32Array(1752420903, 1763835217) index="1" unique_id=1649951442]
+[node name="CollisionShape3D" type="CollisionShape3D" parent="Tilesets/spoopy_map/GridMap" parent_id_path=PackedInt32Array(1752420903, 1763835217) index="1" unique_id=1649951442]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 2, 0.5, 2)
 shape = SubResource("ConcavePolygonShape3D_cki2c")
 
-[node name="Gridmaps" parent="Tilesets" index="1" unique_id=2083628346 instance=ExtResource("9_oavwm")]
-
 [editable path="Characters/Jawsh"]
 [editable path="Characters/Jawsh/SpringArmPivot"]
-[editable path="Tilesets/StaticBody3D/spoopy_map"]
+[editable path="Tilesets/Gridmaps"]
+[editable path="Tilesets/spoopy_map"]

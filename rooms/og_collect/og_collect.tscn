@@ -422,6 +422,7 @@ transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -20, 1.55, 4)
 
 [node name="Ving" parent="Characters" parent_id_path=PackedInt32Array(86619700) index="1" unique_id=277050341 node_paths=PackedStringArray("player") instance=ExtResource("4_kpegu")]
 unique_name_in_owner = true
+process_mode = 4
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -41, 4, 251)
 speed = 7.5
 player = NodePath("../Jawsh")

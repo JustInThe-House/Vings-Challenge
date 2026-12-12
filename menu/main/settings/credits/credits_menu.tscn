@@ -51,7 +51,7 @@ horizontal_alignment = 1
 [node name="Label2" type="Label" parent="VBoxContainer/Credits&Licenses/Credits/peopleiknow" unique_id=605296793]
 layout_mode = 2
 theme_override_font_sizes/font_size = 40
-text = "VinG doll and sprite by Swaglexoid"
+text = "VinG and Jawsh art by Swaglexoid"
 horizontal_alignment = 1
 
 [node name="Licenses" type="VBoxContainer" parent="VBoxContainer/Credits&Licenses" unique_id=612789576]
